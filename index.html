@@ -67,6 +67,8 @@ a{color:inherit}
 .trust3{max-width:560px;margin:16px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:0 14px}
 .trust3 div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 6px;text-align:center;font-size:12px;color:var(--mut)}
 .trust3 b{display:block;font:800 17px "Noto Sans Display";color:var(--ink)}
+@media(max-width:700px){.hd nav{display:none}.hd .wrap{height:48px}}
+.strip{margin-left:38px}
 
 .res{align-self:stretch;max-width:100%;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff;animation:in .4s ease}
 .res.main{border:2px solid var(--ink)}
@@ -225,6 +227,7 @@ d.querySelector('.cta').onclick=function(){ev('QuizBuyClick',{produto:k})};var t
 wide(d)}
 
 function CEPQ(){var c=GEO.city&&GEO.cc==='BR';return{k:'cep',q:(c?'Vi que você está em '+GEO.city+'. ':'')+'Para eu confirmar o prazo de entrega, qual é o seu CEP? (só os números)',o:['Prefiro não informar']}}
+function steps(){var a=Q.slice();var t=null;try{t=tie()}catch(e){}if(t&&Object.keys(S).length>=5||S.desempate)a.push(tie()||{k:'desempate',q:'',o:[]});a.push(CEPQ());return a}
 function cur(){var a=[];for(var i=0;i<Q.length;i++)a.push(Q[i]);if(S.tipo){var t=tie();if(t)a.push(t)}a.push(CEPQ());return a}
 function wide(el){var r=document.createElement('div');r.className='row wide';r.appendChild(el);chat.appendChild(r);return r}
 function sc(){if(chat.dataset.hold)return;var go=function(){chat.scrollTo({top:chat.scrollHeight,behavior:'smooth'})};requestAnimationFrame(go);setTimeout(go,300)}
