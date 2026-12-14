@@ -91,7 +91,7 @@ a{color:inherit}
 .cta{display:block;text-align:center;text-decoration:none;background:var(--ink);color:#fff;font:700 14px "Noto Sans";text-transform:uppercase;letter-spacing:.06em;border-radius:8px;padding:16px;margin-top:14px}
 .cta:hover{background:#000}
 .cta.o{background:#fff;color:var(--ink);border:1.5px solid var(--ink);margin-top:4px}
-.res.alt.col .pic,.res.alt.col .why,.res.alt.col .chips,.res.alt.col .st,.res.alt.col .pr2{display:none}.res.alt .tg{display:none;width:100%;background:none;border:0;font:600 13px 'Noto Sans';text-decoration:underline;color:var(--mut);cursor:pointer;padding:8px 0 0;text-align:left}.res.alt.col .tg,.res.alt .tg{display:block}.res.alt .cta{background:#fff;color:var(--ink);border:1.5px solid var(--ink)}.res{scroll-margin-top:64px}.mini{font-size:13px;font-weight:600;color:var(--mut);margin-top:10px}.bk{background:none;border:0;color:var(--mut);font:600 13px 'Noto Sans';text-decoration:underline;cursor:pointer;padding:4px 16px 12px;text-align:left}.stp{font-size:12px;font-weight:700;color:var(--mut);letter-spacing:.08em;text-transform:uppercase;padding:12px 16px 0}.wa,.wa.show{display:none!important}.again{align-self:center;background:none;border:0;color:var(--mut);font:600 13px "Noto Sans";text-decoration:underline;cursor:pointer;padding:6px}
+.res.alt.col .pic,.res.alt.col .why,.res.alt.col .chips,.res.alt.col .st,.res.alt.col .pr2{display:none}.res.alt .tg{display:none;width:100%;background:none;border:0;font:600 13px 'Noto Sans';text-decoration:underline;color:var(--mut);cursor:pointer;padding:8px 0 0;text-align:left}.res.alt.col .tg,.res.alt .tg{display:block}.res.alt .cta{background:#fff;color:var(--ink);border:1.5px solid var(--ink)}.res{scroll-margin-top:64px}.cta2{display:block;text-align:center;text-decoration:none;background:var(--ink);color:#fff;font:700 14px 'Noto Sans';text-transform:uppercase;letter-spacing:.06em;border-radius:8px;padding:16px;margin:18px 0 4px}.mini{font-size:13px;font-weight:600;color:var(--mut);margin-top:10px}.bk{background:none;border:0;color:var(--mut);font:600 13px 'Noto Sans';text-decoration:underline;cursor:pointer;padding:4px 16px 12px;text-align:left}.stp{font-size:12px;font-weight:700;color:var(--mut);letter-spacing:.08em;text-transform:uppercase;padding:12px 16px 0}.wa,.wa.show{display:none!important}.again{align-self:center;background:none;border:0;color:var(--mut);font:600 13px "Noto Sans";text-decoration:underline;cursor:pointer;padding:6px}
 section.s{padding:32px 0 6px;scroll-margin-top:70px}
 section.s h2{font-size:clamp(26px,6vw,36px);line-height:1.1;font-weight:700}
 section.s .lead{color:var(--mut);margin-top:10px;max-width:620px}
@@ -164,15 +164,15 @@ footer p{font-size:13px;opacity:.75;margin-top:10px}
 <div><b>Conjunto</b><p>Camadas, EVA e acabamento pesam tanto quanto o número do carbono.</p></div>
 </div>
 <p class="fine">Todas as raquetes em estoque têm 320 g, balanço equilibrado, 22 mm de espessura e EVA PRO.</p>
-</div></section>
+<a class="cta2" href="#consultor">Descobrir minha raquete</a></div></section>
 
 <section class="s" id="garantia"><div class="wrap">
 <h2>Compra com segurança</h2>
 <details open><summary>Garantia de 1 ano</summary><p>1 ano de garantia de fábrica, contra defeito de fabricação.</p></details>
 <details><summary>Troca em 30 dias</summary><p>Você tem 30 dias para pedir a troca ou devolução, conforme a política da loja.</p></details>
-<details><summary>Frete e prazo</summary><p>Frete grátis para todo o Brasil. Em São Paulo capital, pedido feito até 16h pode chegar no mesmo dia (serviço em teste).</p></details>
+<details><summary>Frete e prazo</summary><p>Frete grátis para todo o Brasil. Em São Paulo capital, pedido feito até 16h pode chegar no mesmo dia (sujeito à disponibilidade no checkout).</p></details>
 <details><summary>Dúvidas? Fale com a gente</summary><p>Atendimento pelo WhatsApp: <a href="https://wa.me/5511996428800"><b>(11) 99642-8800</b></a>.</p></details>
-</div></section>
+<a class="cta2" href="#consultor">Descobrir minha raquete</a></div></section>
 
 <footer><div class="wrap">
 <img src="https://totalbeachtennis.com.br/cdn/shop/t/46/assets/footer-logo.png" alt="Total Beach Tennis">
@@ -222,7 +222,7 @@ log.appendChild(d)}
 function result(){bot('Pronto. Com base nas suas respostas, separei duas opções.',function(){var r=rec();ev('QuizComplete',{rec:r[0],alt:r[1]});card(r[0],false);card(r[1],true);
 var tx='Olá! Usei o consultor do site. Meu perfil: '+S.nivel+', '+S.sensacao+', raquete '+S.tipo+'. Recomendou: '+P[r[0]].n+' (alternativa: '+P[r[1]].n+'). Quero tirar uma dúvida.';
 var w=document.createElement('a');w.className='cta o';w.target='_blank';w.rel='noopener';w.textContent='Tirar dúvida no WhatsApp';w.href='https://wa.me/5511996428800?text='+encodeURIComponent(tx);w.onclick=function(){ev('whatsapp_click')};log.appendChild(w);
-add('Frete grátis para todo o Brasil. Digite o CEP no carrinho para ver o prazo. Em São Paulo capital, pedido feito até 16h pode chegar no mesmo dia (serviço em teste).','b note');
+add('Frete grátis para todo o Brasil. Digite o CEP no carrinho para ver o prazo. Em São Paulo capital, pedido feito até 16h pode chegar no mesmo dia (sujeito à disponibilidade no checkout).','b note');
 var ag=document.createElement('button');ag.type='button';ag.className='again';ag.textContent='Refazer o consultor';ag.onclick=function(){document.getElementById('wafix').classList.remove('show');log.innerHTML='';S={};step=0;prog();document.getElementById('consultor').scrollIntoView({behavior:'smooth',block:'start'});ask()};log.appendChild(ag);
 var wf=document.getElementById('wafix');wf.href=w.href;wf.classList.add('show');
 var first=log.querySelector('.res');if(first)setTimeout(function(){first.scrollIntoView({behavior:'smooth',block:'start'})},150)})}
