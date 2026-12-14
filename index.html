@@ -65,9 +65,15 @@ footer img{height:26px;margin-bottom:8px;opacity:.9}
 
 <section class="hero">
 <h1>Não sabe qual raquete escolher? Descubra a sua em 1 minuto.</h1>
-<p>Responda 4 perguntas rápidas e veja a raquete que combina com o seu jogo, com uma alternativa. Sem cadastro.</p>
+<p>Responda 3 perguntas rápidas e veja a raquete que combina com o seu jogo, com uma alternativa. Sem cadastro.</p>
 </section>
 
+<div class="trust">
+<div><b>Garantia de 1 ano</b>de fábrica</div>
+<div><b>30 dias</b>para troca ou devolução</div>
+<div><b>Nota fiscal</b>CNPJ 42.535.553/0001-99</div>
+<div><b>Atendimento</b>por WhatsApp</div>
+</div>
 <section class="chat">
 <div class="card">
 <div class="bar"><div class="av">TBT</div><div><b>Consultor virtual da Total Beach Tennis</b><small><span class="dot"></span>Online agora</small></div></div>
@@ -77,12 +83,7 @@ footer img{height:26px;margin-bottom:8px;opacity:.9}
 </div>
 </section>
 
-<div class="trust">
-<div><b>Garantia de 1 ano</b>de fábrica</div>
-<div><b>30 dias</b>para troca ou devolução</div>
-<div><b>Nota fiscal</b>CNPJ 42.535.553/0001-99</div>
-<div><b>Atendimento</b>por WhatsApp</div>
-</div>
+
 
 <section class="sec">
 <h2>3K, 12K ou 18K: o que isso quer dizer?</h2>
@@ -136,12 +137,11 @@ function bot(t,cb){busy=true;var d=document.createElement('div');d.className='m 
 var Q=[
 {k:'nivel',q:'Qual é o seu nível hoje?',o:['Estou começando','Jogo toda semana','Jogo campeonatos']},
 {k:'sensacao',q:'O que você mais quer sentir na batida?',o:['Mais controle','Equilíbrio','Mais potência','Não sei']},
-{k:'tipo',q:'Que tipo de raquete você procura?',o:['Acessível','Intermediária','Topo de linha']},
-{k:'pressa',q:'Você precisa receber com urgência?',o:['Sim, tenho pressa','Não, posso esperar']}
+{k:'tipo',q:'Que tipo de raquete você procura?',o:['Acessível','Intermediária','Topo de linha']}
 ];
 function ask(){if(step>=Q.length)return result();var q=Q[step];bot(q.q,function(){opts.innerHTML='';q.o.forEach(function(x){var b=document.createElement('button');b.textContent=x;b.onclick=function(){if(busy)return;pick(q.k,x)};opts.appendChild(b)})})}
-function pick(k,v){opts.innerHTML='';S[k]=v;add(v,'u');ev('QuizStep',{step:k,answer:v});step++;if(k==='pressa'&&v.indexOf('Sim')===0){bot('Em qual cidade você está? Em São Paulo capital, o pedido feito até 16h pode chegar no mesmo dia (serviço em teste).',function(){S.await='cidade'})}else ask()}
-document.getElementById('f').onsubmit=function(e){e.preventDefault();var i=document.getElementById('t'),v=i.value.trim();if(!v||busy)return;i.value='';add(v,'u');if(S.await==='cidade'){S.cidade=v;S.await=null;opts.innerHTML='';ev('QuizStep',{step:'cidade'});ask()}else{S.livre=(S.livre||'')+' '+v;bot('Anotei. Vou considerar isso na recomendação.',function(){if(step===0&&!document.querySelector('#opts button'))ask()})}};
+function pick(k,v){opts.innerHTML='';S[k]=v;add(v,'u');ev('QuizStep',{step:k,answer:v});step++;ask()}
+document.getElementById('f').onsubmit=function(e){e.preventDefault();var i=document.getElementById('t'),v=i.value.trim();if(!v||busy)return;i.value='';add(v,'u');{S.livre=(S.livre||'')+' '+v;bot('Anotei. Vou considerar isso na recomendação.',function(){if(step===0&&!document.querySelector('#opts button'))ask()})}};
 function pick2(){
 var t=S.tipo,s=S.sensacao,n=S.nivel,a,b;
 if(t==='Acessível'){a='fun';b='tit'}
@@ -151,12 +151,12 @@ if(n==='Estou começando'&&t==='Topo de linha'){b='tit'}
 return[a,b]}
 function why(k){var p=P[k],x='Pelo que você respondeu ('+S.nivel.toLowerCase()+', '+S.sensacao.toLowerCase()+', raquete '+S.tipo.toLowerCase()+'), esta é a que mais combina. '+p.w;return x}
 function card(k,alt){var p=P[k],d=document.createElement('div');d.className='res'+(alt?' alt':'');
-d.innerHTML='<div class="tag">'+(alt?'ALTERNATIVA':'MINHA RECOMENDAÇÃO')+'</div><video controls playsinline preload="metadata" src="'+V+p.v+'?v=0#t=0.5"></video><div class="bd"><h3>'+p.n+'</h3><div class="spec">320 g · balanço equilibrado · 22 mm · EVA PRO · '+p.fu+' · acompanha capa</div><p>'+(alt?p.w:why(k))+'</p><div class="pr">'+fmt(p.pr)+'<small>ou '+fmt(p.px)+' no Pix (5% off)</small></div><a class="btn p" target="_blank" rel="noopener" data-k="'+k+'" href="'+B+p.u+'?utm_source=meta&utm_medium=paid&utm_campaign=consultor&utm_content='+k+'">Ver no site</a></div>';
+d.innerHTML='<div class="tag">'+(alt?'ALTERNATIVA':'MINHA RECOMENDAÇÃO')+'</div><video controls playsinline preload="metadata" src="'+V+p.v+'?v=0#t=0.5"></video><div class="bd"><h3>'+p.n+'</h3><div class="spec">320 g · balanço equilibrado · 22 mm · EVA PRO · '+p.fu+' · acompanha capa</div><p>'+(alt?'Se preferir outra pegada: '+p.w:why(k))+'</p><div class="pr">'+fmt(p.pr)+'<small>ou '+fmt(p.px)+' no Pix (5% off)</small><small style="color:#666">ou em até 12x de '+fmt(p.pr/12)+'</small></div><a class="btn p" target="_blank" rel="noopener" data-k="'+k+'" href="'+B+p.u+'?utm_source=meta&utm_medium=paid&utm_campaign=consultor&utm_content='+k+'">Comprar esta raquete</a></div>';
 log.appendChild(d);return d}
 function result(){bot('Pronto. Com base nas suas respostas, separei duas opções.',function(){var r=pick2();ev('QuizComplete',{rec:r[0],alt:r[1]});card(r[0],false);card(r[1],true);
 var tx='Olá! Usei o consultor do site. Meu perfil: '+S.nivel+', '+S.sensacao+', raquete '+S.tipo+'. Recomendou: '+P[r[0]].n+' (alternativa: '+P[r[1]].n+'). Quero tirar uma dúvida.';
 var w=document.createElement('a');w.className='btn s';w.target='_blank';w.rel='noopener';w.textContent='Tirar dúvida no WhatsApp';w.href='https://wa.me/5511996428800?text='+encodeURIComponent(tx);w.onclick=function(){ev('whatsapp_click')};log.appendChild(w);
-var msg=(S.pressa||'').indexOf('Sim')===0?(S.cidade&&/s[aã]o paulo|sp|capital/i.test(S.cidade)?'Como você está em São Paulo, o pedido feito até 16h pode chegar no mesmo dia. É um serviço em teste, então confirme no carrinho.':'O frete é grátis para todo o Brasil e o prazo aparece no carrinho com o seu CEP.'):'';
+var msg='Frete grátis para todo o Brasil. Digite o CEP no carrinho para ver o prazo. Em São Paulo capital, pedido feito até 16h pode chegar no mesmo dia (serviço em teste).';
 if(msg)setTimeout(function(){add(msg,'b')},400);
 log.querySelectorAll('.btn.p').forEach(function(e){e.onclick=function(){ev('QuizAddToBag',{produto:e.getAttribute('data-k')})}})})}
 ev('QuizStart');
