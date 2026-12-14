@@ -19,24 +19,25 @@ a{color:inherit}
 .wrap{max-width:1040px;margin:0 auto;padding:0 18px}
 .ann{background:var(--ink);color:#fff;text-align:center;font-size:12px;font-weight:700;letter-spacing:.04em;padding:9px 10px;text-transform:uppercase}
 .hd{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.hd .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
-.hd img{height:34px;display:block}
+.hd .wrap{display:flex;align-items:center;justify-content:space-between;height:52px}
+.hd img{height:30px;display:block}
 .hd nav{display:flex;gap:22px;font-size:13px;font-weight:600}
 .hd nav a{text-decoration:none;opacity:.7}.hd nav a:hover{opacity:1}
-.hd .loja{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;border:1.5px solid var(--ink);border-radius:8px;padding:8px 12px;text-decoration:none}
+.hd .loja{font-size:12px;font-weight:600;color:var(--mut);text-decoration:underline}
 @media(max-width:700px){.hd nav{display:none}}
-.hero{padding:30px 0 10px}
+.hero{padding:20px 0 4px}
 .hero .wrap{display:grid;gap:22px}.hero .wrap>*{min-width:0}.hero{overflow:hidden}
 .eyebrow{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin-bottom:10px}
 .hero h1{font-size:clamp(32px,8vw,54px);line-height:1.04;font-weight:700}
 .hero h1 em{font-style:normal;background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero p.sub{margin-top:14px;font-size:16px;color:var(--mut);max-width:520px}
-.rk{display:flex;justify-content:center;align-items:flex-end;height:210px;margin-top:6px}
+.rk{display:flex;justify-content:center;align-items:flex-end;height:120px;margin-top:2px}
 .rk img{mix-blend-mode:multiply;height:100%;width:auto;object-fit:contain;filter:drop-shadow(0 10px 14px rgba(0,0,0,.18))}
 .rk img:nth-child(1){transform:rotate(-9deg) translateX(18px);height:88%}
 .rk img:nth-child(2){transform:translateY(-6px);z-index:2}
 .rk img:nth-child(3){transform:rotate(9deg) translateX(-18px);height:88%}
 @media(min-width:860px){.hero .wrap{grid-template-columns:1.1fr 1fr;align-items:center}.rk{height:340px}}
+@media(max-width:859px){.hero p.sub{font-size:15px;margin-top:10px}.badges{display:none}.hero h1{font-size:30px}}
 .badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
 .badges span{font-size:12px;font-weight:600;border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 12px}
 .quiz{padding:22px 0 8px;scroll-margin-top:70px}
@@ -58,9 +59,9 @@ a{color:inherit}
 @keyframes bl{0%,60%,100%{opacity:.3}30%{opacity:1}}
 #opts{display:grid;gap:10px;padding:6px 16px 16px}
 #opts:empty{display:none}
-#opts button{font:600 15.5px "Noto Sans",sans-serif;text-align:left;border:1.5px solid var(--ink);background:#fff;color:var(--ink);padding:15px 16px;border-radius:14px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;transition:.15s}
-#opts button:after{content:"→";opacity:.5}
-#opts button:hover,#opts button:active{background:var(--ink);color:#fff}
+#opts button:not(.bk){font:600 15.5px "Noto Sans",sans-serif;text-align:left;border:1.5px solid var(--ink);background:#fff;color:var(--ink);padding:15px 16px;border-radius:14px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;transition:.15s}
+#opts button:not(.bk):after{content:"→";opacity:.5}
+#opts button:not(.bk):hover,#opts button:not(.bk):active{background:var(--ink);color:#fff}
 .free{display:flex;gap:8px;padding:10px 12px;border-top:1px solid var(--line);background:#fafbfb}
 .free input{flex:1;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font:400 15px "Noto Sans",sans-serif;background:#fff;outline:none;min-width:0}
 .free input:focus{border-color:var(--ink)}
@@ -87,17 +88,17 @@ a{color:inherit}
 .pr .v{font:800 28px "Noto Sans Display";letter-spacing:-.02em}
 .pr .px{font-size:14px;font-weight:700;color:#0f7a3d}
 .pr2{font-size:13px;color:var(--mut)}
-.cta{display:block;text-align:center;text-decoration:none;background:var(--ink);color:#fff;font:700 14px "Noto Sans";text-transform:uppercase;letter-spacing:.06em;border-radius:12px;padding:16px;margin-top:14px}
+.cta{display:block;text-align:center;text-decoration:none;background:var(--ink);color:#fff;font:700 14px "Noto Sans";text-transform:uppercase;letter-spacing:.06em;border-radius:8px;padding:16px;margin-top:14px}
 .cta:hover{background:#000}
 .cta.o{background:#fff;color:var(--ink);border:1.5px solid var(--ink);margin-top:4px}
-.again{align-self:center;background:none;border:0;color:var(--mut);font:600 13px "Noto Sans";text-decoration:underline;cursor:pointer;padding:6px}
-section.s{padding:44px 0 6px;scroll-margin-top:70px}
+.res.alt.col .pic,.res.alt.col .why,.res.alt.col .chips,.res.alt.col .st{display:none}.res.alt .tg{display:none;width:100%;background:none;border:0;font:600 13px 'Noto Sans';text-decoration:underline;color:var(--mut);cursor:pointer;padding:8px 0 0;text-align:left}.res.alt.col .tg{display:block}.bk{background:none;border:0;color:var(--mut);font:600 13px 'Noto Sans';text-decoration:underline;cursor:pointer;padding:4px 16px 12px;text-align:left}.stp{font-size:12px;font-weight:700;color:var(--mut);letter-spacing:.08em;text-transform:uppercase;padding:12px 16px 0}.wa{display:none}.wa.show{display:block}.again{align-self:center;background:none;border:0;color:var(--mut);font:600 13px "Noto Sans";text-decoration:underline;cursor:pointer;padding:6px}
+section.s{padding:32px 0 6px;scroll-margin-top:70px}
 section.s h2{font-size:clamp(26px,6vw,36px);line-height:1.1;font-weight:700}
 section.s .lead{color:var(--mut);margin-top:10px;max-width:620px}
 .k3{display:grid;gap:12px;margin-top:20px}
 @media(min-width:760px){.k3{grid-template-columns:repeat(3,1fr)}}
 .k3 div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
-.k3 b{font:800 30px "Noto Sans Display";display:block;background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+.k3 b{font:800 26px "Noto Sans Display";display:block;color:var(--ink)}
 .k3 p{font-size:14.5px;color:#3c4043;margin-top:4px}
 .proof{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0 16px}
 .proof div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 8px;text-align:center;font-size:12px;color:var(--mut)}
@@ -140,11 +141,10 @@ footer p{font-size:13px;opacity:.75;margin-top:10px}
 
 <section class="quiz" id="consultor"><div class="wrap">
 <div class="panel">
-<div class="ph"><div class="av"><img src="https://totalbeachtennis.com.br/cdn/shop/t/46/assets/footer-logo.png" alt=""></div><div><b>Consultor virtual da Total Beach Tennis</b><small><span class="on"></span>Online agora</small></div></div>
-<div class="prog"><i id="pg"></i></div>
+<div class="ph"><div class="av"><img src="https://totalbeachtennis.com.br/cdn/shop/t/46/assets/footer-logo.png" alt=""></div><div><b>Consultor virtual da Total Beach Tennis</b><small><span class="on"></span>Atendimento virtual</small></div></div>
+<div class="prog"><i id="pg"></i></div><div class="stp" id="stp">Pergunta 1 de 3</div>
 <div id="log" aria-live="polite"></div>
 <div id="opts"></div>
-<form class="free" id="f"><input id="t" placeholder="Prefere escrever? Conte seu jogo aqui" autocomplete="off"><button>Enviar</button></form>
 </div>
 </div></section>
 
@@ -199,32 +199,32 @@ var S={},step=0,busy=false;
 var log=document.getElementById('log'),opts=document.getElementById('opts'),pg=document.getElementById('pg');
 function ev(n,d){try{(window.dataLayer=window.dataLayer||[]).push(Object.assign({event:n},d||{}));if(window.fbq)fbq('trackCustom',n,d||{})}catch(e){}}
 function fmt(v){return 'R$ '+v.toFixed(2).replace('.',',').replace(',00','').replace(/\B(?=(\d{3})+(?!\d))/g,'.')}
-function prog(){pg.style.width=Math.round(step/Q.length*100)+'%'}
+function prog(){pg.style.width=Math.round(step/Q.length*100)+'%';document.getElementById('stp').textContent=step<Q.length?'Pergunta '+(step+1)+' de '+Q.length:'Resultado'}
 function add(t,c){var d=document.createElement('div');d.className='m '+c;d.textContent=t;log.appendChild(d);return d}
 function bot(t,cb){busy=true;var d=document.createElement('div');d.className='m b typing';d.innerHTML='<span></span><span></span><span></span>';log.appendChild(d);setTimeout(function(){d.remove();add(t,'b');busy=false;cb&&cb()},600)}
-function ask(){if(step>=Q.length)return result();var q=Q[step];bot(q.q,function(){opts.innerHTML='';q.o.forEach(function(x){var b=document.createElement('button');b.type='button';b.textContent=x;b.onclick=function(){if(busy)return;pick(q.k,x)};opts.appendChild(b)})})}
+function ask(){if(step>=Q.length)return result();var q=Q[step];bot(q.q,function(){opts.innerHTML='';q.o.forEach(function(x){var b=document.createElement('button');b.type='button';b.textContent=x;b.onclick=function(){if(busy)return;pick(q.k,x)};opts.appendChild(b)});if(step>0){var bk=document.createElement('button');bk.type='button';bk.className='bk';bk.textContent='← Voltar e mudar a resposta anterior';bk.onclick=back;opts.appendChild(bk)}opts.scrollIntoView({behavior:'smooth',block:'nearest'})})}
+function back(){if(busy)return;step--;var ks=Q.slice(0,step).map(function(q){return q.k});var keep={};ks.forEach(function(k){keep[k]=S[k]});S=keep;log.innerHTML='';opts.innerHTML='';add('Oi! Sou o consultor virtual da Total Beach Tennis.','b');Q.slice(0,step).forEach(function(q){add(q.q,'b');add(S[q.k],'u')});prog();ask()}
 function pick(k,v){opts.innerHTML='';S[k]=v;add(v,'u');ev('QuizStep',{step:k,answer:v});step++;prog();ask()}
-document.getElementById('f').onsubmit=function(e){e.preventDefault();var i=document.getElementById('t'),v=i.value.trim();if(!v||busy)return;i.value='';add(v,'u');S.livre=(S.livre||'')+' '+v;ev('QuizFreeText');bot('Anotei. Escolha uma das opções acima para eu continuar.')};
 function rec(){var t=S.tipo,s=S.sensacao,n=S.nivel,a,b;
-if(t==='Acessível'){a='fun';b='tit'}
+if(t==='Acessível'){if(n==='Jogo campeonatos'){a='tit';b='mat'}else{a='fun';b='tit'}}
 else if(t==='Intermediária'){if(s==='Mais controle'){a='tit';b='mat'}else{a='mat';b='tit'}}
 else{if(s==='Mais controle'){a='gol';b='mat'}else if(s==='Mais potência'){a='vio';b='mat'}else{a='vio';b='gol'}}
 if(n==='Estou começando'&&t==='Topo de linha')b='tit';return[a,b]}
 var NV={'Estou começando':'está começando','Jogo toda semana':'joga toda semana','Jogo campeonatos':'joga campeonatos'};
-function card(k,alt){var p=P[k],d=document.createElement('div');d.className='res '+(alt?'alt':'main');
+function card(k,alt){var p=P[k],d=document.createElement('div');d.className='res '+(alt?'alt col':'main');
 var li=[];
 if(!alt)li.push('Para quem '+NV[S.nivel]+', busca '+(S.sensacao==='Não sei'?'uma escolha segura':S.sensacao.toLowerCase())+' e quer uma raquete '+S.tipo.toLowerCase());
 li.push(p.w);li.push(p.x);li.push('320 g, balanço equilibrado, acompanha capa');
-d.innerHTML='<span class="tag">'+(alt?'Alternativa':'Melhor para o seu jogo')+'</span><div class="pic"><img src="'+FI+p.i+'&width=700" alt="'+p.n+'"><video controls playsinline preload="none" src="'+V+p.v+'"></video><button class="pl" type="button">&#9654; Ver vídeo</button></div><div class="bd"><h3>'+p.n+'</h3><div class="st">★★★★★ <b>'+p.r+'</b> <span>('+p.rn+' avaliações no site)</span></div><ul class="why">'+li.map(function(x){return'<li>'+x+'</li>'}).join('')+'</ul><div class="chips"><span>'+p.fu+'</span><span>22 mm</span><span>EVA PRO</span></div><div class="pr"><span class="v">'+fmt(p.pr)+'</span><span class="px">'+fmt(p.px)+' no Pix</span></div><div class="pr2">ou em até 12x de '+fmt(p.pr/12)+'</div><a class="cta" target="_blank" rel="noopener" data-k="'+k+'" href="'+B+p.u+'?utm_source=meta&utm_medium=paid&utm_campaign=consultor&utm_content='+k+'">Comprar esta raquete</a></div>';
+d.innerHTML='<span class="tag">'+(alt?'Alternativa':'Melhor para o seu jogo')+'</span><div class="pic"><img src="'+FI+p.i+'&width=700" alt="'+p.n+'"><video controls playsinline preload="none" src="'+V+p.v+'"></video><button class="pl" type="button">&#9654; Ver vídeo</button></div><div class="bd"><h3>'+p.n+'</h3><div class="st">★★★★★ <b>'+p.r+'</b> <span>('+p.rn+' avaliações no site)</span></div><ul class="why">'+li.map(function(x){return'<li>'+x+'</li>'}).join('')+'</ul><div class="chips"><span>'+p.fu+'</span><span>22 mm</span><span>EVA PRO</span></div><div class="pr"><span class="v">'+fmt(p.pr)+'</span><span class="px">'+fmt(p.px)+' no Pix</span></div><div class="pr2">ou em até 12x de '+fmt(p.pr/12)+'</div>'+(alt?'<button type="button" class="tg">Ver detalhes desta alternativa</button>':'')+'<a class="cta" target="_blank" rel="noopener" data-k="'+k+'" href="'+B+p.u+'?utm_source=meta&utm_medium=paid&utm_campaign=consultor&utm_content='+k+'">Comprar esta raquete</a></div>';
 var pic=d.querySelector('.pic');pic.onclick=function(){if(!pic.classList.contains('play')){pic.classList.add('play');pic.querySelector('video').play().catch(function(){})}};
-d.querySelector('.cta').onclick=function(){ev('QuizAddToBag',{produto:k})};
+d.querySelector('.cta').onclick=function(){ev('QuizAddToBag',{produto:k})};var tg=d.querySelector('.tg');if(tg)tg.onclick=function(){d.classList.remove('col')};
 log.appendChild(d)}
 function result(){bot('Pronto. Com base nas suas respostas, separei duas opções.',function(){var r=rec();ev('QuizComplete',{rec:r[0],alt:r[1]});card(r[0],false);card(r[1],true);
 var tx='Olá! Usei o consultor do site. Meu perfil: '+S.nivel+', '+S.sensacao+', raquete '+S.tipo+'. Recomendou: '+P[r[0]].n+' (alternativa: '+P[r[1]].n+'). Quero tirar uma dúvida.';
 var w=document.createElement('a');w.className='cta o';w.target='_blank';w.rel='noopener';w.textContent='Tirar dúvida no WhatsApp';w.href='https://wa.me/5511996428800?text='+encodeURIComponent(tx);w.onclick=function(){ev('whatsapp_click')};log.appendChild(w);
 add('Frete grátis para todo o Brasil. Digite o CEP no carrinho para ver o prazo. Em São Paulo capital, pedido feito até 16h pode chegar no mesmo dia (serviço em teste).','b note');
 var ag=document.createElement('button');ag.type='button';ag.className='again';ag.textContent='Refazer o consultor';ag.onclick=function(){log.innerHTML='';S={};step=0;prog();bot('Vamos de novo.',ask)};log.appendChild(ag);
-document.getElementById('wafix').href=w.href;
+var wf=document.getElementById('wafix');wf.href=w.href;wf.classList.add('show');
 var first=log.querySelector('.res');if(first)setTimeout(function(){first.scrollIntoView({behavior:'smooth',block:'start'})},150)})}
 ev('QuizStart');
 bot('Oi! Sou o consultor virtual da Total Beach Tennis. Vou te ajudar a não errar na escolha da raquete.',ask);
