@@ -195,7 +195,7 @@ var Q=[
 {k:'sensacao',q:'O que você mais quer melhorar no seu jogo?',o:['Mais controle','Equilíbrio','Mais potência','Não sei']},
 {k:'tipo',q:'Que tipo de raquete você procura?',o:['Acessível','Intermediária','Topo de linha']}
 ];
-var S={},step=0,busy=false;function UT(k){var q=new URLSearchParams(location.search),o=new URLSearchParams();['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid'].forEach(function(n){if(q.get(n))o.set(n,q.get(n))});if(!o.get('utm_source')){o.set('utm_source','meta');o.set('utm_medium','paid');o.set('utm_campaign','consultor')}if(!o.get('utm_content'))o.set('utm_content',k);return o.toString()}
+var S={},step=0,busy=false;function UT(k){var q=new URLSearchParams(location.search),o=new URLSearchParams();['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid'].forEach(function(n){if(q.get(n))o.set(n,q.get(n))});if(!o.get('utm_source')){o.set('utm_source','site');o.set('utm_medium','consultor');o.set('utm_campaign','consultor')}if(!o.get('utm_content'))o.set('utm_content',k);return o.toString()}
 var log=document.getElementById('log'),opts=document.getElementById('opts'),pg=document.getElementById('pg');
 function ev(n,d){try{(window.dataLayer=window.dataLayer||[]).push(Object.assign({event:n},d||{}));if(window.fbq)fbq('trackCustom',n,d||{})}catch(e){}}
 function fmt(v){return 'R$ '+v.toFixed(2).replace('.',',').replace(',00','').replace(/\B(?=(\d{3})+(?!\d))/g,'.')}
@@ -203,8 +203,8 @@ function prog(){pg.style.width=Math.round(step/Q.length*100)+'%';document.getEle
 function add(t,c){var d=document.createElement('div');d.className='m '+c;d.textContent=t;log.appendChild(d);return d}
 function bot(t,cb){busy=true;var d=document.createElement('div');d.className='m b typing';d.innerHTML='<span></span><span></span><span></span>';log.appendChild(d);setTimeout(function(){d.remove();add(t,'b');busy=false;cb&&cb()},600)}
 function ask(){if(step>=Q.length)return result();var q=Q[step];bot(q.q,function(){opts.innerHTML='';q.o.forEach(function(x){var b=document.createElement('button');b.type='button';b.textContent=x;b.onclick=function(){if(busy)return;pick(q.k,x)};opts.appendChild(b)});if(step>0){var bk=document.createElement('button');bk.type='button';bk.className='bk';bk.textContent='← Voltar e mudar a resposta anterior';bk.onclick=back;opts.appendChild(bk)}if(step>0)opts.scrollIntoView({behavior:'smooth',block:'nearest'})})}
-function back(){if(busy)return;step--;var ks=Q.slice(0,step).map(function(q){return q.k});var keep={};ks.forEach(function(k){keep[k]=S[k]});S=keep;log.innerHTML='';opts.innerHTML='';Q.slice(0,step).forEach(function(q){add(q.q,'b');add(S[q.k],'u')});prog();ask()}
-var started=false;function pick(k,v){if(!started){started=true;ev('QuizStart')}opts.innerHTML='';S[k]=v;add(v,'u');ev('QuizStep',{step:k,answer:v});step++;prog();ask()}
+function back(){if(busy)return;step--;var ks=Q.slice(0,step).map(function(q){return q.k});var keep={};ks.forEach(function(k){keep[k]=S[k]});S=keep;log.innerHTML='';opts.innerHTML='';Q.slice(0,step).forEach(function(q){add(q.q,'b');add(S[q.k],'u')});prog();document.getElementById('consultor').scrollIntoView({behavior:'smooth',block:'start'});ask()}
+var started=false;function pick(k,v){if(!started){started=true;ev('QuizStart')}opts.innerHTML='';S[k]=v;add(v,'u');ev('QuizStep',{step:k,answer:v});step++;prog();document.getElementById('consultor').scrollIntoView({behavior:'smooth',block:'start'});ask()}
 function rec(){var t=S.tipo,s=S.sensacao,n=S.nivel,a,b;
 if(t==='Acessível'){a='fun';b='tit'}
 else if(t==='Intermediária'){if(s==='Mais controle'){a='tit';b='mat'}else{a='mat';b='tit'}}
@@ -222,12 +222,13 @@ log.appendChild(d)}
 function result(){bot('Pronto. Com base nas suas respostas, separei duas opções.',function(){var r=rec();ev('QuizComplete',{rec:r[0],alt:r[1]});card(r[0],false);card(r[1],true);
 var tx='Olá! Usei o consultor do site. Meu perfil: '+S.nivel+', '+S.sensacao+', raquete '+S.tipo+'. Recomendou: '+P[r[0]].n+' (alternativa: '+P[r[1]].n+'). Quero tirar uma dúvida.';
 var w=document.createElement('a');w.className='cta o';w.target='_blank';w.rel='noopener';w.textContent='Tirar dúvida no WhatsApp';w.href='https://wa.me/5511996428800?text='+encodeURIComponent(tx);w.onclick=function(){ev('whatsapp_click')};log.appendChild(w);
-add('Frete grátis para todo o Brasil. Digite o CEP no carrinho para ver o prazo. Em São Paulo capital, pedido feito até 16h pode chegar no mesmo dia (sujeito à disponibilidade no checkout).','b note');
+add('Frete grátis para todo o Brasil. Digite o CEP no carrinho para ver o prazo. Preço e disponibilidade são confirmados na loja. Em São Paulo capital, pedido feito até 16h pode chegar no mesmo dia (sujeito à disponibilidade no checkout).','b note');
 var ag=document.createElement('button');ag.type='button';ag.className='again';ag.textContent='Refazer o consultor';ag.onclick=function(){document.getElementById('wafix').classList.remove('show');log.innerHTML='';S={};step=0;prog();document.getElementById('consultor').scrollIntoView({behavior:'smooth',block:'start'});ask()};log.appendChild(ag);
 var wf=document.getElementById('wafix');wf.href=w.href;wf.classList.add('show');
 var first=log.querySelector('.res');if(first)setTimeout(function(){first.scrollIntoView({behavior:'smooth',block:'start'})},150)})}
 
 ask();
+var lj=document.querySelector('.hd .loja');if(lj){var qq=UT('loja');lj.href=lj.href.split('?')[0]+'?'+qq}
 </script>
 </body>
 </html>
