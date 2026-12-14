@@ -12,7 +12,7 @@
 <style>
 :root{--ink:#121212;--bg:#f8f9fa;--card:#fff;--mut:#5f6368;--line:#e4e6e8;--g:linear-gradient(120deg,#fb33a6,#7f48b0 55%,#3091d3)}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth}html,body{overflow-x:clip}
 body{font-family:"Noto Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased}
 h1,h2,h3{font-family:"Noto Sans Display","Noto Sans",system-ui,sans-serif;letter-spacing:-.02em}
 a{color:inherit}
@@ -26,13 +26,13 @@ a{color:inherit}
 .hd .loja{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;border:1.5px solid var(--ink);border-radius:8px;padding:8px 12px;text-decoration:none}
 @media(max-width:700px){.hd nav{display:none}}
 .hero{padding:30px 0 10px}
-.hero .wrap{display:grid;gap:22px}
+.hero .wrap{display:grid;gap:22px}.hero .wrap>*{min-width:0}.hero{overflow:hidden}
 .eyebrow{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin-bottom:10px}
 .hero h1{font-size:clamp(32px,8vw,54px);line-height:1.04;font-weight:700}
 .hero h1 em{font-style:normal;background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero p.sub{margin-top:14px;font-size:16px;color:var(--mut);max-width:520px}
 .rk{display:flex;justify-content:center;align-items:flex-end;height:210px;margin-top:6px}
-.rk img{height:100%;width:auto;object-fit:contain;filter:drop-shadow(0 10px 14px rgba(0,0,0,.18))}
+.rk img{mix-blend-mode:multiply;height:100%;width:auto;object-fit:contain;filter:drop-shadow(0 10px 14px rgba(0,0,0,.18))}
 .rk img:nth-child(1){transform:rotate(-9deg) translateX(18px);height:88%}
 .rk img:nth-child(2){transform:translateY(-6px);z-index:2}
 .rk img:nth-child(3){transform:rotate(9deg) translateX(-18px);height:88%}
@@ -70,7 +70,7 @@ a{color:inherit}
 .res .tag{display:inline-block;margin:14px 14px 0;background:var(--ink);color:#fff;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;border-radius:999px}
 .res.alt .tag{background:#fff;color:var(--ink);border:1px solid var(--ink)}
 .pic{position:relative;background:#fff;display:flex;justify-content:center;padding:6px 10px 0;cursor:pointer}
-.pic img{height:230px;max-width:100%;object-fit:contain}
+.pic img{mix-blend-mode:multiply;height:230px;max-width:100%;object-fit:contain}
 .pic video{width:100%;max-height:420px;background:#000;border-radius:12px;display:none}
 .pic.play img{display:none}.pic.play video{display:block}
 .pic .pl{position:absolute;right:14px;bottom:10px;background:var(--ink);color:#fff;font:700 11px "Noto Sans";letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:8px 12px;border:0;cursor:pointer}
@@ -186,9 +186,9 @@ var B='https://totalbeachtennis.com.br',V=B+'/cdn/shop/videos/c/vp/',FI=B+'/cdn/
 var P={
 fun:{i:'Raquete-de-Beach-Tennis-Carbono-Total-Fun-Capa-Total-Beach-Tennis-34053442863253.jpg?v=1772382761',r:'4,8',rn:81,n:'Total Fun',pr:689,px:654.55,fu:'28 furos',u:'/products/raquete-de-beach-tennis-carbono-total-fun',v:'69930f115c664a9aaaa143a9bd8ec478/69930f115c664a9aaaa143a9bd8ec478.HD-1080p-7.2Mbps-63333185.mp4',w:'Indicada pela loja para iniciantes e intermediários',x:'A porta de entrada mais acessível da linha'},
 tit:{i:'Raquete-Beach-Tennis-Total-Titanium-Carbono-3k-Capa-Total-Beach-Tennis-34049191772309.jpg?v=1772382761',r:'4,7',rn:18,n:'Total Titanium 3K',pr:979,px:930.05,fu:'48 furos',u:'/products/raquete-beach-tennis-total-titanium',v:'2fe99e884e444e27bddea8bf1ae52543/2fe99e884e444e27bddea8bf1ae52543.HD-1080p-7.2Mbps-63733022.mp4',w:'Serve a todos os níveis',x:'Leve, com reforço de titânio e redução de vibração'},
-mat:{i:'Raquete-Beach-Tennis-Carbono-3k-Total-Match-Capa-Total-Beach-Tennis-34053729681557.jpg?v=1772382777',r:'4,9',rn:23,n:'Total Match 3K',pr:989,px:939.55,fu:'48 furos',u:'/products/raquete-beach-tennis-carbono-3k-total-match',v:'bd05c6236d3e41f3847c4ba11dc724ba/bd05c6236d3e41f3847c4ba11dc724ba.HD-1080p-7.2Mbps-63332931.mp4',w:'Carbono 3K de uso geral',x:'48 furos, uma escolha equilibrada para quem quer evoluir'},
-gol:{i:'Raquete-Beach-Tennis-Carbono-18k-Total-Evolution-Golden-Capa-Total-Beach-Tennis-34054264586389.jpg?v=1772382792',r:'4,7',rn:33,n:'Total Evolution 18K Golden',pr:1039,px:987.05,fu:'28 furos',u:'/products/raquete-total-evolution-carbono-18k-golden',v:'348133f5f1b54340a7262c70ac8e5675/348133f5f1b54340a7262c70ac8e5675.HD-1080p-7.2Mbps-63333310.mp4',w:'Pensada para mais controle na batida da bola',x:'Topo de linha com 28 furos'},
-vio:{i:'Evolution_Roxa_2500x2500_01_editada_jpg.jpg?v=1785930815',r:'5,0',rn:15,n:'Total Evolution 18K Violeta',pr:1029,px:977.55,fu:'48 furos',u:'/products/raquete-beach-tennis-carbono-18k-total-evolution',v:'d745abc70e4b4ffaaf96ceb55333687e/d745abc70e4b4ffaaf96ceb55333687e.HD-1080p-7.2Mbps-63333222.mp4',w:'Proposta de potência e controle no mesmo conjunto',x:'Topo de linha com 48 furos'}
+mat:{i:'Raquete-Beach-Tennis-Carbono-3k-Total-Match-Capa-Total-Beach-Tennis-34053729681557.jpg?v=1772382777',r:'4,9',rn:23,n:'Total Match 3K',pr:989,px:939.55,fu:'48 furos',u:'/products/raquete-beach-tennis-carbono-3k-total-match',v:'bd05c6236d3e41f3847c4ba11dc724ba/bd05c6236d3e41f3847c4ba11dc724ba.HD-1080p-7.2Mbps-63332931.mp4',w:'Carbono 3K de uso geral',x:'Uma escolha equilibrada para quem quer evoluir'},
+gol:{i:'Raquete-Beach-Tennis-Carbono-18k-Total-Evolution-Golden-Capa-Total-Beach-Tennis-34054264586389.jpg?v=1772382792',r:'4,7',rn:33,n:'Total Evolution 18K Golden',pr:1039,px:987.05,fu:'28 furos',u:'/products/raquete-total-evolution-carbono-18k-golden',v:'348133f5f1b54340a7262c70ac8e5675/348133f5f1b54340a7262c70ac8e5675.HD-1080p-7.2Mbps-63333310.mp4',w:'Pensada para mais controle na batida da bola',x:'Linha Evolution 18K, a de topo da loja'},
+vio:{i:'Evolution_Roxa_2500x2500_01_editada_jpg.jpg?v=1785930815',r:'5,0',rn:15,n:'Total Evolution 18K Violeta',pr:1029,px:977.55,fu:'48 furos',u:'/products/raquete-beach-tennis-carbono-18k-total-evolution',v:'d745abc70e4b4ffaaf96ceb55333687e/d745abc70e4b4ffaaf96ceb55333687e.HD-1080p-7.2Mbps-63333222.mp4',w:'Proposta de potência e controle no mesmo conjunto',x:'Linha Evolution 18K, a de topo da loja'}
 };
 var Q=[
 {k:'nivel',q:'Para começar: qual é o seu nível hoje?',o:['Estou começando','Jogo toda semana','Jogo campeonatos']},
