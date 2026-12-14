@@ -37,7 +37,7 @@ a{color:inherit}
 .rk img:nth-child(2){transform:translateY(-6px);z-index:2}
 .rk img:nth-child(3){transform:rotate(9deg) translateX(-18px);height:88%}
 @media(min-width:860px){.hero .wrap{grid-template-columns:1.1fr 1fr;align-items:center}.rk{height:340px}}
-@media(max-width:859px){.hero p.sub{font-size:15px;margin-top:10px}.badges{display:none!important}.hero h1{font-size:30px}}
+@media(max-width:859px){.rk,.hero .mini,.hero .eyebrow{display:none!important}.hero{padding:8px 0 0}.hero h1{font-size:25px}.hero p.sub{font-size:14px;margin-top:6px}.quiz{padding-top:8px}.ann{font-size:11px;padding:5px 8px}.badges{display:none!important}}
 .badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
 .badges span{font-size:12px;font-weight:600;border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 12px}
 .quiz{padding:12px 0 8px;scroll-margin-top:70px}
@@ -128,9 +128,9 @@ footer p{font-size:13px;opacity:.75;margin-top:10px}
 <section class="hero" id="topo"><div class="wrap">
 <div>
 <span class="eyebrow">Consultor virtual · grátis · sem cadastro</span>
-<h1>Não sabe qual raquete escolher? Descubra <em>a sua</em> em 1 minuto.</h1>
-<p class="sub">Responda algumas perguntas rápidas e encontre a raquete ideal para o seu estilo de jogo.</p>
-<div class="mini">★★★★★ Raquetes recomendadas com notas de 4,7 a 5,0 no site da loja</div><div class="badges"><span>1 ano de garantia</span><span>30 dias de troca</span><span>5% off no Pix</span></div>
+<h1>A raquete certa para o <em>seu jogo</em> em 1 minuto.</h1>
+<p class="sub">Responda 5 perguntas rápidas e receba a recomendação para o seu nível e o seu estilo de jogo.</p>
+<div class="mini">★★★★★ Notas de 4,7 a 5,0 no site da loja</div><div class="badges"><span>1 ano de garantia</span><span>Frete grátis</span><span>5% off no Pix</span></div>
 </div>
 <div class="rk" aria-hidden="true">
 <img src="https://totalbeachtennis.com.br/cdn/shop/files/Evolution_Roxa_2500x2500_01_editada_jpg.jpg?v=1785930815&width=500" alt="">
@@ -157,7 +157,7 @@ footer p{font-size:13px;opacity:.75;margin-top:10px}
 
 <section class="s" id="como"><div class="wrap">
 <h2>3K, 12K ou 18K: o que isso quer dizer?</h2>
-<p class="lead">É a quantidade de filamentos de carbono em cada feixe da fibra. Número maior não quer dizer raquete melhor. A sensação em quadra vem do conjunto.</p>
+<p class="lead">É a quantidade de filamentos de carbono em cada feixe da fibra. Número maior não quer dizer raquete melhor. A sensação em quadra vem do conjunto.</p><p class="lead" style="margin-top:8px"><b>Conforto:</b> trama mais firme dá batida mais seca; trama mais macia dá toque mais confortável. Se conforto é prioridade para você, o consultor indica as opções de toque mais macio. Se tiver dor ao jogar, procure orientação profissional.</p>
 <div class="k3">
 <div><b>Carbono</b><p>O tipo de fibra muda o toque: mais firme ou mais macio na batida.</p></div>
 <div><b>Furos</b><p>28 ou 48 furos mudam a resposta da raquete e a sensação no ar.</p></div>
@@ -169,7 +169,7 @@ footer p{font-size:13px;opacity:.75;margin-top:10px}
 <section class="s" id="garantia"><div class="wrap">
 <h2>Compra com segurança</h2>
 <details open><summary>Garantia de 1 ano</summary><p>1 ano de garantia de fábrica, contra defeito de fabricação.</p></details>
-<details><summary>Troca em 30 dias</summary><p>Você tem 30 dias para pedir a troca ou devolução, conforme a política da loja.</p></details>
+<details><summary>Troca e devolução</summary><p>Seguem a política oficial da loja, disponível no rodapé do site. Em caso de dúvida, fale com a gente no WhatsApp antes de comprar.</p></details><details><summary>Confirmação de identidade no pagamento</summary><p>Para proteger você contra compras indevidas, o sistema de pagamento (Appmax) ou o seu banco pode pedir uma confirmação rápida de titularidade depois do pedido. É um procedimento padrão de segurança. Nunca pedimos a sua senha. Na dúvida, chame a gente no WhatsApp.</p></details>
 <details><summary>Frete e prazo</summary><p>Frete grátis para todo o Brasil. Em São Paulo capital, pedido feito até 16h pode chegar no mesmo dia (sujeito à disponibilidade no checkout).</p></details>
 <details><summary>Dúvidas? Fale com a gente</summary><p>Atendimento pelo WhatsApp: <a href="https://wa.me/5511996428800"><b>(11) 99642-8800</b></a>.</p></details>
 <a class="cta2" href="#consultor">Descobrir minha raquete</a></div></section>
@@ -216,7 +216,7 @@ else if(t==='Acessível'){a='fun';b='tit'}
 else if(t==='Intermediária'){if(s==='Mais controle'){a='tit';b='mat'}else{a='mat';b='tit'}}
 else{if(s==='Mais controle'){a='gol';b='mat'}else if(s==='Mais potência'){a='vio';b='mat'}else{a='vio';b='gol'}}
 if(n==='Estou começando'&&t==='Topo de linha')b='tit';
-if(S.toque==='Toque mais macio e confortável'&&a==='vio'){a='mat';b='tit'}
+if((n==='Estou começando'||S.toque==='Toque mais macio e confortável')&&(a==='vio'||a==='gol')){a='mat';b='tit'}if((n==='Estou começando'||S.toque==='Toque mais macio e confortável')&&(b==='vio'||b==='gol'))b='tit';if(a===b)b=a==='mat'?'tit':'mat';
 if(S.raq==='Tenho uma, mas não me adaptei'&&a==='gol'&&n!=='Jogo campeonatos'){a='mat';b='gol'}
 return[a,b]}
 function tie(){var r=base(),k=r.slice().sort().join();if(k==='mat,tit')return{k:'desempate',q:'Qual destes diferenciais chama mais a sua atenção?',o:['Estrutura reforçada com titânio','Versátil, com boa saída de bola','Não tenho preferência']};if(k==='gol,vio'&&S.sensacao!=='Mais controle'&&S.sensacao!=='Mais potência')return{k:'desempate',q:'Qual acabamento você prefere?',o:['Dourado holográfico','Violeta holográfico','Tanto faz']};return null}
