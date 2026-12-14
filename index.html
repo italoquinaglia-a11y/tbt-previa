@@ -142,7 +142,7 @@ footer p{font-size:13px;opacity:.75;margin-top:10px}
 <section class="quiz" id="consultor"><div class="wrap">
 <div class="panel">
 <div class="ph"><div class="av"><img src="https://totalbeachtennis.com.br/cdn/shop/t/46/assets/footer-logo.png" alt=""></div><div><b>Consultor virtual da Total Beach Tennis</b><small>Atendimento virtual</small></div></div>
-<div class="prog"><i id="pg"></i></div><div class="stp" id="stp">Pergunta 1 de 3</div>
+<div class="prog"><i id="pg"></i></div><div class="stp" id="stp">Pergunta 1</div>
 <div id="log" aria-live="polite"></div>
 <div id="opts"></div>
 </div>
@@ -191,39 +191,42 @@ gol:{i:'Raquete-Beach-Tennis-Carbono-18k-Total-Evolution-Golden-Capa-Total-Beach
 vio:{i:'Evolution_Roxa_2500x2500_01_editada_jpg.jpg?v=1785930815',r:'5,0',rn:15,n:'Total Evolution 18K Violeta',pr:1029,px:977.55,fu:'48 furos',u:'/products/raquete-beach-tennis-carbono-18k-total-evolution',v:'d745abc70e4b4ffaaf96ceb55333687e/d745abc70e4b4ffaaf96ceb55333687e.HD-1080p-7.2Mbps-63333222.mp4',w:'Proposta de potência e controle no mesmo conjunto',x:'Linha Evolution 18K, a de topo da loja'}
 };
 var Q=[
-{k:'nivel',q:'Oi! Sou o consultor virtual da Total Beach Tennis. Vamos encontrar a sua raquete. Qual é o seu nível de jogo?',o:['Estou começando','Já tenho experiência','Jogo campeonatos']},
+{k:'nivel',q:'Oi! Sou o consultor virtual da Total Beach Tennis. Vamos encontrar a sua raquete. Qual é o seu nível de jogo?',o:['Estou começando','Já jogo e quero evoluir','Tenho bastante experiência','Jogo campeonatos']},
 {k:'sensacao',q:'O que você mais quer melhorar no seu jogo?',o:['Mais controle','Equilíbrio','Mais potência','Não sei']},
-{k:'tipo',q:'Que tipo de raquete você procura?',o:['Acessível','Intermediária','Topo de linha']}
+{k:'tipo',q:'Que tipo de raquete você procura?',o:['Acessível','Intermediária','Topo de linha','Sem preferência']}
 ];
 var S={},step=0,busy=false;function UT(k){var q=new URLSearchParams(location.search),o=new URLSearchParams();['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid'].forEach(function(n){if(q.get(n))o.set(n,q.get(n))});if(!o.get('utm_source')){o.set('utm_source','site');o.set('utm_medium','consultor');o.set('utm_campaign','consultor')}if(!o.get('utm_content'))o.set('utm_content',k);return o.toString()}
 var log=document.getElementById('log'),opts=document.getElementById('opts'),pg=document.getElementById('pg');
 function ev(n,d){try{(window.dataLayer=window.dataLayer||[]).push(Object.assign({event:n},d||{}));if(window.fbq)fbq('trackCustom',n,d||{})}catch(e){}}
 function fmt(v){return 'R$ '+v.toFixed(2).replace('.',',').replace(',00','').replace(/\B(?=(\d{3})+(?!\d))/g,'.')}
-function prog(){pg.style.width=Math.round(step/Q.length*100)+'%';document.getElementById('stp').textContent=step<Q.length?'Pergunta '+(step+1)+' de '+Q.length:'Resultado'}
+function prog(){pg.style.width=(done?100:Math.min(90,Math.round((step+1)/4*100)))+'%';document.getElementById('stp').textContent=done?'Resultado':'Pergunta '+(step+1)}
 function add(t,c){var d=document.createElement('div');d.className='m '+c;d.textContent=t;log.appendChild(d);return d}
 function bot(t,cb){busy=true;var d=document.createElement('div');d.className='m b typing';d.innerHTML='<span></span><span></span><span></span>';log.appendChild(d);setTimeout(function(){d.remove();add(t,'b');busy=false;cb&&cb()},600)}
-function ask(){if(step>=Q.length)return result();var q=Q[step];bot(q.q,function(){opts.innerHTML='';q.o.forEach(function(x){var b=document.createElement('button');b.type='button';b.textContent=x;b.onclick=function(){if(busy)return;pick(q.k,x)};opts.appendChild(b)});if(step>0){var bk=document.createElement('button');bk.type='button';bk.className='bk';bk.textContent='← Voltar e mudar a resposta anterior';bk.onclick=back;opts.appendChild(bk)}if(step>0)opts.scrollIntoView({behavior:'smooth',block:'nearest'})})}
-function back(){if(busy)return;step--;var ks=Q.slice(0,step).map(function(q){return q.k});var keep={};ks.forEach(function(k){keep[k]=S[k]});S=keep;log.innerHTML='';opts.innerHTML='';Q.slice(0,step).forEach(function(q){add(q.q,'b');add(S[q.k],'u')});prog();document.getElementById('consultor').scrollIntoView({behavior:'smooth',block:'start'});ask()}
+function ask(){var q=Q[step];if(!q&&step===Q.length)q=tie();if(!q)return result();bot(q.q,function(){opts.innerHTML='';q.o.forEach(function(x){var b=document.createElement('button');b.type='button';b.textContent=x;b.onclick=function(){if(busy)return;pick(q.k,x)};opts.appendChild(b)});if(step>0){var bk=document.createElement('button');bk.type='button';bk.className='bk';bk.textContent='← Voltar e mudar a resposta anterior';bk.onclick=back;opts.appendChild(bk)}if(step>0)opts.scrollIntoView({behavior:'smooth',block:'nearest'})})}
+function back(){if(busy)return;step--;done=false;var ks=Q.slice(0,step).map(function(q){return q.k});var keep={};ks.forEach(function(k){keep[k]=S[k]});S=keep;log.innerHTML='';opts.innerHTML='';Q.slice(0,step).forEach(function(q){add(q.q,'b');add(S[q.k],'u')});prog();document.getElementById('consultor').scrollIntoView({behavior:'smooth',block:'start'});ask()}
 var started=false;function pick(k,v){if(!started){started=true;ev('QuizStart')}opts.innerHTML='';S[k]=v;add(v,'u');ev('QuizStep',{step:k,answer:v});step++;prog();ask()}
-function rec(){var t=S.tipo,s=S.sensacao,n=S.nivel,a,b;
-if(t==='Acessível'){a='fun';b='tit'}
+function base(){var t=S.tipo,s=S.sensacao,n=S.nivel,a,b;
+if(t==='Sem preferência'){if(n==='Estou começando'){a='fun';b='tit'}else if(n==='Já jogo e quero evoluir'){a='mat';b='tit'}else{if(s==='Mais controle'){a='gol';b='mat'}else if(s==='Mais potência'){a='vio';b='mat'}else{a='mat';b='vio'}}}
+else if(t==='Acessível'){a='fun';b='tit'}
 else if(t==='Intermediária'){if(s==='Mais controle'){a='tit';b='mat'}else{a='mat';b='tit'}}
 else{if(s==='Mais controle'){a='gol';b='mat'}else if(s==='Mais potência'){a='vio';b='mat'}else{a='vio';b='gol'}}
 if(n==='Estou começando'&&t==='Topo de linha')b='tit';return[a,b]}
-var NV={'Estou começando':'está começando','Já tenho experiência':'já tem experiência','Jogo campeonatos':'joga campeonatos'};
+function tie(){var r=base(),k=r.slice().sort().join();if(k==='mat,tit')return{k:'desempate',q:'Qual destes diferenciais chama mais a sua atenção?',o:['Estrutura reforçada com titânio','Versátil, com boa saída de bola','Não tenho preferência']};if(k==='gol,vio'&&S.sensacao!=='Mais controle'&&S.sensacao!=='Mais potência')return{k:'desempate',q:'Qual acabamento você prefere?',o:['Dourado holográfico','Violeta holográfico','Tanto faz']};return null}
+function rec(){var r=base(),d=S.desempate;if(d==='Estrutura reforçada com titânio')r=['tit','mat'];else if(d==='Versátil, com boa saída de bola')r=['mat','tit'];else if(d==='Dourado holográfico')r=['gol','vio'];else if(d==='Violeta holográfico')r=['vio','gol'];return r}
+var NV={'Estou começando':'está começando','Já jogo e quero evoluir':'já joga e quer evoluir','Tenho bastante experiência':'tem bastante experiência','Jogo campeonatos':'joga campeonatos'};var done=false;
 function card(k,alt){var p=P[k],d=document.createElement('div');d.className='res '+(alt?'alt col':'main');
 var li=[];
 if(!alt)li.push('Para quem '+NV[S.nivel]+', busca '+(S.sensacao==='Não sei'?'uma escolha segura':S.sensacao.toLowerCase())+' e quer uma raquete '+S.tipo.toLowerCase());
-li.push(p.w);li.push(p.x);if(alt===false&&S.tipo==='Acessível'&&S.nivel==='Jogo campeonatos')li.push('Esta é a opção acessível da loja. Como você joga campeonatos, compare também com a alternativa, que fica numa faixa de preço acima.');
+li.push(p.w);li.push(p.x);if(!alt&&S.desempate&&S.desempate.indexOf('Não tenho')<0&&S.desempate!=='Tanto faz')li.push('Você escolheu: '+S.desempate.toLowerCase());if(alt===false&&S.tipo==='Acessível'&&S.nivel==='Jogo campeonatos')li.push('Esta é a opção acessível da loja. Como você joga campeonatos, compare também com a alternativa, que fica numa faixa de preço acima.');
 d.innerHTML='<span class="tag">'+(alt?'Alternativa':'Nossa recomendação para você')+'</span><div class="top"><h3>'+p.n+'</h3><div class="st">★★★★★ <b>'+p.r+'</b> <span>('+p.rn+' avaliações no site)</span></div></div><div class="pic"><img src="'+FI+p.i+'&width=700" alt="'+p.n+'"><video controls playsinline preload="none" src="'+V+p.v+'"></video><button class="pl" type="button">&#9654; Ver vídeo</button></div><div class="bd"><ul class="why">'+li.map(function(x){return'<li>'+x+'</li>'}).join('')+'</ul><div class="chips"><span>'+p.fu+'</span><span>22 mm</span><span>EVA PRO</span></div><div class="pr"><span class="px">'+fmt(p.px)+'<small>no Pix</small></span><span class="v">ou '+fmt(p.pr)+' no cartão</span></div><div class="pr2">ou em até 12x de '+fmt(p.pr/12)+'</div>'+(alt?'<button type="button" class="tg">Ver detalhes desta alternativa</button>':'')+'<a class="cta" data-k="'+k+'" href="'+B+p.u+'?'+UT(k)+'">Comprar esta raquete</a></div>';
 var pic=d.querySelector('.pic');pic.onclick=function(){if(!pic.classList.contains('play')){pic.classList.add('play');pic.querySelector('video').play().catch(function(){})}};
 d.querySelector('.cta').onclick=function(){ev('QuizBuyClick',{produto:k})};var tg=d.querySelector('.tg');if(tg)tg.onclick=function(){var c=d.classList.toggle('col');tg.textContent=c?'Ver detalhes desta alternativa':'Recolher detalhes'};
 log.appendChild(d)}
-function result(){bot('Pronto. Com base nas suas respostas, separei duas opções.',function(){var r=rec();ev('QuizComplete',{rec:r[0],alt:r[1]});card(r[0],false);card(r[1],true);
+function result(){done=true;prog();bot('Pronto. Com base nas suas respostas, separei duas opções.',function(){var r=rec();ev('QuizComplete',{rec:r[0],alt:r[1]});card(r[0],false);card(r[1],true);
 var tx='Olá! Usei o consultor do site. Meu perfil: '+S.nivel+', '+S.sensacao+', raquete '+S.tipo+'. Recomendou: '+P[r[0]].n+' (alternativa: '+P[r[1]].n+'). Quero tirar uma dúvida.';
 var w=document.createElement('a');w.className='cta o';w.target='_blank';w.rel='noopener';w.textContent='Tirar dúvida no WhatsApp';w.href='https://wa.me/5511996428800?text='+encodeURIComponent(tx);w.onclick=function(){ev('whatsapp_click')};log.appendChild(w);
 add('Frete grátis para todo o Brasil. Digite o CEP no carrinho para ver o prazo. Preço e disponibilidade são confirmados na loja. Em São Paulo capital, pedido feito até 16h pode chegar no mesmo dia (sujeito à disponibilidade no checkout).','b note');
-var ag=document.createElement('button');ag.type='button';ag.className='again';ag.textContent='Refazer o consultor';ag.onclick=function(){document.getElementById('wafix').classList.remove('show');log.innerHTML='';S={};step=0;prog();document.getElementById('consultor').scrollIntoView({behavior:'smooth',block:'start'});ask()};log.appendChild(ag);
+var ag=document.createElement('button');ag.type='button';ag.className='again';ag.textContent='Refazer o consultor';ag.onclick=function(){document.getElementById('wafix').classList.remove('show');log.innerHTML='';S={};step=0;done=false;prog();document.getElementById('consultor').scrollIntoView({behavior:'smooth',block:'start'});ask()};log.appendChild(ag);
 var wf=document.getElementById('wafix');wf.href=w.href;wf.classList.add('show');
 var first=log.querySelector('.res');if(first)setTimeout(function(){first.scrollIntoView({behavior:'smooth',block:'start'})},150)})}
 
