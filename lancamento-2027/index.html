@@ -4,350 +4,329 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex,nofollow">
-  <title>Total Beach Tennis · Coleção 2027 — Experiência Digital</title>
-  <meta name="description" content="Prévia conceitual da Coleção 2027 Total Beach Tennis: 7 novos modelos em Carbono 3K, 12K e 18K, 3D Carbon Lab, Desafio em Quadra e Lista VIP do 1º lote.">
+  <title>Total Beach Tennis · Coleção 2027 — Energia em Movimento</title>
+  <meta name="description" content="Prévia interativa da Coleção 2027 Total Beach Tennis: carrossel em movimento com os 7 novos modelos, Por Dentro da Raquete sem sair da página, lupa de carbono 3K/12K/18K, vídeos reais e Desafio em Quadra.">
   <link rel="icon" href="https://totalbeachtennis.com.br/cdn/shop/files/Favicon_TBT_2026_Quadrado.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261218-flagship2">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,100..125,600..900;1,100..125,700..900&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=20261218-v3">
 </head>
 <body>
-  <div class="grain-overlay" aria-hidden="true"></div>
-  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="scroll-line" id="scrollLine" aria-hidden="true"></div>
+  <div class="intro-splash" aria-hidden="true">
+    <img src="https://totalbeachtennis.com.br/cdn/shop/files/Logo_TBT_Hor_Preto.webp" alt="">
+  </div>
 
-  <!-- FLOATING ARCHITECTURAL NAV -->
-  <header class="topbar" id="topbar">
-    <a href="#topo" class="brand-mark" aria-label="Total Beach Tennis">
+  <!-- STICKY PURE-BLACK 60PX HEADER -->
+  <header class="site-header">
+    <a href="#topo" class="header-brand" aria-label="Total Beach Tennis">
       <img src="https://totalbeachtennis.com.br/cdn/shop/files/Logo_TBT_Hor_Preto.webp" alt="Total Beach Tennis">
-      <span class="brand-edition">2027 Flagship</span>
+      <span class="header-tag">Coleção 2027</span>
     </a>
-    <nav class="nav-links" aria-label="Navegação principal">
-      <a href="#essencia">Essência</a>
-      <a href="#lab">Lab 2027</a>
-      <a href="#desafio">Jogue na Areia</a>
-      <a href="#filmes">Em Quadra</a>
-      <a href="#concierge">Concierge</a>
+
+    <nav class="header-nav" aria-label="Navegação principal">
+      <a href="#raquetes">Raquetes 2027</a>
+      <a href="#trama">Trama 3K·12K·18K</a>
+      <a href="#manifesto">A Marca</a>
+      <a href="#filmes">Vídeos</a>
+      <a href="#jogar">Jogue</a>
+      <a href="#pronta-entrega">Pronta Entrega</a>
+      <a href="#lista">Lista VIP</a>
     </nav>
-    <a href="#vip" class="nav-cta">Acesso VIP</a>
+
+    <div class="header-right">
+      <button type="button" class="cart-trigger" id="cartTrigger" aria-label="Abrir carrinho e reservas">
+        <span>Carrinho</span>
+        <span class="cart-count-box"><span id="cartCount">0</span></span>
+      </button>
+      <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false">Menu</button>
+    </div>
   </header>
 
-  <main>
+  <!-- MOBILE FULLSCREEN CARBON DRAWER -->
+  <nav class="mobile-drawer carbon-bg" id="mobileDrawer" aria-label="Menu mobile">
+    <a href="#raquetes">Raquetes 2027</a>
+    <a href="#trama">Trama 3K · 12K · 18K</a>
+    <a href="#manifesto">Manifesto Total</a>
+    <a href="#filmes">Shark Tank &amp; Vanessa</a>
+    <a href="#jogar">Jogue na Areia</a>
+    <a href="#pronta-entrega">Pronta Entrega</a>
+    <a href="#lista">Lista VIP · 1º Lote</a>
+  </nav>
+
+  <main id="topo">
     <!-- ================================================================
-         ACT I — CINEMATIC MOTION HERO
+         ACT I — GLIDING STUDIO RACKETS RUNWAY + BLACK/LIME COMMAND BAR
+         (DIRECTLY EVOLVING total.mp4 WITH ALL 7 REAL 2027 MODELS!)
          ================================================================ -->
-    <section class="hero" id="topo">
-      <div class="hero-media">
-        <img class="hero-bg-img" src="img/lifestyle-smash.jpg" alt="Atleta em quadra de Beach Tennis executando smash ao pôr do sol com a Total Strike 2027">
-        <div class="hero-scrim"></div>
-        <canvas id="heroSandCanvas" aria-hidden="true"></canvas>
+    <section class="runway-hero" aria-label="Coleção 2027 em movimento">
+      <div class="runway-top-meta">
+        <button type="button" class="runway-pause" id="runwayPause" aria-label="Pausar ou retomar movimento das raquetes" title="Pausar movimento">||</button>
+        <span class="runway-live-pill">Coleção 2027 · <strong>Toque em qualquer raquete para ver por dentro sem sair da página</strong></span>
       </div>
 
-      <div class="hero-inner">
+      <div class="runway-viewport">
+        <div class="runway-track" id="runwayTrack"></div>
+      </div>
+
+      <div class="runway-command-bar">
         <div>
-          <p class="hero-kicker">Coleção 2027 · Pré-Lançamento Oficial</p>
-          <h1 class="hero-title">Não é só carbono.<br>É o <em>ponto</em> decisivo.</h1>
-          <p class="hero-sub">Sete novas raquetes projetadas com Carbono 3K, 12K e 18K, Vibra Shield System e EVA Pro Soft. Criadas para quem vive a quadra do primeiro saque ao último pôr do sol.</p>
-          <div class="hero-actions">
-            <a href="#lab" class="btn-primary">Explorar o Lab 2027 →</a>
-            <a href="#desafio" class="btn-ghost">Jogar o Desafio na Areia</a>
-          </div>
+          <h1 class="command-headline">Seu jogo pede <span>mais.</span></h1>
+          <p class="command-meta">7 novos modelos em Carbono 3K, 12K e 18K · 1º Lote VIP previsto para <strong id="countdownText">10/01/2027</strong></p>
         </div>
-
-        <button class="hero-reel-card" type="button" id="heroVideoTrigger" aria-label="Assistir ao filme Shark Tank Brasil e bastidores em quadra">
-          <div class="hero-reel-thumb">
-            <video autoplay muted loop playsinline preload="metadata" poster="https://totalbeachtennis.com.br/cdn/shop/files/Capa_Shark_Tank_Total.jpg?v=1797626590&width=600">
-              <source src="https://totalbeachtennis.com.br/cdn/shop/videos/c/vp/bd05c6236d3e41f3847c4ba11dc724ba/bd05c6236d3e41f3847c4ba11dc724ba.HD-1080p-7.2Mbps-63332931.mp4?v=0" type="video/mp4">
-            </video>
-            <div class="hero-reel-play"><span>▶</span></div>
-          </div>
-          <div class="hero-reel-meta">
-            <strong>Ver a Total em Movimento</strong>
-            <small>Shark Tank Brasil + Review Vanessa</small>
-          </div>
-        </button>
-      </div>
-
-      <div class="hero-telemetry">
-        <span>1º Lote previsto: <strong id="countdownText">10/01/2027</strong></span>
-        <span>Acesso VIP: <strong>48h antes + escolha de peso em gramas</strong></span>
-        <span class="hero-note">Prévia privada · Cena editorial conceitual com a nova Strike 2027</span>
-      </div>
-    </section>
-
-    <!-- KINETIC MARQUEE -->
-    <div class="marquee-band" aria-hidden="true">
-      <div class="marquee-track">
-        <span class="marquee-item">5 Anos em Quadra</span>
-        <span class="marquee-item">Marca Investida no Shark Tank Brasil</span>
-        <span class="marquee-item">Vibra Shield System</span>
-        <span class="marquee-item">12 Meses de Garantia Real</span>
-        <span class="marquee-item">30 Dias para Testar</span>
-        <span class="marquee-item">Carbono 3K · 12K · 18K</span>
-        <span class="marquee-item">5 Anos em Quadra</span>
-        <span class="marquee-item">Marca Investida no Shark Tank Brasil</span>
-        <span class="marquee-item">Vibra Shield System</span>
-        <span class="marquee-item">12 Meses de Garantia Real</span>
-        <span class="marquee-item">30 Dias para Testar</span>
-        <span class="marquee-item">Carbono 3K · 12K · 18K</span>
-      </div>
-    </div>
-
-    <!-- ================================================================
-         ACT II — WARM COASTAL SAND LIFESTYLE MANIFESTO
-         ================================================================ -->
-    <section class="section-sand" id="essencia">
-      <div class="container">
-        <div class="manifesto-grid reveal">
-          <div>
-            <span class="eyebrow">01 · A Essência do Esporte</span>
-            <h2 class="manifesto-title">Nascida na areia.<br>Feita para quem joga <em>de verdade</em>.</h2>
-            <p class="manifesto-copy">Chega de prateleira genérica. Há cinco anos a Total desenvolve engenharia de quadra junto com quem treina toda semana — saindo do Shark Tank Brasil para milhares de arenas no país com 4.9 estrelas nas avaliações reais.</p>
-            <p class="manifesto-copy">Em janeiro, a Coleção 2027 eleva o padrão: novo acabamento, absorção Vibra Shield aprimorada e seleção de peso em gramas reservada para quem entra no 1º lote.</p>
-          </div>
-          <div class="manifesto-frame">
-            <img src="img/lifestyle-duo.jpg" alt="Jogadores saindo da quadra de Beach Tennis com as novas Total Match 3K e Volt 3K" loading="lazy">
-            <div class="frame-caption">
-              <span>Match 3K &amp; Volt 3K · Coleção 2027</span>
-              <span>Editorial Conceitual</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="authority-strip reveal">
-          <div class="stat-item">
-            <span class="stat-num">05</span>
-            <span class="stat-label">Anos de quadra no Brasil</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-num outlined">4.9★</span>
-            <span class="stat-label">Avaliação real ML &amp; Amazon</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-num">12m</span>
-            <span class="stat-label">Garantia real com troca rápida</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-num outlined">30d</span>
-            <span class="stat-label">Para testar com troca grátis</span>
-          </div>
+        <div class="command-actions">
+          <button type="button" class="btn-skew btn-lime" id="openConciergeHero"><span>Me ajuda a escolher</span></button>
+          <a href="#raquetes" class="btn-skew btn-white"><span>Ver as 7 raquetes</span></a>
+          <a href="#jogar" class="btn-skew btn-outline-dark"><span>Jogar na areia</span></a>
         </div>
       </div>
     </section>
 
     <!-- ================================================================
-         ACT III — 2027 CARBON LAB (INTERACTIVE 3D RACKET STAGE)
+         ACT II — FULL-WIDTH DARK STUDIO PANELS ("SETE ESTADOS DA MESMA ENERGIA")
          ================================================================ -->
-    <section class="section-dark lab-section" id="lab">
-      <div class="lab-ambient" id="labAmbient" aria-hidden="true"></div>
-      <div class="container">
-        <div class="lab-header reveal">
-          <div>
-            <span class="eyebrow">02 · 2027 Carbon Lab</span>
-            <h2 class="section-title">Explore os 7 modelos<br>em <em>detalhe real</em>.</h2>
-          </div>
-          <div class="lab-counter" aria-live="polite">
-            <strong id="labIndex">01</strong> / 07 · Fotos reais de estúdio
-          </div>
+    <section class="carbon-bg" id="raquetes">
+      <div class="container lineup-intro">
+        <span class="kicker">01 · Coleção Oficial Janeiro 2027</span>
+        <h2 class="display-h2">Sete estados da<br>mesma energia.</h2>
+        <div class="lineup-links">
+          <button type="button" class="text-link-u" style="background:none;border:none;cursor:pointer;" id="openConciergeLineup">Não sabe qual é a sua? Descubra em 30 segundos</button>
+          <a href="#trama" class="text-link-u">Entenda o carbono 3K, 12K e 18K</a>
+          <a href="#pronta-entrega" class="text-link-u">Quer pronta entrega ainda esta semana?</a>
         </div>
 
-        <div class="lab-stage reveal" id="labStage">
-          <!-- Interactive 3D Pedestal -->
-          <div class="lab-pedestal-wrap">
-            <div class="lab-pedestal" id="labPedestal">
-              <span class="lab-bg-word" id="labBgWord">STRIKE</span>
-              <span class="lab-hint">Mova o mouse ou arraste · 3D</span>
-              <div class="lab-racket-3d" id="labRacket3D">
-                <img id="labMainImg" src="img/strike-1.jpg" alt="Raquete Total Strike 2027">
-              </div>
-              <div class="lab-glint" id="labGlint"></div>
-            </div>
-            <div class="view-tabs" role="tablist" aria-label="Ângulo do produto">
-              <button type="button" class="view-tab active" data-view="front" id="btnViewFront">Frente</button>
-              <button type="button" class="view-tab" data-view="angle" id="btnViewAngle">Perfil &amp; Cabo</button>
-              <button type="button" class="view-tab" data-view="bag" id="btnViewBag">Raqueteira</button>
-            </div>
-          </div>
+        <div class="filter-strip" id="lineupFilters" role="tablist" aria-label="Filtrar modelos 2027">
+          <button type="button" class="filter-chip active" data-filter="all"><span>Todas (7)</span></button>
+          <button type="button" class="filter-chip" data-filter="pro"><span>Carbono 12K &amp; 18K</span></button>
+          <button type="button" class="filter-chip" data-filter="3k"><span>Carbono 3K · Vibra Shield</span></button>
+          <button type="button" class="filter-chip" data-filter="entry"><span>Evolução &amp; Controle</span></button>
+        </div>
+      </div>
 
-          <!-- Technical Telemetry & Reservation -->
-          <div class="lab-info">
-            <div>
-              <span class="lab-model-tag" id="labModelTag">BLACK &amp; GOLD EDITION · CARBONO</span>
-              <h3 class="lab-model-name" id="labModelName">Total STRIKE</h3>
-            </div>
-            <p class="lab-model-desc" id="labModelDesc">Acabamento preto fosco com filetes dourados metálicos e núcleo EVA Soft. Equilíbrio cirúrgico entre aceleração no smash e conforto de toque junto à rede.</p>
+      <div id="studioPanels"></div>
+    </section>
 
-            <div class="spec-chips" id="labSpecs"></div>
-
-            <div class="gauges">
-              <div class="gauge-row">
-                <span class="gauge-label">Potência</span>
-                <div class="gauge-track"><div class="gauge-fill" id="gPower"></div></div>
-                <span class="gauge-val" id="vPower">94</span>
+    <!-- ================================================================
+         ACT III — SCROLL-SCRUBBED CARBON WEAVE LOUPE ("O NÚMERO É A TRAMA")
+         + "VEJA DE PERTO" MACRO STUDIO CLOSE-UPS
+         ================================================================ -->
+    <section class="light-section" id="trama">
+      <div class="weave-scroll-band" id="weaveBand">
+        <div class="container">
+          <div class="weave-layout">
+            <div class="weave-loupe-col">
+              <div class="loupe-ring" id="loupeRing">
+                <div class="loupe-inner">
+                  <canvas id="weaveCanvas" width="320" height="320"></canvas>
+                  <span class="loupe-badge" id="loupeBadge">CARBONO 3K</span>
+                </div>
               </div>
-              <div class="gauge-row">
-                <span class="gauge-label">Controle</span>
-                <div class="gauge-track"><div class="gauge-fill" id="gControl"></div></div>
-                <span class="gauge-val" id="vControl">91</span>
-              </div>
-              <div class="gauge-row">
-                <span class="gauge-label">Conforto / EVA</span>
-                <div class="gauge-track"><div class="gauge-fill" id="gComfort"></div></div>
-                <span class="gauge-val" id="vComfort">90</span>
-              </div>
-              <div class="gauge-row">
-                <span class="gauge-label">Sweet Spot</span>
-                <div class="gauge-track"><div class="gauge-fill" id="gSweet"></div></div>
-                <span class="gauge-val" id="vSweet">92</span>
+              <div class="weave-tabs" role="tablist" aria-label="Selecionar trama de carbono">
+                <button type="button" class="weave-tab active" data-weave="3k"><span>3K</span></button>
+                <button type="button" class="weave-tab" data-weave="12k"><span>12K</span></button>
+                <button type="button" class="weave-tab" data-weave="18k"><span>18K</span></button>
               </div>
             </div>
 
             <div>
-              <span class="weight-picker-label">Escolha o peso preferido para o 1º lote VIP:</span>
-              <div class="weight-pills" id="labWeights">
-                <button type="button" class="weight-pill" data-weight="318–322 g">318–322 g</button>
-                <button type="button" class="weight-pill active" data-weight="323–327 g">323–327 g</button>
-                <button type="button" class="weight-pill" data-weight="328–332 g">328–332 g</button>
+              <span class="kicker" style="color:#0a0a0c;">02 · Engenharia da Face</span>
+              <h2 class="display-h2">O número é<br>a trama.</h2>
+              <p style="margin-top:14px; color:var(--ink-muted-light); max-width:48ch;">3K, 12K e 18K indicam quantos milhares de filamentos de carbono formam cada feixe da face. Role a página ou toque nas opções ao lado para ver a trama mudar ao vivo.</p>
+
+              <div class="weave-detail-card" id="weaveDetailCard">
+                <h3 id="weaveTitle">Carbono 3K · Máximo Controle &amp; Conforto</h3>
+                <p id="weaveCopy">Trama fechada com 3.000 filamentos por feixe. Absorve melhor a vibração junto ao Vibra Shield System e entrega leitura limpa da bola na rede — ideal para quem valoriza precisão e conforto no braço.</p>
+                <p class="weave-models-tag" id="weaveModels">Modelos 2027: Total MATCH · Total VOLT · Total CLUB</p>
               </div>
             </div>
+          </div>
 
-            <div class="lab-cta-row">
-              <button type="button" class="btn-primary" id="btnLockModel">Reservar este modelo no VIP →</button>
-              <a href="#desafio" class="btn-ghost">Testar no Desafio</a>
+          <div class="why-carbon-grid">
+            <div class="why-item">
+              <span>01</span>
+              <h4>Mais firme, mais leve</h4>
+              <p>Estrutura 100% carbono em 50 cm e 22 mm de perfil com equilíbrio preciso entre 320 e 330 g.</p>
+            </div>
+            <div class="why-item">
+              <span>02</span>
+              <h4>Vibra Shield System</h4>
+              <p>Redução ativa de vibração no coração da raquete para proteger ombro e cotovelo nos jogos longos.</p>
+            </div>
+            <div class="why-item">
+              <span>03</span>
+              <h4>A trama define o toque</h4>
+              <p>3K para controle e conforto imediato; 12K para versatilidade ofensiva; 18K para explosão no smash.</p>
+            </div>
+            <div class="why-item">
+              <span>04</span>
+              <h4>Peso escolhido na balança</h4>
+              <p>No 1º lote VIP da Coleção 2027 você escolhe a faixa exata de gramas antes do despacho.</p>
             </div>
           </div>
         </div>
-
-        <!-- 7-Model Swipeable Filmstrip -->
-        <div class="lab-dock" id="labDock" role="tablist" aria-label="Modelos da Coleção 2027"></div>
       </div>
-    </section>
 
-    <!-- ================================================================
-         ACT IV — PLAYABLE MINI-GAME: "DESAFIO TOTAL: RALLY NA AREIA"
-         ================================================================ -->
-    <section class="game-section" id="desafio">
-      <div class="container">
-        <div class="game-shell reveal">
-          <div class="game-copy-col">
-            <span class="eyebrow">03 · Experiência Interativa</span>
-            <h2 class="manifesto-title">Desafio Total:<br><em>Rally</em> na Areia.</h2>
-            <p>Nada de formulário chato. Escolha uma raquete da Coleção 2027, arraste com o dedo (ou mouse) para rebater na quadra e faça <strong>5 trocas seguidas</strong> para desbloquear seu <strong>Passe VIP Prioritário</strong> do 1º lote.</p>
+      <!-- MACRO STUDIO CLOSE-UPS -->
+      <div class="macro-band">
+        <div class="container">
+          <span class="kicker" style="color:#0a0a0c;">03 · Fotos Reais de Estúdio</span>
+          <h2 class="display-h2">Veja de perto.</h2>
+          <p style="margin-top:10px; color:var(--ink-muted-light);">Toque em qualquer close-up para abrir o raio-X completo da raquete sem sair da página.</p>
 
-            <div class="game-racket-select" id="gameRacketSelect" aria-label="Escolha sua raquete para jogar">
-              <button type="button" class="game-racket-btn active" data-gr="STRIKE">STRIKE · Ouro</button>
-              <button type="button" class="game-racket-btn" data-gr="MATCH">MATCH · Turquesa</button>
-              <button type="button" class="game-racket-btn" data-gr="EVOLUTION X">EVOLUTION X · Azul</button>
-              <button type="button" class="game-racket-btn" data-gr="VOLT">VOLT · Ice</button>
-            </div>
-
-            <div class="game-reward-box">
-              <strong id="rewardTitle">Meta do Desafio: 5 trocas seguidas</strong>
-              <span id="rewardDesc">Desbloqueia acesso 48h antes, escolha exata de peso em gramas e kit overgrip + fita protetora no 1º lote (sem desvalorizar a coleção).</span>
-            </div>
-          </div>
-
-          <div class="arena-card">
-            <div class="arena-hud">
-              <div class="hud-metrics">
-                <span>Rally <strong id="hudScore">0</strong></span>
-                <span>Recorde <strong id="hudBest">0</strong></span>
-                <span>Raquete <strong id="hudRacket">STRIKE</strong></span>
-              </div>
-              <button type="button" class="sound-toggle" id="btnSound">Som: ON</button>
-            </div>
-
-            <div class="canvas-wrap" id="canvasWrap">
-              <canvas id="rallyCanvas"></canvas>
-              <div class="arena-overlay" id="arenaOverlay">
-                <h3 id="overlayTitle">Pronto para o saque?</h3>
-                <p id="overlayDesc">Arraste na quadra para mover sua raquete. Suba rápido no impacto para soltar um SMASH!</p>
-                <button type="button" class="btn-primary" id="btnStartGame">Começar Rally ▶</button>
-                <a href="#vip" class="btn-primary btn-unlock" id="btnClaimPass" style="display:none;">Resgatar Passe VIP Desbloqueado →</a>
-              </div>
-            </div>
+          <div class="macro-grid">
+            <button type="button" class="macro-card" data-open-model="EVOLUTION X">
+              <img src="img/macro-evolutionx.jpg" alt="Close-up Carbono 18K Total Evolution X" loading="lazy">
+              <div class="macro-label"><strong>Evolution X</strong><span>18K · Ver por dentro →</span></div>
+            </button>
+            <button type="button" class="macro-card" data-open-model="SUNSET S">
+              <img src="img/macro-sunset.jpg" alt="Close-up Carbono 12K Total Sunset S" loading="lazy">
+              <div class="macro-label"><strong>Sunset S</strong><span>12K · Ver por dentro →</span></div>
+            </button>
+            <button type="button" class="macro-card" data-open-model="MATCH">
+              <img src="img/macro-match.jpg" alt="Close-up Carbono 3K Total Match" loading="lazy">
+              <div class="macro-label"><strong>Match</strong><span>3K · Ver por dentro →</span></div>
+            </button>
+            <button type="button" class="macro-card" data-open-model="VOLT">
+              <img src="img/macro-volt.jpg" alt="Close-up Carbono 3K Total Volt" loading="lazy">
+              <div class="macro-label"><strong>Volt</strong><span>3K · Ver por dentro →</span></div>
+            </button>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ================================================================
-         ACT V — REAL 1080P VIDEO REELS CINEMA
+         ACT IV — STICKY SCROLL-DRIVEN MANIFESTO + LIFESTYLE TRIO
          ================================================================ -->
-    <section class="reels-section" id="filmes">
+    <section class="carbon-bg" id="manifesto">
+      <div class="manifesto-scroll-wrap" id="manifestoScroll">
+        <div class="manifesto-sticky">
+          <div class="container">
+            <span class="kicker">04 · 5 Anos na Areia</span>
+            <div class="manifesto-stage-pills" aria-hidden="true">
+              <span class="stage-dot active" data-stage="0"></span>
+              <span class="stage-dot" data-stage="1"></span>
+              <span class="stage-dot" data-stage="2"></span>
+            </div>
+            <h2 class="manifesto-giant" id="manifestoHeadline">TOTAL <span class="verb">QUADRA.</span></h2>
+            <p class="manifesto-stage-copy" id="manifestoCopy">Duplas fechadas, ponto decidido no detalhe e a sensação limpa do carbono na mão. Cinco anos jogando junto com quem treina toda semana.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="life-trio-band">
+        <div class="container">
+          <div class="life-grid">
+            <article class="life-card">
+              <img src="img/lifestyle-smash.jpg" alt="Smash ao pôr do sol com a Total Strike 2027" loading="lazy">
+              <div class="life-caption"><strong>01 · Começa no saque</strong><span>Strike 2027</span></div>
+            </article>
+            <article class="life-card">
+              <img src="img/lifestyle-duo.jpg" alt="Jogadores saindo da quadra com Match 3K e Volt 3K" loading="lazy">
+              <div class="life-caption"><strong>02 · Continua na resenha</strong><span>Match &amp; Volt</span></div>
+            </article>
+            <article class="life-card">
+              <img src="img/editorial-strike.jpg" alt="Raquete Total Strike e raqueteira na areia dourada" loading="lazy">
+              <div class="life-caption"><strong>03 · Revanche já marcada</strong><span>Linha 2027 + Bolsas</span></div>
+            </article>
+          </div>
+          <p class="life-note">Cenas lifestyle conceituais de prévia · Todas as fotos de produto, macro e vídeos oficiais desta página são reais da Total Beach Tennis.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         ACT V — OVERSIZED HOLLOW "12" WARRANTY + REAL 1080P VIDEOS
+         ================================================================ -->
+    <section class="light-section warranty-band">
       <div class="container">
-        <div class="reels-header reveal">
+        <div class="warranty-grid">
+          <div class="hollow-12" aria-hidden="true">12</div>
           <div>
-            <span class="eyebrow">04 · Prova Real em Movimento</span>
-            <h2 class="section-title">Do Shark Tank<br>para <em>todas as arenas</em>.</h2>
+            <span class="kicker" style="color:#0a0a0c;">05 · Confiança Real de Marca Consolidada</span>
+            <h2 class="display-h2">12 meses de<br>garantia real.</h2>
+            <p style="margin-top:14px; color:var(--ink-muted-light); max-width:52ch;">Se a sua raquete rachar ou descascar sem impacto, a gente manda outra. Análise rápida por foto em até 72h úteis e frete por nossa conta — além de 30 dias para testar com devolução grátis.</p>
+            <div class="warranty-badges">
+              <span class="w-badge">5 anos de mercado</span>
+              <span class="w-badge">Shark Tank Brasil</span>
+              <span class="w-badge">4.9★ Mercado Livre &amp; Amazon</span>
+              <span class="w-badge">30 dias para devolver</span>
+            </div>
           </div>
-          <p>Vídeos reais da Total Beach Tennis — da aprovação no Shark Tank Brasil ao review técnico da especialista Vanessa Kreitchmann e testes em quadra.</p>
         </div>
+      </div>
+    </section>
 
-        <div class="reels-grid reveal">
-          <!-- Featured 1: Shark Tank Brasil -->
-          <article class="reel-card featured" data-video="https://totalbeachtennis.com.br/cdn/shop/videos/c/vp/b580ac5cb0604c3a9ac4d47cccb54f3a/b580ac5cb0604c3a9ac4d47cccb54f3a.HD-1080p-2.5Mbps-105767692.mp4?v=0" data-title="Total Beach Tennis no Shark Tank Brasil">
-            <div class="reel-media">
+    <section class="cinema-band" id="filmes">
+      <div class="container">
+        <span class="kicker">06 · Vídeos Reais em Movimento</span>
+        <h2 class="display-h2">A visão de quem<br>entende de raquetes.</h2>
+
+        <div class="cinema-grid">
+          <!-- Featured 1: Vanessa Kreitchmann -->
+          <article class="video-tile featured" data-video="https://totalbeachtennis.com.br/cdn/shop/videos/c/vp/6180ad4cfae84526b213d372772079a0/6180ad4cfae84526b213d372772079a0.HD-1080p-7.2Mbps-89222748.mp4?v=0" data-title="Vanessa Kreitchmann · Review Técnico Total Beach Tennis">
+            <div class="video-tile-media">
+              <img src="https://totalbeachtennis.com.br/cdn/shop/files/Capa_Video_Site.png?v=1784311301&width=1200" alt="Vanessa Kreitchmann avaliando raquetes Total" loading="lazy">
+              <span class="play-pill"><span>▶ Assistir com som</span></span>
+            </div>
+            <div class="video-tile-body">
+              <small>Especialista em Raquetes</small>
+              <h3>Vanessa Kreitchmann testa a Total</h3>
+              <p>Avaliação técnica real de controle, toque e resposta de bola feita por uma das maiores referências do Beach Tennis.</p>
+            </div>
+          </article>
+
+          <!-- Featured 2: Shark Tank Brasil -->
+          <article class="video-tile featured" data-video="https://totalbeachtennis.com.br/cdn/shop/videos/c/vp/b580ac5cb0604c3a9ac4d47cccb54f3a/b580ac5cb0604c3a9ac4d47cccb54f3a.HD-1080p-2.5Mbps-105767692.mp4?v=0" data-title="Total Beach Tennis no Shark Tank Brasil">
+            <div class="video-tile-media">
               <img src="https://totalbeachtennis.com.br/cdn/shop/files/Capa_Shark_Tank_Total.jpg?v=1797626590&width=1200" alt="Total Beach Tennis no Shark Tank Brasil" loading="lazy">
-              <span class="reel-play-badge">▶ Assistir com som</span>
+              <span class="play-pill"><span>▶ Ver no Shark Tank</span></span>
             </div>
-            <div class="reel-body">
-              <span class="reel-kicker">Notoriedade Nacional</span>
-              <h3>A marca brasileira investida no Shark Tank Brasil</h3>
-              <p>Como a Total construiu 5 anos de reputação própria unindo engenharia de carbono e atendimento direto com jogadores.</p>
-            </div>
-          </article>
-
-          <!-- Featured 2: Vanessa Kreitchmann -->
-          <article class="reel-card featured" data-video="https://totalbeachtennis.com.br/cdn/shop/videos/c/vp/6180ad4cfae84526b213d372772079a0/6180ad4cfae84526b213d372772079a0.HD-1080p-7.2Mbps-89222748.mp4?v=0" data-title="Review Técnico · Vanessa Kreitchmann">
-            <div class="reel-media">
-              <img src="https://totalbeachtennis.com.br/cdn/shop/files/Capa_Video_Site.png?v=1784311301&width=1200" alt="Vanessa Kreitchmann avaliando raquetes Total Beach Tennis" loading="lazy">
-              <span class="reel-play-badge">▶ Assistir review</span>
-            </div>
-            <div class="reel-body">
-              <span class="reel-kicker">Especialista em Quadra</span>
-              <h3>Veja o depoimento de Vanessa Kreitchmann</h3>
-              <p>Análise real de toque, estabilidade, peso e resposta de bola feita por quem testa as principais raquetes do mercado.</p>
+            <div class="video-tile-body">
+              <small>Notoriedade Nacional</small>
+              <h3>Marca investida no Shark Tank Brasil</h3>
+              <p>A história por trás dos cinco anos da Total Beach Tennis — da areia para o Brasil inteiro.</p>
             </div>
           </article>
 
-          <!-- Compact Autoplay Loops: Real Court Videos -->
-          <article class="reel-card compact" data-video="https://totalbeachtennis.com.br/cdn/shop/videos/c/vp/bd05c6236d3e41f3847c4ba11dc724ba/bd05c6236d3e41f3847c4ba11dc724ba.HD-1080p-7.2Mbps-63332931.mp4?v=0" data-title="Total Match 3K em ação">
-            <div class="reel-media">
-              <video autoplay muted loop playsinline preload="none" poster="https://totalbeachtennis.com.br/cdn/shop/files/Raquete-Beach-Tennis-Carbono-3k-Total-Match-Capa-Total-Beach-Tennis-34053729681557.jpg?width=700">
+          <!-- Compact Autoplay Loops -->
+          <article class="video-tile compact" data-video="https://totalbeachtennis.com.br/cdn/shop/videos/c/vp/bd05c6236d3e41f3847c4ba11dc724ba/bd05c6236d3e41f3847c4ba11dc724ba.HD-1080p-7.2Mbps-63332931.mp4?v=0" data-title="Linha Match 3K em quadra">
+            <div class="video-tile-media">
+              <video autoplay muted loop playsinline preload="none" poster="https://totalbeachtennis.com.br/cdn/shop/files/Raquete-Beach-Tennis-Carbono-3k-Total-Match-Capa-Total-Beach-Tennis-34053729681557.jpg?width=600">
                 <source src="https://totalbeachtennis.com.br/cdn/shop/videos/c/vp/bd05c6236d3e41f3847c4ba11dc724ba/bd05c6236d3e41f3847c4ba11dc724ba.HD-1080p-7.2Mbps-63332931.mp4?v=0" type="video/mp4">
               </video>
-              <span class="reel-play-badge">▶ Abrir vídeo</span>
+              <span class="play-pill"><span>▶ Abrir</span></span>
             </div>
-            <div class="reel-body">
-              <span class="reel-kicker">Carbono 3K · Controle</span>
-              <h3>Linha Match em quadra</h3>
+            <div class="video-tile-body">
+              <small>Em Quadra · 3K</small>
+              <h3>Total Match em ação</h3>
             </div>
           </article>
 
-          <article class="reel-card compact" data-video="https://totalbeachtennis.com.br/cdn/shop/videos/c/vp/348133f5f1b54340a7262c70ac8e5675/348133f5f1b54340a7262c70ac8e5675.HD-1080p-7.2Mbps-63333310.mp4?v=0" data-title="Total Evolution 18K em ação">
-            <div class="reel-media">
-              <video autoplay muted loop playsinline preload="none" poster="https://totalbeachtennis.com.br/cdn/shop/files/Raquete-Beach-Tennis-Carbono-18k-Total-Evolution-Golden-Capa-Total-Beach-Tennis-34054264586389.jpg?width=700">
+          <article class="video-tile compact" data-video="https://totalbeachtennis.com.br/cdn/shop/videos/c/vp/348133f5f1b54340a7262c70ac8e5675/348133f5f1b54340a7262c70ac8e5675.HD-1080p-7.2Mbps-63333310.mp4?v=0" data-title="Linha Evolution 18K em quadra">
+            <div class="video-tile-media">
+              <video autoplay muted loop playsinline preload="none" poster="https://totalbeachtennis.com.br/cdn/shop/files/Raquete-Beach-Tennis-Carbono-18k-Total-Evolution-Golden-Capa-Total-Beach-Tennis-34054264586389.jpg?width=600">
                 <source src="https://totalbeachtennis.com.br/cdn/shop/videos/c/vp/348133f5f1b54340a7262c70ac8e5675/348133f5f1b54340a7262c70ac8e5675.HD-1080p-7.2Mbps-63333310.mp4?v=0" type="video/mp4">
               </video>
-              <span class="reel-play-badge">▶ Abrir vídeo</span>
+              <span class="play-pill"><span>▶ Abrir</span></span>
             </div>
-            <div class="reel-body">
-              <span class="reel-kicker">Carbono 18K · Potência</span>
-              <h3>Linha Evolution em quadra</h3>
+            <div class="video-tile-body">
+              <small>Em Quadra · 18K</small>
+              <h3>Total Evolution em ação</h3>
             </div>
           </article>
 
-          <article class="reel-card compact" data-video="https://totalbeachtennis.com.br/cdn/shop/videos/c/vp/70d2f037b9504345931ad64e4dbccfbe/70d2f037b9504345931ad64e4dbccfbe.HD-1080p-7.2Mbps-63333347.mp4?v=0" data-title="Total Pro 12K em ação">
-            <div class="reel-media">
-              <video autoplay muted loop playsinline preload="none" poster="https://totalbeachtennis.com.br/cdn/shop/files/Raquete-Beach-Tennis-Carbono-12k-Total-Pro-Capa-Total-Beach-Tennis-34053739577493.jpg?width=700">
+          <article class="video-tile compact" data-video="https://totalbeachtennis.com.br/cdn/shop/videos/c/vp/70d2f037b9504345931ad64e4dbccfbe/70d2f037b9504345931ad64e4dbccfbe.HD-1080p-7.2Mbps-63333347.mp4?v=0" data-title="Linha Pro 12K em quadra">
+            <div class="video-tile-media">
+              <video autoplay muted loop playsinline preload="none" poster="https://totalbeachtennis.com.br/cdn/shop/files/Raquete-Beach-Tennis-Carbono-12k-Total-Pro-Capa-Total-Beach-Tennis-34053739577493.jpg?width=600">
                 <source src="https://totalbeachtennis.com.br/cdn/shop/videos/c/vp/70d2f037b9504345931ad64e4dbccfbe/70d2f037b9504345931ad64e4dbccfbe.HD-1080p-7.2Mbps-63333347.mp4?v=0" type="video/mp4">
               </video>
-              <span class="reel-play-badge">▶ Abrir vídeo</span>
+              <span class="play-pill"><span>▶ Abrir</span></span>
             </div>
-            <div class="reel-body">
-              <span class="reel-kicker">Carbono 12K · Precisão</span>
-              <h3>Linha Pro 12K em quadra</h3>
+            <div class="video-tile-body">
+              <small>Em Quadra · 12K</small>
+              <h3>Total Pro 12K em ação</h3>
             </div>
           </article>
         </div>
@@ -355,58 +334,42 @@
     </section>
 
     <!-- ================================================================
-         ACT VI — 3-TAP CONCIERGE DE RAQUETE
+         ACT VI — PLAYABLE 60FPS GAME ("AGORA É A SUA VEZ DE SACAR")
          ================================================================ -->
-    <section class="concierge-section" id="concierge">
+    <section class="carbon-bg game-band" id="jogar">
       <div class="container">
-        <div class="concierge-box reveal">
-          <span class="eyebrow">05 · Concierge Instantâneo</span>
-          <h2 class="section-title">Descubra sua Total<br>em <em>3 toques</em>.</h2>
+        <div class="game-grid">
+          <div>
+            <span class="kicker">07 · Experiência Interativa em Quadra</span>
+            <h2 class="display-h2">Agora é a sua<br>vez de sacar.</h2>
+            <p style="margin-top:14px; color:rgba(255,255,255,0.78); max-width:46ch;">Escolha sua raquete 2027, arraste na quadra para rebater e faça <strong>5 trocas seguidas</strong> para desbloquear o <strong>Passe VIP Prioritário</strong> do 1º lote (acesso 48h antes + escolha de peso em gramas — sem cupom de liquidação).</p>
 
-          <div class="concierge-steps">
-            <div class="c-group">
-              <label>1. Seu momento em quadra</label>
-              <div class="c-options" data-step="level">
-                <button type="button" class="c-btn" data-val="iniciante">Iniciante</button>
-                <button type="button" class="c-btn active" data-val="intermediario">Intermediário</button>
-                <button type="button" class="c-btn" data-val="avancado">Avançado</button>
-              </div>
+            <div class="game-racket-row" id="gameRacketRow">
+              <button type="button" class="gr-btn active" data-gr="STRIKE"><span>STRIKE</span></button>
+              <button type="button" class="gr-btn" data-gr="EVOLUTION X"><span>EVOLUTION X</span></button>
+              <button type="button" class="gr-btn" data-gr="MATCH"><span>MATCH</span></button>
+              <button type="button" class="gr-btn" data-gr="VOLT"><span>VOLT</span></button>
             </div>
-            <div class="c-group">
-              <label>2. O que mais valoriza</label>
-              <div class="c-options" data-step="style">
-                <button type="button" class="c-btn active" data-val="controle">Controle</button>
-                <button type="button" class="c-btn" data-val="equilibrio">Equilíbrio</button>
-                <button type="button" class="c-btn" data-val="potencia">Potência</button>
-              </div>
-            </div>
-            <div class="c-group">
-              <label>3. Sensibilidade no braço</label>
-              <div class="c-options" data-step="arm">
-                <button type="button" class="c-btn" data-val="conforto">Priorizo conforto</button>
-                <button type="button" class="c-btn active" data-val="normal">Normal</button>
-                <button type="button" class="c-btn" data-val="firme">Toque firme</button>
-              </div>
+
+            <div class="game-reward-note" id="gameRewardNote">
+              <strong>Meta: 5 trocas seguidas</strong> — desbloqueia acesso prioritário 48h antes + escolha de peso na balança + brinde overgrip/fita no 1º lote 2027.
             </div>
           </div>
 
-          <div class="concierge-result">
-            <div class="match-card primary-match">
-              <img id="rec2027Img" src="img/match-1.jpg" alt="Recomendação Coleção 2027">
-              <div>
-                <small>Seu Match · Coleção 2027</small>
-                <h4 id="rec2027Name">Total MATCH 3K</h4>
-                <p id="rec2027Why">Carbono 3K + Vibra Shield System + EVA Pro Soft para máxima leitura de bola.</p>
-                <a href="#vip" class="inline-link" id="rec2027Cta">Reservar no 1º lote →</a>
-              </div>
+          <div class="stadium-box">
+            <div class="stadium-hud">
+              <div>Rally <strong id="hudScore">0</strong> · Recorde <strong id="hudBest">0</strong> · <strong id="hudRacket">STRIKE</strong></div>
+              <button type="button" class="sound-btn" id="btnSound">Som: ON</button>
             </div>
-            <div class="match-card">
-              <img id="recNowImg" src="https://totalbeachtennis.com.br/cdn/shop/files/Raquete-Beach-Tennis-Carbono-3k-Total-Match-Capa-Total-Beach-Tennis-34053729681557.jpg?width=400" alt="Opção Pronta Entrega">
-              <div>
-                <small>Quer jogar ainda este mês?</small>
-                <h4 id="recNowName">Total Match 3K + Capa</h4>
-                <p id="recNowWhy">Pronta entrega imediata · R$ 939,55 no Pix ou 12x sem juros.</p>
-                <a href="../mobile-18-12/" class="inline-link">Ver página mobile da loja →</a>
+            <div class="canvas-holder">
+              <canvas id="rallyCanvas"></canvas>
+              <div class="game-overlay" id="gameOverlay">
+                <h3 id="overlayTitle">Pronto para o saque?</h3>
+                <p id="overlayDesc">Arraste na quadra (dedo ou mouse). Suba rápido no impacto para mandar um SMASH!</p>
+                <div style="margin-top:18px; display:flex; flex-wrap:wrap; gap:10px; justify-content:center;">
+                  <button type="button" class="btn-skew btn-lime" id="btnStartGame"><span>Começar Rally ▶</span></button>
+                  <a href="#lista" class="btn-skew btn-white" id="btnClaimVip" style="display:none;"><span>Resgatar Passe VIP →</span></a>
+                </div>
               </div>
             </div>
           </div>
@@ -415,66 +378,61 @@
     </section>
 
     <!-- ================================================================
-         ACT VII — LIVE METALLIC VIP ACCESS PASS
+         ACT VII — PRONTA ENTREGA DEZEMBRO (ZERO-RELOAD QUICK-BUY!)
          ================================================================ -->
-    <section class="vip-section" id="vip">
+    <section class="light-section ready-band" id="pronta-entrega">
       <div class="container">
-        <div class="vip-grid reveal">
-          <!-- Live Metallic Boarding Pass -->
-          <div>
-            <span class="eyebrow">06 · 1º Lote · Janeiro 2027</span>
-            <h2 class="section-title">Seu Passe <em>VIP</em><br>em tempo real.</h2>
-            <p style="margin:14px 0 24px; color:var(--ink-muted); max-width:44ch;">Sem cupom genérico que desvaloriza a coleção: quem entra na Lista VIP recebe o link 48h antes da abertura geral e escolhe o peso exato da raquete na balança antes do envio.</p>
+        <span class="kicker" style="color:#0a0a0c;">08 · Estoque Imediato · Dezembro</span>
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:16px;">
+          <h2 class="display-h2">Quer jogar ainda<br>esta semana?</h2>
+          <p style="color:var(--ink-muted-light); max-width:42ch; font-size:0.94rem;">Linha atual em estoque com envio imediato. Toque em qualquer modelo para ver por dentro e adicionar ao carrinho <strong>sem trocar de página</strong>.</p>
+        </div>
 
-            <div class="vip-pass" id="vipPassCard">
+        <div class="ready-grid" id="readyGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         ACT VIII — "A PRIMEIRA LEVA ESTÁ A CAMINHO" (LIVE VIP PASS)
+         ================================================================ -->
+    <section class="carbon-bg vip-band" id="lista">
+      <div class="container">
+        <div class="vip-grid">
+          <div>
+            <span class="kicker">09 · 1º Lote · Janeiro 2027</span>
+            <h2 class="display-h2">A primeira leva<br>está a caminho.</h2>
+            <p style="margin:14px 0 24px; color:rgba(255,255,255,0.75); max-width:44ch;">Entre na Lista VIP para receber o link 48 horas antes da abertura geral e garantir o peso exato da sua raquete na balança.</p>
+
+            <div class="vip-pass">
               <div class="pass-top">
                 <img src="https://totalbeachtennis.com.br/cdn/shop/files/Logo_TBT_Hor_Preto.webp" alt="Total Beach Tennis">
-                <span class="pass-badge" id="passStatus">LISTA VIP · 1º LOTE</span>
+                <span class="pass-chip"><span id="passStatus">LISTA VIP · 1º LOTE</span></span>
               </div>
-              <div class="pass-holder">
-                <small>Titular do Passe</small>
-                <strong id="passHolderName">SEU NOME EM QUADRA</strong>
-              </div>
+              <div class="pass-name" id="passHolderName">SEU NOME EM QUADRA</div>
               <div class="pass-meta">
-                <div>
-                  <small>Modelo 2027</small>
-                  <span id="passModel">STRIKE</span>
-                </div>
-                <div>
-                  <small>Peso Balança</small>
-                  <span id="passWeight">323–327 g</span>
-                </div>
-                <div>
-                  <small>Rally Score</small>
-                  <span id="passScore">AGUARDANDO</span>
-                </div>
-              </div>
-              <div class="pass-perks">
-                <span>Acesso 48h antes</span>
-                <span>Escolha em gramas</span>
-                <span>12m Garantia Real</span>
+                <div><small>Modelo 2027</small><span id="passModel">STRIKE</span></div>
+                <div><small>Peso Balança</small><span id="passWeight">323–327 g</span></div>
+                <div><small>Rally Score</small><span id="passScore">AGUARDANDO</span></div>
               </div>
             </div>
           </div>
 
-          <!-- Registration Form -->
           <form class="vip-form" id="vipForm">
-            <div class="field-row">
-              <div class="field">
+            <div class="f-row">
+              <div class="f-field">
                 <label for="fName">Seu nome</label>
-                <input id="fName" name="nome" type="text" placeholder="Ex.: Rafael Mendes" required autocomplete="name">
+                <input id="fName" type="text" placeholder="Ex.: Rafael Mendes" required autocomplete="name">
               </div>
-              <div class="field">
+              <div class="f-field">
                 <label for="fWhats">WhatsApp</label>
-                <input id="fWhats" name="whatsapp" type="tel" placeholder="(11) 99999-9999" required autocomplete="tel">
+                <input id="fWhats" type="tel" placeholder="(11) 99999-9999" required autocomplete="tel">
               </div>
             </div>
-
-            <div class="field-row">
-              <div class="field">
+            <div class="f-row">
+              <div class="f-field">
                 <label for="fModel">Modelo 2027 preferido</label>
-                <select id="fModel" name="modelo">
-                  <option value="STRIKE">Total STRIKE (Preto &amp; Dourado)</option>
+                <select id="fModel">
+                  <option value="STRIKE">Total STRIKE (Black &amp; Gold)</option>
                   <option value="EVOLUTION X">Total EVOLUTION X (Carbono 18K)</option>
                   <option value="SUNSET S">Total SUNSET S (Carbono 12K)</option>
                   <option value="MATCH">Total MATCH (Carbono 3K · Vibra Shield)</option>
@@ -483,96 +441,177 @@
                   <option value="FUN">Total FUN (Nova Edição)</option>
                 </select>
               </div>
-              <div class="field">
+              <div class="f-field">
                 <label for="fWeight">Peso preferido na balança</label>
-                <select id="fWeight" name="peso">
+                <select id="fWeight">
                   <option value="318–322 g">Leve (318–322 g)</option>
                   <option value="323–327 g" selected>Equilibrada (323–327 g)</option>
                   <option value="328–332 g">Mais firme (328–332 g)</option>
                 </select>
               </div>
             </div>
-
-            <button type="submit" class="btn-primary" style="width:100%; padding:17px 26px;">Confirmar Passe VIP no WhatsApp Oficial →</button>
-            <div class="vip-feedback" id="vipFeedback"></div>
+            <button type="submit" class="btn-skew btn-lime" style="width:100%; padding:16px;"><span>Confirmar Passe VIP no WhatsApp →</span></button>
+            <div class="vip-msg" id="vipMsg"></div>
           </form>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================================================================
-         PRONTA ENTREGA DEZEMBRO (PONTE COMERCIAL REAL)
-         ================================================================ -->
-    <section class="ready-section" id="pronta-entrega">
-      <div class="container">
-        <div class="reels-header" style="margin-bottom:0;">
-          <div>
-            <span class="eyebrow">Estoque Imediato · Dezembro</span>
-            <h2 class="manifesto-title">Quer jogar já <em>nesta semana</em>?</h2>
-          </div>
-          <a href="../mobile-18-12/" class="btn-primary" style="background:var(--obsidian); color:var(--ink);">Abrir Loja Mobile Otimizada →</a>
-        </div>
-
-        <div class="ready-grid">
-          <a class="ready-card" href="../mobile-18-12/#match">
-            <img src="https://totalbeachtennis.com.br/cdn/shop/files/Raquete-Beach-Tennis-Carbono-3k-Total-Match-Capa-Total-Beach-Tennis-34053729681557.jpg?width=600" alt="Total Match 3K + Capa" loading="lazy">
-            <div class="ready-info">
-              <small>Carbono 3K · Pronta Entrega</small>
-              <h4>Total Match 3K + Capa</h4>
-              <span class="ready-price">R$ 939,55 no Pix</span>
-              <span class="ready-sub">ou 12x de R$ 82,42 sem juros</span>
-            </div>
-          </a>
-          <a class="ready-card" href="../mobile-18-12/#titanium">
-            <img src="https://totalbeachtennis.com.br/cdn/shop/files/Raquete-Beach-Tennis-Total-Titanium-Carbono-3k-Capa-Total-Beach-Tennis-34049191772309.jpg?width=600" alt="Total Titanium 3K + Capa" loading="lazy">
-            <div class="ready-info">
-              <small>Carbono 3K · Pronta Entrega</small>
-              <h4>Total Titanium 3K + Capa</h4>
-              <span class="ready-price">R$ 930,05 no Pix</span>
-              <span class="ready-sub">ou 12x de R$ 81,58 sem juros</span>
-            </div>
-          </a>
-          <a class="ready-card" href="../mobile-18-12/#evolution-violeta">
-            <img src="https://totalbeachtennis.com.br/cdn/shop/files/Raquete-Beach-Tennis-Carbono-18k-Total-Evolution-Violeta-Capa-Total-Beach-Tennis-34053694783637.jpg?width=600" alt="Evolution 18K Violeta + Capa" loading="lazy">
-            <div class="ready-info">
-              <small>Carbono 18K · Pronta Entrega</small>
-              <h4>Evolution 18K Violeta + Capa</h4>
-              <span class="ready-price">R$ 977,55 no Pix</span>
-              <span class="ready-sub">ou 12x de R$ 85,75 sem juros</span>
-            </div>
-          </a>
-          <a class="ready-card" href="../mobile-18-12/#fun">
-            <img src="https://totalbeachtennis.com.br/cdn/shop/files/Raquete-de-Beach-Tennis-Carbono-Total-Fun-Capa-Total-Beach-Tennis-34053442863253.jpg?width=600" alt="Total Fun Carbono + Capa" loading="lazy">
-            <div class="ready-info">
-              <small>Carbono · Pronta Entrega</small>
-              <h4>Total Fun Carbono + Capa</h4>
-              <span class="ready-price">R$ 654,55 no Pix</span>
-              <span class="ready-sub">ou 12x de R$ 57,42 sem juros</span>
-            </div>
-          </a>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="footer-inner">
+    <div class="footer-row">
       <img src="https://totalbeachtennis.com.br/cdn/shop/files/Logo_TBT_Hor_Preto.webp" alt="Total Beach Tennis">
-      <span>Prévia interativa fora da Shopify (noindex) · Fotos dos 7 modelos 2027 do estúdio oficial + vídeos reais Total Beach Tennis · Cenas lifestyle sinalizadas como conceituais.</span>
+      <span>Prévia privada fora da Shopify (noindex) · 7 modelos reais 2027 + vídeos oficiais Total Beach Tennis · <a href="../mobile-18-12/" style="text-decoration:underline;color:#c8f135;">Ver prévia PDP mobile atual</a></span>
     </div>
   </footer>
 
-  <!-- VIDEO LIGHTBOX -->
-  <div class="lightbox" id="videoLightbox" role="dialog" aria-modal="true" aria-label="Reprodutor de vídeo">
-    <div class="lightbox-inner">
-      <div class="lightbox-top">
-        <span class="lightbox-title" id="lightboxTitle">Total Beach Tennis</span>
-        <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Fechar vídeo">✕</button>
+  <!-- ====================================================================
+       ZERO-RELOAD OVERLAY #1: "POR DENTRO DA RAQUETE" ANATOMY + QUICK-BUY
+       ==================================================================== -->
+  <div class="modal-backdrop" id="anatomyModal" role="dialog" aria-modal="true" aria-label="Por dentro da raquete">
+    <div class="anatomy-sheet">
+      <div class="sheet-topbar">
+        <button type="button" class="sheet-close" id="anatomyClose">← Voltar</button>
+        <span id="sheetRating">★ 4.9 / 5 · Avaliações reais Mercado Livre &amp; Amazon</span>
+        <button type="button" class="sheet-close" id="anatomyCloseX" aria-label="Fechar">✕</button>
       </div>
-      <video id="lightboxVideo" controls playsinline></video>
+
+      <div class="sheet-body">
+        <div class="anatomy-visual-col">
+          <span class="anatomy-pill-head">Por dentro da raquete</span>
+          <div class="anatomy-stage" id="anatomyStage">
+            <div class="anatomy-img-wrap">
+              <img id="sheetImg" src="img/strike-cut.png" alt="Raquete Total">
+            </div>
+            <div class="anatomy-callouts" id="sheetCallouts"></div>
+          </div>
+          <div class="anatomy-view-bar">
+            <button type="button" class="av-btn active" data-av="anatomy" id="avAnatomy">Anatomia</button>
+            <button type="button" class="av-btn" data-av="angle" id="avAngle">Perfil &amp; Cabo</button>
+            <button type="button" class="av-btn" data-av="macro" id="avMacro">Close-up Face</button>
+            <button type="button" class="av-btn" data-av="bag" id="avBag">Raqueteira</button>
+          </div>
+        </div>
+
+        <div class="anatomy-info-col">
+          <div>
+            <span class="sheet-model-kicker" id="sheetKicker">CARBONO 18K · COLEÇÃO 2027</span>
+            <h3 class="sheet-model-title" id="sheetTitle">TOTAL STRIKE</h3>
+          </div>
+          <p id="sheetDesc" style="font-size:14px; color:var(--ink-muted-light); line-height:1.6;"></p>
+          <div class="sheet-price" id="sheetPrice">1º Lote · Janeiro 2027</div>
+
+          <div>
+            <span style="display:block; font-family:var(--font-mono); font-size:10px; font-weight:700; text-transform:uppercase; color:var(--ink-muted-light); margin-bottom:6px;">Peso na balança:</span>
+            <div class="sheet-weight-row" id="sheetWeights">
+              <button type="button" class="sw-btn" data-w="318–322 g">318–322 g</button>
+              <button type="button" class="sw-btn active" data-w="323–327 g">323–327 g</button>
+              <button type="button" class="sw-btn" data-w="328–332 g">328–332 g</button>
+            </div>
+          </div>
+
+          <div class="sheet-compare-box">
+            <span class="sheet-compare-head">Compare lado a lado</span>
+            <table class="compare-table" id="sheetCompareTable"></table>
+          </div>
+        </div>
+      </div>
+
+      <div class="sheet-footer">
+        <div class="qty-box" id="sheetQtyBox">
+          <button type="button" id="qtyMinus">−</button>
+          <span id="qtyVal">1</span>
+          <button type="button" id="qtyPlus">+</button>
+        </div>
+        <button type="button" class="btn-skew btn-lime" id="sheetPrimaryBtn" style="flex:1; max-width:360px;"><span id="sheetPrimaryLabel">Adicionar à sacola →</span></button>
+      </div>
     </div>
   </div>
 
-  <script src="app.js?v=20261218-flagship"></script>
+  <!-- ====================================================================
+       ZERO-RELOAD OVERLAY #2: SLIDE-OUT CART / VIP RESERVATIONS DRAWER
+       ==================================================================== -->
+  <div class="cart-backdrop" id="cartBackdrop" role="dialog" aria-modal="true" aria-label="Carrinho e reservas">
+    <div class="cart-drawer">
+      <div class="cart-head">
+        <h3>Carrinho &amp; Reservas</h3>
+        <button type="button" class="sheet-close" id="cartClose">✕</button>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-foot">
+        <div class="cart-total-row">
+          <span>Total pronta entrega</span>
+          <span id="cartTotal">R$ 0,00</span>
+        </div>
+        <button type="button" class="btn-skew btn-lime" id="cartCheckoutBtn" style="width:100%;"><span>Finalizar no WhatsApp Oficial →</span></button>
+        <button type="button" class="sheet-close" id="cartContinue" style="width:100%;">Continuar explorando</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====================================================================
+       OVERLAY #3: 3-TAP CONCIERGE ("ME AJUDA A ESCOLHER")
+       ==================================================================== -->
+  <div class="modal-backdrop" id="conciergeModal" role="dialog" aria-modal="true" aria-label="Concierge de raquete">
+    <div class="concierge-card">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px;">
+        <span class="kicker" style="margin:0;">Concierge em 30 segundos</span>
+        <button type="button" class="sheet-close" id="conciergeClose" style="color:#fff; border-color:rgba(255,255,255,0.3);">✕</button>
+      </div>
+      <h3 class="display-h2" style="font-size:clamp(1.6rem,5vw,2.4rem);">Qual Total é a sua?</h3>
+
+      <div style="margin-top:18px; display:grid; gap:14px;">
+        <div>
+          <small style="font-family:var(--font-mono); font-size:10px; color:var(--lime); text-transform:uppercase;">1. Seu nível atual</small>
+          <div class="c-opts" data-step="level">
+            <button type="button" class="c-opt" data-val="iniciante">Iniciante</button>
+            <button type="button" class="c-opt active" data-val="intermediario">Intermediário</button>
+            <button type="button" class="c-opt" data-val="avancado">Avançado</button>
+          </div>
+        </div>
+        <div>
+          <small style="font-family:var(--font-mono); font-size:10px; color:var(--lime); text-transform:uppercase;">2. Estilo em quadra</small>
+          <div class="c-opts" data-step="style">
+            <button type="button" class="c-opt active" data-val="controle">Controle</button>
+            <button type="button" class="c-opt" data-val="equilibrio">Equilíbrio</button>
+            <button type="button" class="c-opt" data-val="potencia">Potência</button>
+          </div>
+        </div>
+        <div>
+          <small style="font-family:var(--font-mono); font-size:10px; color:var(--lime); text-transform:uppercase;">3. Sensação no braço</small>
+          <div class="c-opts" data-step="arm">
+            <button type="button" class="c-opt" data-val="conforto">Priorizo conforto</button>
+            <button type="button" class="c-opt active" data-val="normal">Normal</button>
+            <button type="button" class="c-opt" data-val="firme">Toque firme</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="c-result-box" id="cResultBox">
+        <img id="cRecImg" src="img/match-cut.png" alt="Raquete recomendada">
+        <div style="flex:1;">
+          <small style="font-family:var(--font-mono); font-size:10px; color:var(--lime); text-transform:uppercase;">Recomendação Coleção 2027</small>
+          <h4 id="cRecName" style="font-family:var(--font-display); font-style:italic; font-size:1.3rem; text-transform:uppercase; margin-top:2px;">TOTAL MATCH</h4>
+          <p id="cRecDesc" style="font-size:12px; color:rgba(255,255,255,0.78); margin-top:4px;"></p>
+          <div style="margin-top:12px;">
+            <button type="button" class="btn-skew btn-lime" id="cRecOpen"><span>Ver por dentro agora →</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- OVERLAY #4: 1080P VIDEO LIGHTBOX -->
+  <div class="modal-backdrop" id="videoLightbox" role="dialog" aria-modal="true" aria-label="Reprodutor de vídeo">
+    <div class="lightbox-inner">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+        <strong id="lbTitle" style="font-family:var(--font-display); font-style:italic; text-transform:uppercase;">Total Beach Tennis</strong>
+        <button type="button" class="sheet-close" id="lbClose" style="color:#fff; border-color:rgba(255,255,255,0.35);">✕</button>
+      </div>
+      <video id="lbVideo" controls playsinline></video>
+    </div>
+  </div>
+
+  <script src="app.js?v=20261218-v3"></script>
 </body>
 </html>
