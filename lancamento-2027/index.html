@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Coleção 2027 · Lista VIP | Total Beach Tennis</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#09090b">
+<link rel="icon" href="https://totalbeachtennis.com.br/cdn/shop/t/46/assets/footer-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Display:wght@600;700;800&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --dark:#09090b;
+  --dark2:#141518;
+  --dark3:#1d2025;
+  --dark-line:#272a30;
+  --ink:#121212;
+  --ink2:#2b2e33;
+  --mut:#636870;
+  --bg:#f6f7f8;
+  --card:#ffffff;
+  --line:#e6e8ec;
+  --tq:#34B3BA;
+  --tq2:#157f86;
+  --gold:#d8b46a;
+  --ok:#0f7a3d;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip;background:var(--bg);color:var(--ink);font-family:"Noto Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.45;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:"Noto Sans Display","Noto Sans",system-ui,sans-serif;letter-spacing:-.02em}
+a{color:inherit}
+button,input,select{font-family:inherit}
+
+/* Barra superior discreta */
+.top-ann{background:#000;color:#d6dce2;text-align:center;font-size:11px;font-weight:600;letter-spacing:.05em;padding:7px 10px;text-transform:uppercase}
+.top-ann b{color:var(--gold)}
+
+/* Header sticky */
+.hd{position:sticky;top:0;z-index:45;background:rgba(9,9,11,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--dark-line);color:#fff}
+.hd-in{max-width:1120px;margin:0 auto;padding:0 16px;height:58px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.hd-logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.hd-logo img{height:26px;filter:invert(1);display:block}
+.hd-tag{font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(216,180,106,.4);padding:3px 7px;border-radius:999px;display:none}
+@media(min-width:640px){.hd-tag{display:inline-block}}
+.hd-nav{display:none;gap:22px;font-size:13px;font-weight:600;color:#c9cfd6}
+.hd-nav a{text-decoration:none;transition:.15s}
+.hd-nav a:hover{color:#fff}
+@media(min-width:860px){.hd-nav{display:flex}}
+.hd-cta{background:var(--tq);color:#061a1c;border:0;font-size:12px;font-weight:800;letter-spacing:.03em;text-transform:uppercase;padding:9px 14px;border-radius:999px;text-decoration:none;white-space:nowrap;cursor:pointer;transition:.15s}
+.hd-cta:hover{background:#47c7ce}
+
+/* HERO EDITORIAL DARK */
+.hero{background:var(--dark);color:#fff;position:relative;overflow:hidden;border-bottom:1px solid var(--dark-line)}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(circle at 75% 40%, rgba(52,179,186,.16), transparent 55%), radial-gradient(circle at 20% 80%, rgba(216,180,106,.1), transparent 50%);pointer-events:none}
+.hero-in{max-width:1120px;margin:0 auto;padding:24px 16px 34px;display:grid;gap:22px;align-items:center;position:relative;z-index:2}
+@media(min-width:880px){
+  .hero-in{grid-template-columns:1.05fr 1.15fr;padding:44px 16px 52px;gap:28px}
+}
+.eyebrow{display:inline-flex;align-items:center;gap:7px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);background:rgba(216,180,106,.1);border:1px solid rgba(216,180,106,.32);padding:5px 11px;border-radius:999px}
+.hero h1{font-size:clamp(30px,7vw,50px);line-height:1.06;font-weight:800;margin-top:12px;color:#fff}
+.hero h1 span{color:var(--tq)}
+.hero-p{font-size:14.5px;color:#b8c0c9;margin-top:12px;max-width:500px;line-height:1.55}
+.hero-media{border-radius:20px;overflow:hidden;border:1px solid #262930;box-shadow:0 24px 60px rgba(0,0,0,.55);background:#0c0d10;position:relative}
+.hero-media img{width:100%;height:auto;display:block;object-fit:cover}
+.hero-media-cap{position:absolute;left:12px;bottom:10px;background:rgba(9,9,11,.78);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.12);color:#e2e6eb;font-size:11px;font-weight:600;padding:5px 10px;border-radius:999px}
+
+/* Contagem regressiva */
+.cd-wrap{display:flex;align-items:center;gap:8px;margin-top:16px;flex-wrap:wrap}
+.cd-box{background:var(--dark2);border:1px solid var(--dark-line);border-radius:12px;padding:8px 12px;min-width:64px;text-align:center}
+.cd-box b{display:block;font:800 20px/1.1 "Noto Sans Display",sans-serif;color:#fff;font-variant-numeric:tabular-nums}
+.cd-box small{font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:#8e96a0}
+.cd-note{font-size:12px;color:#9da5af;margin-left:2px}
+
+.hero-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.btn-pri{background:var(--tq);color:#061a1c;border:0;font-size:13.5px;font-weight:800;letter-spacing:.03em;text-transform:uppercase;padding:14px 20px;border-radius:12px;text-decoration:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;flex:1;min-width:210px}
+.btn-pri:hover{background:#47c7ce}
+.btn-ghost{background:transparent;color:#fff;border:1px solid #3c424b;font-size:13px;font-weight:700;padding:14px 18px;border-radius:12px;text-decoration:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+.btn-ghost:hover{border-color:#fff}
+
+/* 3 pilares VIP sem desconto */
+.vip-pillars{max-width:1120px;margin:0 auto;padding:0 16px 28px;display:grid;grid-template-columns:1fr;gap:10px;position:relative;z-index:2}
+@media(min-width:700px){.vip-pillars{grid-template-columns:repeat(3,1fr)}}
+.pillar{background:rgba(20,21,24,.9);border:1px solid var(--dark-line);border-radius:16px;padding:14px 16px;display:flex;gap:12px;align-items:flex-start}
+.pillar-num{width:28px;height:28px;border-radius:9px;background:rgba(216,180,106,.14);border:1px solid rgba(216,180,106,.35);color:var(--gold);font:800 13px "Noto Sans Display",sans-serif;display:flex;align-items:center;justify-content:center;flex:none}
+.pillar b{display:block;font-size:13.5px;color:#fff}
+.pillar p{font-size:12px;color:#9da5af;margin-top:2px;line-height:1.4}
+
+/* SEÇÕES CLARAS */
+.sec{max-width:1120px;margin:0 auto;padding:34px 16px}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:18px}
+.sec-kicker{font-size:11px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--tq2)}
+.sec h2{font-size:clamp(24px,5vw,34px);line-height:1.12;font-weight:800;margin-top:4px}
+.sec-lead{font-size:13.5px;color:var(--mut);margin-top:5px;max-width:580px}
+
+/* Filtros da vitrine */
+.filters{display:flex;gap:7px;flex-wrap:wrap}
+.f-btn{border:1px solid var(--line);background:#fff;color:var(--ink2);font-size:12px;font-weight:700;padding:7px 13px;border-radius:999px;cursor:pointer;transition:.15s}
+.f-btn.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+/* Grid dos 7 modelos reais */
+.grid-models{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:760px){.grid-models{grid-template-columns:repeat(3,1fr);gap:16px}}
+@media(min-width:1040px){.grid-models{grid-template-columns:repeat(4,1fr)}}
+.m-card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .18s ease,box-shadow .18s ease;cursor:pointer}
+.m-card:hover{transform:translateY(-3px);box-shadow:0 14px 30px -14px rgba(0,0,0,.18)}
+.m-pic{background:#fff;height:210px;padding:12px;display:flex;align-items:center;justify-content:center;position:relative;border-bottom:1px solid #f2f4f6}
+@media(min-width:760px){.m-pic{height:245px}}
+.m-pic img{max-height:100%;max-width:100%;object-fit:contain}
+.m-badge{position:absolute;top:10px;left:10px;background:var(--ink);color:#fff;font-size:10.5px;font-weight:700;padding:3px 8px;border-radius:999px}
+.m-badge.gold{background:#1b1710;color:var(--gold);border:1px solid rgba(216,180,106,.5)}
+.m-bd{padding:12px 13px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.m-name{font-size:16px;font-weight:800;line-height:1.15}
+.m-spec{font-size:11.5px;color:var(--mut);line-height:1.35}
+.m-chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:2px}
+.m-chips span{font-size:10.5px;font-weight:600;background:#f2f4f7;color:var(--ink2);padding:3px 6px;border-radius:6px}
+.m-foot{margin-top:auto;padding-top:8px;display:flex;align-items:center;justify-content:space-between;gap:6px;border-top:1px solid #f2f4f6}
+.m-status{font-size:11px;font-weight:700;color:var(--tq2)}
+.m-open{font-size:11.5px;font-weight:700;color:var(--ink);text-decoration:underline;background:none;border:0;cursor:pointer}
+
+/* LOOKBOOK + BOLSAS */
+.editorial-grid{display:grid;grid-template-columns:1fr;gap:14px;margin-bottom:18px}
+@media(min-width:760px){.editorial-grid{grid-template-columns:1fr 1fr;gap:18px}}
+.ed-card{border-radius:20px;overflow:hidden;position:relative;background:#111;border:1px solid var(--line);aspect-ratio:4/5;max-height:520px;width:100%}
+.ed-card img{width:100%;height:100%;object-fit:cover;display:block}
+.ed-overlay{position:absolute;inset:auto 0 0 0;padding:20px 18px 18px;background:linear-gradient(to top, rgba(9,9,11,.92) 10%, rgba(9,9,11,.45) 65%, transparent);color:#fff}
+.ed-overlay small{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+.ed-overlay h3{font-size:20px;font-weight:800;margin-top:3px}
+.ed-overlay p{font-size:12.5px;color:#d6dce2;margin-top:4px}
+
+.bags-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media(min-width:760px){.bags-grid{grid-template-columns:repeat(4,1fr);gap:14px}}
+.bag-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;text-align:center}
+.bag-card img{height:130px;max-width:100%;object-fit:contain;display:block;margin:0 auto 8px}
+.bag-card b{display:block;font-size:13.5px}
+.bag-card span{font-size:11.5px;color:var(--mut)}
+
+/* FORMULÁRIO LISTA VIP */
+.vip-sec{background:var(--dark);color:#fff;padding:40px 16px;border-top:1px solid var(--dark-line);border-bottom:1px solid var(--dark-line)}
+.vip-in{max-width:980px;margin:0 auto;display:grid;gap:24px;align-items:center}
+@media(min-width:860px){.vip-in{grid-template-columns:1fr 1.05fr;gap:34px}}
+.vip-list{list-style:none;display:grid;gap:10px;margin-top:16px}
+.vip-list li{display:flex;gap:10px;font-size:13.5px;color:#d6dce2}
+.vip-list li:before{content:"✓";flex:none;width:20px;height:20px;border-radius:50%;background:rgba(52,179,186,.2);border:1px solid var(--tq);color:var(--tq);font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.vip-form-card{background:var(--dark2);border:1px solid var(--dark-line);border-radius:20px;padding:20px}
+.vip-form{display:grid;gap:12px}
+.field label{display:block;font-size:12px;font-weight:600;color:#c7ced6;margin-bottom:5px}
+.field input,.field select{width:100%;background:#0c0d10;border:1px solid #32363e;color:#fff;font-size:14px;padding:12px 13px;border-radius:11px;outline:none}
+.field input:focus,.field select:focus{border-color:var(--tq)}
+.field-2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.vip-submit{width:100%;border:0;background:var(--tq);color:#061a1c;font-size:14px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:15px;border-radius:12px;cursor:pointer;margin-top:4px}
+.vip-submit:hover{background:#47c7ce}
+.vip-note{font-size:11.5px;color:#8e96a0;text-align:center}
+.vip-done{display:none;text-align:center;padding:14px 6px;space-y:10px}
+.vip-done.show{display:grid;gap:12px}
+.vip-done-badge{display:inline-block;margin:0 auto;background:rgba(15,122,61,.2);border:1px solid #22c55e;color:#4ade80;font-size:12px;font-weight:700;padding:5px 12px;border-radius:999px}
+
+/* LINHA ATUAL PRONTA ENTREGA (CAIXA DE DEZEMBRO) */
+.ready-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:860px){.ready-grid{grid-template-columns:repeat(4,1fr);gap:14px}}
+.r-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;display:flex;flex-direction:column;gap:6px}
+.r-card img{height:155px;max-width:100%;object-fit:contain;display:block;margin:0 auto}
+.r-card h3{font-size:14px;font-weight:800;line-height:1.2}
+.r-pix{font:800 18px "Noto Sans Display",sans-serif;color:var(--ok)}
+.r-card small{font-size:11.5px;color:var(--mut)}
+.r-btn{margin-top:auto;display:block;text-align:center;text-decoration:none;background:var(--ink);color:#fff;font-size:12px;font-weight:700;padding:10px;border-radius:10px}
+.r-btn:hover{background:#000}
+
+/* MODAL QUICK VIEW DOS MODELOS 2027 */
+.modal-bg{position:fixed;inset:0;z-index:80;background:rgba(0,0,0,.68);backdrop-filter:blur(4px);display:none;align-items:flex-end;justify-content:center;padding:0}
+@media(min-width:680px){.modal-bg{align-items:center;padding:20px}}
+.modal-bg.open{display:flex}
+.modal{background:#fff;color:var(--ink);width:100%;max-width:680px;max-height:92dvh;overflow-y:auto;border-radius:22px 22px 0 0;padding:18px 18px 24px}
+@media(min-width:680px){.modal{border-radius:22px;padding:24px}}
+.modal-top{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.modal-close{width:34px;height:34px;border:1px solid var(--line);background:#fff;border-radius:50%;font-size:16px;cursor:pointer}
+.modal-grid{display:grid;gap:16px;margin-top:14px}
+@media(min-width:640px){.modal-grid{grid-template-columns:1fr 1fr;align-items:start}}
+.m-gal-main{background:#f8f9fa;border:1px solid var(--line);border-radius:16px;height:250px;display:flex;align-items:center;justify-content:center;padding:10px}
+.m-gal-main img{max-height:100%;max-width:100%;object-fit:contain}
+.m-thumbs{display:flex;gap:8px;margin-top:8px}
+.m-thumbs button{width:64px;height:64px;border:1.5px solid var(--line);border-radius:10px;background:#fff;padding:4px;cursor:pointer}
+.m-thumbs button.on{border-color:var(--ink)}
+.m-thumbs img{width:100%;height:100%;object-fit:contain}
+.w-pills{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.w-pill{border:1px solid #cfd4da;background:#fff;color:var(--ink);font-size:12px;font-weight:700;padding:7px 11px;border-radius:9px;cursor:pointer}
+.w-pill.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+/* Rodapé */
+footer{background:var(--dark);color:#b0b7c0;text-align:center;padding:30px 16px 38px;font-size:12px}
+footer img{height:30px;filter:invert(1);margin-bottom:10px}
+.pv-bar{max-width:780px;margin:14px auto 0;padding:10px 14px;border-radius:12px;background:#15171b;border:1px solid #2a2e35;color:#9da5af;font-size:11.5px}
+</style>
+</head>
+<body>
+
+<div class="top-ann">Pré-lançamento <b>Coleção 2027</b> · Acesso antecipado exclusivo para a Lista VIP</div>
+
+<header class="hd">
+  <div class="hd-in">
+    <a href="#topo" class="hd-logo">
+      <img src="https://totalbeachtennis.com.br/cdn/shop/files/Logo_TBT_Hor_Preto.webp?v=1776906267&width=300" alt="Total Beach Tennis">
+      <span class="hd-tag">Coleção 2027</span>
+    </a>
+    <nav class="hd-nav">
+      <a href="#colecao">Os 7 Modelos</a>
+      <a href="#bolsas">Lookbook &amp; Bolsas</a>
+      <a href="#lista-vip">Lista VIP</a>
+      <a href="#pronta-entrega">Pronta Entrega</a>
+      <a href="../mobile-18-12/">Prévia PDP Mobile</a>
+    </nav>
+    <a href="#lista-vip" class="hd-cta">Entrar na Lista VIP</a>
+  </div>
+</header>
+
+<!-- HERO EDITORIAL -->
+<section class="hero" id="topo">
+  <div class="hero-bg"></div>
+  <div class="hero-in">
+    <div>
+      <span class="eyebrow">Lançamento oficial · Janeiro 2027</span>
+      <h1>A nova geração <span>Total</span> em quadra.</h1>
+      <p class="hero-p">Sete novos modelos em Carbono 3K, 12K e 18K com <strong>Vibra Shield System</strong> e <strong>EVA Pro Soft</strong>. Cadastre-se na Lista VIP para garantir acesso 48h antes da abertura geral e escolher o peso exato da sua raquete no 1º lote.</p>
+
+      <div class="cd-wrap" aria-label="Contagem regressiva para o lançamento">
+        <div class="cd-box"><b id="cd-d">--</b><small>dias</small></div>
+        <div class="cd-box"><b id="cd-h">--</b><small>horas</small></div>
+        <div class="cd-box"><b id="cd-m">--</b><small>min</small></div>
+        <span class="cd-note">Previsão do 1º lote: <strong>10/01/2027</strong></span>
+      </div>
+
+      <div class="hero-btns">
+        <a href="#lista-vip" class="btn-pri">Garantir acesso antecipado →</a>
+        <a href="#colecao" class="btn-ghost">Ver os 7 modelos</a>
+      </div>
+    </div>
+
+    <div class="hero-media">
+      <img src="img/hero-2027.jpg" alt="Coleção 2027 Total Beach Tennis — Match, Strike e Evolution X">
+      <span class="hero-media-cap">Match 3K · Strike · Evolution X 18K</span>
+    </div>
+  </div>
+
+  <!-- 3 benefícios VIP sem banalizar preço com desconto -->
+  <div class="vip-pillars">
+    <div class="pillar">
+      <div class="pillar-num">1</div>
+      <div>
+        <b>Acesso 48h antes do público</b>
+        <p>O link do 1º lote chega primeiro no WhatsApp de quem estiver na Lista VIP.</p>
+      </div>
+    </div>
+    <div class="pillar">
+      <div class="pillar-num">2</div>
+      <div>
+        <b>Escolha do peso exato (g)</b>
+        <p>Curadoria do 1º lote para selecionar a gramatura exata que você prefere jogar.</p>
+      </div>
+    </div>
+    <div class="pillar">
+      <div class="pillar-num">3</div>
+      <div>
+        <b>Bônus exclusivo do 1º lote</b>
+        <p>Condição especial de lançamento preparada pela equipe para os primeiros pedidos VIP.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VITRINE DOS 7 MODELOS REAIS DA COLEÇÃO 2027 -->
+<section class="sec" id="colecao">
+  <div class="sec-head">
+    <div>
+      <span class="sec-kicker">Preview Exclusivo · Fotos Reais de Estúdio</span>
+      <h2>Conheça os 7 modelos da Coleção 2027</h2>
+      <p class="sec-lead">Toque em qualquer raquete para ver mais ângulos, detalhes técnicos gravados no frame e marcar qual modelo e peso você quer reservar primeiro.</p>
+    </div>
+    <div class="filters" id="filters">
+      <button type="button" class="f-btn on" data-f="all">Todos (7)</button>
+      <button type="button" class="f-btn" data-f="18k">Carbono 18K</button>
+      <button type="button" class="f-btn" data-f="12k">Carbono 12K</button>
+      <button type="button" class="f-btn" data-f="3k">Carbono 3K</button>
+    </div>
+  </div>
+
+  <div class="grid-models" id="models-grid"></div>
+</section>
+
+<!-- LOOKBOOK EDITORIAL + LINHA DE BOLSAS 2027 -->
+<section class="sec" id="bolsas" style="padding-top:8px">
+  <div class="sec-head">
+    <div>
+      <span class="sec-kicker">Editorial &amp; Acessórios 2027</span>
+      <h2>Raqueteiras combinando com cada linha</h2>
+      <p class="sec-lead">Conceito visual para campanha de lançamento + fotos reais das novas bolsas da linha 2027.</p>
+    </div>
+  </div>
+
+  <div class="editorial-grid">
+    <article class="ed-card">
+      <img src="img/editorial-strike.jpg" alt="Linha Strike 2027 e raqueteira combinando na areia">
+      <div class="ed-overlay">
+        <small>Editorial · Linha Strike</small>
+        <h3>Acabamento preto &amp; dourado</h3>
+        <p>Presença de quadra com bolsa exclusiva assinada Strike.</p>
+      </div>
+    </article>
+    <article class="ed-card">
+      <img src="img/editorial-volt.jpg" alt="Linha Volt 2027 e raqueteira off-white na praia">
+      <div class="ed-overlay">
+        <small>Editorial · Linha Volt 3K</small>
+        <h3>Leveza visual e Vibra Shield</h3>
+        <p>Turquesa holográfico com raqueteira off-white exclusiva.</p>
+      </div>
+    </article>
+  </div>
+
+  <div class="bags-grid">
+    <div class="bag-card">
+      <img src="img/bolsa-strike.jpg" alt="Raqueteira Total Strike 2027">
+      <b>Raqueteira Strike</b>
+      <span>Preto &amp; dourado · Coleção 2027</span>
+    </div>
+    <div class="bag-card">
+      <img src="img/bolsa-volt.jpg" alt="Raqueteira Total Volt 2027">
+      <b>Raqueteira Volt</b>
+      <span>Off-white &amp; turquesa · Coleção 2027</span>
+    </div>
+    <div class="bag-card">
+      <img src="img/bolsa-club.jpg" alt="Raqueteira Total Club 2027">
+      <b>Raqueteira Club</b>
+      <span>Espaço p/ raquete + bolinhas</span>
+    </div>
+    <div class="bag-card">
+      <img src="img/bolsa-fun.jpg" alt="Raqueteira Total Fun 2027">
+      <b>Raqueteira Fun</b>
+      <span>Design vibrante · Coleção 2027</span>
+    </div>
+  </div>
+</section>
+
+<!-- CADASTRO LISTA VIP -->
+<section class="vip-sec" id="lista-vip">
+  <div class="vip-in">
+    <div>
+      <span class="eyebrow">Lista VIP · 1º Lote Limitado</span>
+      <h2 style="font-size:clamp(26px,5.5vw,38px);line-height:1.1;margin-top:12px">Receba o link 48h antes e escolha o peso exato.</h2>
+      <p style="font-size:14px;color:#b4bcc6;margin-top:10px">Sem spam. Enviamos apenas o aviso de abertura antecipada do 1º lote no seu WhatsApp com atendimento prioritário para selecionar a gramatura da sua raquete.</p>
+      <ul class="vip-list">
+        <li>Acesso antecipado de 48 horas antes da loja abrir ao público geral</li>
+        <li>Prioridade para escolher o peso exato em gramas no estoque inicial</li>
+        <li>Atendimento 1-a-1 para comparar 3K, 12K e 18K antes de fechar</li>
+        <li>Bônus exclusivo preparado para os primeiros pedidos da Lista VIP</li>
+      </ul>
+    </div>
+
+    <div class="vip-form-card">
+      <form class="vip-form" id="vip-form">
+        <div class="field">
+          <label for="f-nome">Seu nome</label>
+          <input id="f-nome" type="text" required placeholder="Ex.: Rafael Silva">
+        </div>
+        <div class="field">
+          <label for="f-wa">WhatsApp (com DDD)</label>
+          <input id="f-wa" type="tel" required placeholder="(11) 99999-9999">
+        </div>
+        <div class="field-2">
+          <div class="field">
+            <label for="f-modelo">Modelo que mais gostou</label>
+            <select id="f-modelo">
+              <option value="Quero ajuda para escolher">Quero ajuda para escolher</option>
+              <option value="STRIKE">STRIKE (Preto &amp; Dourado)</option>
+              <option value="EVOLUTION X (18K)">EVOLUTION X (18K Azul)</option>
+              <option value="SUNSET S (12K)">SUNSET S (12K Magenta)</option>
+              <option value="MATCH (3K)">MATCH (3K Holográfica)</option>
+              <option value="VOLT (3K)">VOLT (3K Turquesa)</option>
+              <option value="CLUB (3K)">CLUB (3K Coral)</option>
+              <option value="FUN">FUN (Nova Edição)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-peso">Peso preferido</label>
+            <select id="f-peso">
+              <option value="Indiferente / Equilibrado">Não sei ainda</option>
+              <option value="315–320 g (mais leve)">315–320 g (mais leve)</option>
+              <option value="320–325 g (equilibrada)">320–325 g (equilibrada)</option>
+              <option value="325–330 g (mais potência)">325–330 g (mais potência)</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-nivel">Seu nível atual em quadra</label>
+          <select id="f-nivel">
+            <option value="Iniciante">Iniciante</option>
+            <option value="Intermediário" selected>Intermediário</option>
+            <option value="Avançado / Competições">Avançado / Competições</option>
+          </select>
+        </div>
+        <button type="submit" class="vip-submit">Entrar na Lista VIP 2027</button>
+        <div class="vip-note">Cadastro gratuito · Aviso direto pelo WhatsApp oficial da Total Beach Tennis.</div>
+      </form>
+
+      <div class="vip-done" id="vip-done">
+        <span class="vip-done-badge">✓ Pré-cadastro VIP registrado (simulação da prévia)</span>
+        <h3 style="font-size:22px">Você está na Lista VIP 2027!</h3>
+        <p id="vip-done-msg" style="font-size:13.5px;color:#c2c9d1"></p>
+        <a id="vip-wa-link" class="btn-pri" target="_blank" rel="noopener" href="https://wa.me/5511996428800">Confirmar no WhatsApp da Total →</a>
+        <button type="button" id="vip-again" style="background:none;border:0;color:#9da5af;font-size:12px;text-decoration:underline;cursor:pointer">Testar outro cadastro</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LINHA ATUAL PRONTA ENTREGA (NÃO PERDE VENDA EM DEZEMBRO!) -->
+<section class="sec" id="pronta-entrega">
+  <div class="sec-head">
+    <div>
+      <span class="sec-kicker">Pronta Entrega · Estoque Imediato</span>
+      <h2>Quer jogar ainda este mês?</h2>
+      <p class="sec-lead">Linha atual disponível com envio imediato, capa inclusa, tratamento de fábrica e entrega no mesmo dia em São Paulo capital para pedidos até 16h*.</p>
+    </div>
+    <a href="../mobile-18-12/" class="f-btn" style="text-decoration:none">Ver prévia da página de produto →</a>
+  </div>
+
+  <div class="ready-grid">
+    <div class="r-card">
+      <img src="https://totalbeachtennis.com.br/cdn/shop/files/Raquete-Beach-Tennis-Carbono-3k-Total-Match-Capa-Total-Beach-Tennis-34053729681557.jpg?v=1772382777&width=500" alt="Total Match 3K">
+      <h3>Total Match 3K + Capa</h3>
+      <div class="r-pix">R$ 939,55 <small style="font-family:inherit;color:var(--ok)">Pix</small></div>
+      <small>ou 12x de R$ 82,42 · ★ 4,9 (23)</small>
+      <a class="r-btn" href="https://totalbeachtennis.com.br/products/raquete-beach-tennis-carbono-3k-total-match" target="_blank" rel="noopener">Ver na loja</a>
+    </div>
+    <div class="r-card">
+      <img src="https://totalbeachtennis.com.br/cdn/shop/files/Raquete-Beach-Tennis-Total-Titanium-Carbono-3k-Capa-Total-Beach-Tennis-34049191772309.jpg?v=1772382761&width=500" alt="Total Titanium 3K">
+      <h3>Total Titanium 3K + Capa</h3>
+      <div class="r-pix">R$ 930,05 <small style="font-family:inherit;color:var(--ok)">Pix</small></div>
+      <small>ou 12x de R$ 81,58 · ★ 4,7 (18)</small>
+      <a class="r-btn" href="https://totalbeachtennis.com.br/products/raquete-beach-tennis-total-titanium" target="_blank" rel="noopener">Ver na loja</a>
+    </div>
+    <div class="r-card">
+      <img src="https://totalbeachtennis.com.br/cdn/shop/files/Evolution_Roxa_2500x2500_01_editada_jpg.jpg?v=1785930815&width=500" alt="Total Evolution 18K Violeta">
+      <h3>Evolution 18K Violeta + Capa</h3>
+      <div class="r-pix">R$ 977,55 <small style="font-family:inherit;color:var(--ok)">Pix</small></div>
+      <small>ou 12x de R$ 85,75 · ★ 5,0 (15)</small>
+      <a class="r-btn" href="https://totalbeachtennis.com.br/products/raquete-beach-tennis-carbono-18k-total-evolution" target="_blank" rel="noopener">Ver na loja</a>
+    </div>
+    <div class="r-card">
+      <img src="https://totalbeachtennis.com.br/cdn/shop/files/Raquete-de-Beach-Tennis-Carbono-Total-Fun-Capa-Total-Beach-Tennis-34053442863253.jpg?v=1772382761&width=500" alt="Total Fun">
+      <h3>Total Fun Carbono + Capa</h3>
+      <div class="r-pix">R$ 654,55 <small style="font-family:inherit;color:var(--ok)">Pix</small></div>
+      <small>ou 12x de R$ 57,42 · ★ 4,8 (81)</small>
+      <a class="r-btn" href="https://totalbeachtennis.com.br/products/raquete-de-beach-tennis-carbono-total-fun" target="_blank" rel="noopener">Ver na loja</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <img src="https://totalbeachtennis.com.br/cdn/shop/t/46/assets/footer-logo.png" alt="Total Beach Tennis">
+  <p><a href="https://totalbeachtennis.com.br" target="_blank" rel="noopener">totalbeachtennis.com.br</a> · <a href="https://www.instagram.com/totalbeachtennis" target="_blank" rel="noopener">@totalbeachtennis</a> · WhatsApp (11) 99642-8800</p>
+  <div class="pv-bar">PRÉVIA INTERNA PARA APROVAÇÃO · Página demonstrativa fora da Shopify (modelos 2027 ainda não publicados na loja oficial). Preços finais da coleção 2027 serão definidos antes da abertura.</div>
+</footer>
+
+<!-- MODAL QUICK VIEW -->
+<div class="modal-bg" id="modal-bg" role="dialog" aria-modal="true" aria-label="Detalhes do modelo 2027">
+  <div class="modal">
+    <div class="modal-top">
+      <div>
+        <span id="md-cat" style="font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--tq2)"></span>
+        <h3 id="md-title" style="font-size:21px;font-weight:800"></h3>
+      </div>
+      <button type="button" class="modal-close" id="md-close" aria-label="Fechar">✕</button>
+    </div>
+    <div class="modal-grid">
+      <div>
+        <div class="m-gal-main"><img id="md-img" src="" alt=""></div>
+        <div class="m-thumbs" id="md-thumbs"></div>
+      </div>
+      <div style="display:grid;gap:12px">
+        <p id="md-desc" style="font-size:13.5px;color:var(--ink2)"></p>
+        <div class="m-chips" id="md-chips"></div>
+        <div style="background:#f6f7f8;border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:12.5px">
+          <strong style="display:block;color:var(--ink)">1º Lote · Janeiro 2027</strong>
+          <span style="color:var(--mut)">Valor oficial e liberação antecipada de 48h serão enviados primeiro na Lista VIP.</span>
+        </div>
+        <div>
+          <div style="font-size:12px;font-weight:700;color:var(--ink)">Qual peso você prefere reservar?</div>
+          <div class="w-pills" id="md-weights">
+            <button type="button" class="w-pill" data-w="315–320 g (mais leve)">315–320 g</button>
+            <button type="button" class="w-pill on" data-w="320–325 g (equilibrada)">320–325 g</button>
+            <button type="button" class="w-pill" data-w="325–330 g (mais potência)">325–330 g</button>
+          </div>
+        </div>
+        <button type="button" class="btn-pri" id="md-reserve" style="width:100%">Quero aviso prioritário deste modelo →</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const MODELS = [
+  {
+    id:'strike', name:'STRIKE', cat:'gold', group:'18k', badge:'Destaque 2027',
+    formVal:'STRIKE',
+    imgs:['img/strike-1.jpg','img/strike-2.jpg'],
+    specs:['Carbono','Acabamento Dourado','EVA Soft','Brasil'],
+    short:'Acabamento preto & dourado com bolsa exclusiva combinando.',
+    desc:'Um dos destaques visuais da Coleção 2027: construção em carbono com grafismo preto e dourado, foco em precisão de ataque e acompanha a nova linha de raqueteira Strike.'
+  },
+  {
+    id:'evolutionx', name:'EVOLUTION X', cat:'dark', group:'18k', badge:'18K Carbon',
+    formVal:'EVOLUTION X (18K)',
+    imgs:['img/evolutionx-1.jpg','img/evolutionx-2.jpg'],
+    specs:['18K Carbon','EVA Soft','Brasil'],
+    short:'18K Carbon + EVA Soft em azul metálico e carbono aparente.',
+    desc:'Evolução da linha topo da marca: face em Carbono 18K combinada ao núcleo EVA Soft para unir firmeza de resposta com sensação mais limpa na batida.'
+  },
+  {
+    id:'sunset', name:'SUNSET S', cat:'dark', group:'12k', badge:'12K Carbon',
+    formVal:'SUNSET S (12K)',
+    imgs:['img/sunset-1.jpg','img/sunset-2.jpg'],
+    specs:['12K Carbon','EVA Soft','Brasil'],
+    short:'12K Carbon + EVA Soft em preto fosco com detalhes magenta.',
+    desc:'Equilíbrio entre a maciez do 3K e a firmeza do 18K: trama em Carbono 12K com EVA Soft e visual marcante preto e magenta.'
+  },
+  {
+    id:'match', name:'MATCH', cat:'dark', group:'3k', badge:'3K · Vibra Shield',
+    formVal:'MATCH (3K)',
+    imgs:['img/match-1.jpg','img/match-2.jpg'],
+    specs:['3K Carbon','Vibra Shield System','EVA Pro Soft','Balance Even','Top Control'],
+    short:'3K Carbon + Vibra Shield System em pintura holográfica.',
+    desc:'Nova geração da Match: Carbono 3K, Balance Even, EVA Pro Soft e sistema Vibra Shield pensado para controle e conforto no braço.'
+  },
+  {
+    id:'volt', name:'VOLT', cat:'dark', group:'3k', badge:'3K · Vibra Shield',
+    formVal:'VOLT (3K)',
+    imgs:['img/volt-1.jpg','img/volt-2.jpg'],
+    specs:['3K Carbon','Vibra Shield System','EVA Pro Soft','Balance Even'],
+    short:'Branca e turquesa com lateral holográfica iridiscente.',
+    desc:'Visual leve e moderno em branco e turquesa com acabamento iridiscente, Carbono 3K, Balance Even, EVA Pro Soft e Vibra Shield System.'
+  },
+  {
+    id:'club', name:'CLUB', cat:'dark', group:'3k', badge:'3K · Total Control',
+    formVal:'CLUB (3K)',
+    imgs:['img/club-1.jpg','img/club-2.jpg'],
+    specs:['3K Carbon','Balance Even','EVA Pro Soft','Total Control'],
+    short:'Preta com detalhes coral e foco em controle consistente.',
+    desc:'Construída em Carbono 3K com Balance Even, EVA Pro Soft e proposta Total Control — ideal para quem busca segurança e consistência nos pontos longos.'
+  },
+  {
+    id:'fun', name:'FUN', cat:'dark', group:'3k', badge:'Nova Edição',
+    formVal:'FUN',
+    imgs:['img/fun-1.jpg','img/fun-2.jpg'],
+    specs:['Linha Fun 2027','Design Vibrante','Brasil'],
+    short:'Nova geração da Fun com paleta vibrante e bolsa combinando.',
+    desc:'A queridinha de quem está evoluindo no beach tennis agora em edição 2027 repaginada com listras vibrantes e raqueteira exclusiva Fun.'
+  }
+];
+
+const $ = s => document.querySelector(s);
+let activeFilter = 'all';
+let modalModel = null;
+let modalWeight = '320–325 g (equilibrada)';
+
+function renderModels(){
+  const list = activeFilter === 'all' ? MODELS : MODELS.filter(m => m.group === activeFilter);
+  $('#models-grid').innerHTML = list.map(m => `
+    <article class="m-card" data-open="${m.id}">
+      <div class="m-pic">
+        <span class="m-badge ${m.cat === 'gold' ? 'gold' : ''}">${m.badge}</span>
+        <img src="${m.imgs[0]}" alt="Raquete Total ${m.name} Coleção 2027" loading="lazy">
+      </div>
+      <div class="m-bd">
+        <div class="m-name">Total ${m.name}</div>
+        <div class="m-spec">${m.short}</div>
+        <div class="m-chips">${m.specs.slice(0,3).map(s => `<span>${s}</span>`).join('')}</div>
+        <div class="m-foot">
+          <span class="m-status">1º Lote · Jan/27</span>
+          <button type="button" class="m-open">Ver detalhes</button>
+        </div>
+      </div>
+    </article>
+  `).join('');
+  document.querySelectorAll('[data-open]').forEach(el => {
+    el.addEventListener('click', () => openModal(el.dataset.open));
+  });
+}
+
+document.querySelectorAll('#filters .f-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    activeFilter = btn.dataset.f;
+    document.querySelectorAll('#filters .f-btn').forEach(b => b.classList.toggle('on', b === btn));
+    renderModels();
+  });
+});
+
+function openModal(id){
+  modalModel = MODELS.find(m => m.id === id);
+  if (!modalModel) return;
+  $('#md-cat').textContent = 'Coleção 2027 · ' + modalModel.badge;
+  $('#md-title').textContent = 'Total ' + modalModel.name;
+  $('#md-desc').textContent = modalModel.desc;
+  $('#md-chips').innerHTML = modalModel.specs.map(s => `<span>${s}</span>`).join('');
+  $('#md-img').src = modalModel.imgs[0];
+  $('#md-img').alt = 'Total ' + modalModel.name;
+  $('#md-thumbs').innerHTML = modalModel.imgs.map((src, idx) =>
+    `<button type="button" class="${idx===0?'on':''}" data-src="${src}"><img src="${src}" alt=""></button>`
+  ).join('');
+  $('#md-thumbs').querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+    $('#md-img').src = b.dataset.src;
+    $('#md-thumbs').querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b));
+  }));
+  $('#modal-bg').classList.add('open');
+}
+
+$('#md-close').addEventListener('click', () => $('#modal-bg').classList.remove('open'));
+$('#modal-bg').addEventListener('click', e => { if (e.target.id === 'modal-bg') $('#modal-bg').classList.remove('open'); });
+document.querySelectorAll('#md-weights .w-pill').forEach(b => b.addEventListener('click', () => {
+  modalWeight = b.dataset.w;
+  document.querySelectorAll('#md-weights .w-pill').forEach(x => x.classList.toggle('on', x === b));
+}));
+$('#md-reserve').addEventListener('click', () => {
+  if (modalModel) $('#f-modelo').value = modalModel.formVal;
+  $('#f-peso').value = modalWeight;
+  $('#modal-bg').classList.remove('open');
+  $('#lista-vip').scrollIntoView({ behavior:'smooth' });
+  setTimeout(() => $('#f-nome').focus(), 450);
+});
+
+// Contagem regressiva até 10/01/2027 10:00 BRT
+function tickCountdown(){
+  const target = new Date('2027-01-10T13:00:00Z').getTime();
+  const diff = Math.max(0, target - Date.now());
+  const d = Math.floor(diff / 86400000);
+  const h = Math.floor((diff % 86400000) / 3600000);
+  const m = Math.floor((diff % 3600000) / 60000);
+  $('#cd-d').textContent = String(d).padStart(2,'0');
+  $('#cd-h').textContent = String(h).padStart(2,'0');
+  $('#cd-m').textContent = String(m).padStart(2,'0');
+}
+tickCountdown();
+setInterval(tickCountdown, 30000);
+
+// Formulário Lista VIP
+$('#vip-form').addEventListener('submit', e => {
+  e.preventDefault();
+  const nome = $('#f-nome').value.trim();
+  const mod = $('#f-modelo').value;
+  const peso = $('#f-peso').value;
+  const nivel = $('#f-nivel').value;
+  const msg = `Oi! Sou ${nome}, me cadastrei na Lista VIP da Coleção 2027. Modelo: ${mod} | Peso: ${peso} | Nível: ${nivel}.`;
+  $('#vip-done-msg').textContent = `${nome}, reservamos sua preferência (${mod} · ${peso}). Toque abaixo para confirmar no WhatsApp oficial da Total Beach Tennis.`;
+  $('#vip-wa-link').href = 'https://wa.me/5511996428800?text=' + encodeURIComponent(msg);
+  $('#vip-form').style.display = 'none';
+  $('#vip-done').classList.add('show');
+});
+$('#vip-again').addEventListener('click', () => {
+  $('#vip-done').classList.remove('show');
+  $('#vip-form').style.display = 'grid';
+});
+
+renderModels();
+</script>
+</body>
+</html>
