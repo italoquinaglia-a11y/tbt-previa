@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Total Beach Tennis — Prévia Página de Produto Mobile</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#121212">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Display:wght@600;700;800&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#121212;
+  --ink2:#2a2d31;
+  --bg:#f8f9fa;
+  --card:#ffffff;
+  --mut:#5f6368;
+  --line:#e6e8eb;
+  --tq:#34B3BA;
+  --tq2:#157f86;
+  --ok:#0f7a3d;
+  --ok-bg:#eaf7ef;
+  --wa:#25D366;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip;background:var(--bg);color:var(--ink);font-family:"Noto Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.45;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Noto Sans Display","Noto Sans",system-ui,sans-serif;letter-spacing:-.02em}
+a{color:inherit}
+button{font-family:inherit}
+
+/* Barra de aviso compacta (28px em vez de 39px) */
+.ann{background:var(--ink);color:#fff;text-align:center;font-size:11.5px;font-weight:600;letter-spacing:.03em;padding:7px 10px}
+.ann b{color:var(--tq)}
+
+/* Header compacto 1 linha (54px em vez de 139px — recupera ~85px na 1a dobra) */
+.hd{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.97);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hd-in{max-width:1040px;margin:0 auto;padding:0 14px;height:54px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.hd-left{display:flex;align-items:center;gap:10px}
+.icon-btn{width:38px;height:38px;border:0;background:transparent;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;color:var(--ink);position:relative}
+.icon-btn:hover{background:#f1f3f5}
+.logo img{height:26px;display:block}
+.hd-right{display:flex;align-items:center;gap:6px}
+.pill-consultor{border:1px solid #ccebed;background:#eef9fa;color:var(--tq2);font-size:12px;font-weight:700;padding:7px 11px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.pill-consultor:hover{background:#dff4f6}
+.cart-badge{position:absolute;top:4px;right:3px;min-width:17px;height:17px;padding:0 4px;border-radius:999px;background:var(--ink);color:#fff;font-size:10.5px;font-weight:700;display:flex;align-items:center;justify-content:center}
+
+/* Busca sob demanda (abre só ao tocar na lupa) */
+.search-bar{display:none;border-top:1px solid var(--line);background:#fff;padding:10px 14px}
+.search-bar.open{display:block}
+.search-box{max-width:1040px;margin:0 auto;display:flex;gap:8px}
+.search-box input{flex:1;border:1px solid #cfd4da;border-radius:999px;padding:10px 14px;font-size:14px;outline:none}
+.search-box input:focus{border-color:var(--ink)}
+.search-box button{border:0;background:var(--ink);color:#fff;font-weight:700;font-size:13px;padding:0 16px;border-radius:999px;cursor:pointer}
+.search-res{max-width:1040px;margin:8px auto 0;display:grid;gap:6px}
+.search-item{display:flex;align-items:center;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:12px;background:#fff;cursor:pointer;text-align:left}
+.search-item img{width:38px;height:38px;object-fit:contain}
+
+/* Seletor de modelos da prévia (permite testar todas as 5 raquetes reais) */
+.model-strip{background:#fff;border-bottom:1px solid var(--line);overflow-x:auto;-webkit-overflow-scrolling:touch}
+.model-strip-in{max-width:1040px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:7px;white-space:nowrap}
+.model-strip-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin-right:2px}
+.m-btn{border:1px solid var(--line);background:#fff;color:var(--ink2);font-size:12px;font-weight:600;padding:6px 11px;border-radius:999px;cursor:pointer;transition:.15s}
+.m-btn.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+/* Layout principal da PDP (mobile-first, 2 colunas no desktop) */
+.wrap{max-width:1040px;margin:0 auto;padding:0 14px}
+.pdp{padding-top:10px;display:grid;gap:14px}
+@media(min-width:860px){
+  .pdp{grid-template-columns:1.05fr .95fr;gap:30px;padding-top:24px;align-items:start}
+}
+
+/* Galeria compacta mobile (255px) — foto REAL + vídeo REAL 1080p */
+.media-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px 12px 10px;position:relative;overflow:hidden}
+.media-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:4px}
+.badge-carbon{background:var(--ink);color:#fff;font-size:11px;font-weight:700;letter-spacing:.04em;padding:4px 9px;border-radius:999px}
+.badge-rating{background:#fff8e6;color:#7a4f01;border:1px solid #f4dfb0;font-size:11.5px;font-weight:700;padding:4px 9px;border-radius:999px;display:inline-flex;align-items:center;gap:4px}
+.stage{height:235px;display:flex;align-items:center;justify-content:center;position:relative;cursor:pointer}
+@media(min-width:860px){.stage{height:410px}}
+.stage img{max-height:100%;max-width:100%;object-fit:contain;mix-blend-mode:multiply;transition:transform .25s ease}
+.stage video{width:100%;height:100%;max-height:380px;object-fit:contain;background:#000;border-radius:12px;display:none}
+.stage.playing img,.stage.playing .play-btn{display:none}
+.stage.playing video{display:block}
+.play-btn{position:absolute;right:4px;bottom:4px;border:0;background:rgba(18,18,18,.9);color:#fff;font-size:11.5px;font-weight:700;padding:8px 12px;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;box-shadow:0 6px 16px rgba(0,0,0,.18)}
+.play-btn:hover{background:#000}
+
+/* Ficha técnica imediata logo na base da foto (visível antes de qualquer rolagem!) */
+.specs-bar{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:8px;padding-top:8px;border-top:1px solid #f0f2f4}
+.spec-chip{background:#f3f5f7;color:var(--ink2);font-size:11.5px;font-weight:600;padding:4px 8px;border-radius:8px}
+
+/* Bloco de compra na 1a dobra */
+.buy-box{display:grid;gap:10px}
+.p-title{font-size:20px;line-height:1.18;font-weight:800;color:var(--ink)}
+@media(min-width:860px){.p-title{font-size:28px}}
+.p-sub{font-size:13px;color:var(--mut);margin-top:3px}
+
+.price-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.price-pix-row{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+.price-pix{font:800 26px/1 "Noto Sans Display",sans-serif;color:var(--ok);letter-spacing:-.02em}
+.pix-tag{background:var(--ok-bg);color:var(--ok);font-size:11px;font-weight:700;padding:3px 7px;border-radius:6px}
+.price-card-line{font-size:12.5px;color:var(--mut);margin-top:4px}
+.price-card-line strong{color:var(--ink)}
+.frete-pill{text-align:right;font-size:11px;font-weight:700;color:var(--tq2);background:#eef9fa;border:1px solid #ccebed;padding:6px 9px;border-radius:10px;line-height:1.25;white-space:nowrap}
+
+.cta-stack{display:grid;gap:8px}
+.btn-buy{width:100%;border:0;background:var(--ok);color:#fff;font-size:14px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:15px 16px;border-radius:12px;cursor:pointer;box-shadow:0 8px 20px -8px rgba(15,122,61,.65);transition:.15s}
+.btn-buy:hover{background:#0b6230}
+.btn-consult{width:100%;border:1.5px solid var(--ink);background:#fff;color:var(--ink);font-size:13px;font-weight:700;padding:12px 14px;border-radius:12px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;transition:.15s}
+.btn-consult:hover{background:var(--ink);color:#fff}
+
+/* 3 garantias em 1 linha acima/no limite da dobra */
+.trust-mini{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.trust-mini div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 6px;text-align:center;font-size:11px;color:var(--mut);line-height:1.25}
+.trust-mini b{display:block;color:var(--ink);font-size:12px;margin-bottom:1px}
+
+/* Seções logo abaixo da dobra */
+.sec{margin-top:18px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px}
+.sec-h{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.sec h2{font-size:17px;font-weight:800;line-height:1.2}
+.sec-sub{font-size:12.5px;color:var(--mut);margin-top:2px}
+
+/* Comparador lado a lado REAL com fotos reais */
+.cmp-select{border:1px solid #cfd4da;border-radius:10px;padding:7px 10px;font-size:12.5px;font-weight:600;background:#fff;color:var(--ink);cursor:pointer}
+.cmp-heads{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+.cmp-card{border:1px solid var(--line);border-radius:14px;padding:10px;text-align:center;background:#fcfdfd}
+.cmp-card.current{border:2px solid var(--ink);background:#fff}
+.cmp-card img{height:96px;width:auto;max-width:100%;object-fit:contain;mix-blend-mode:multiply;display:block;margin:0 auto 6px}
+.cmp-card .cn{font-size:13px;font-weight:800;line-height:1.2}
+.cmp-card .cp{font-size:12.5px;font-weight:700;color:var(--ok);margin-top:3px}
+.cmp-card .cr{font-size:11px;color:var(--mut);margin-top:2px}
+.cmp-table{width:100%;border-collapse:collapse;font-size:12.5px}
+.cmp-table td{padding:8px 6px;border-top:1px solid #f0f2f4;vertical-align:top}
+.cmp-table td:first-child{color:var(--mut);font-weight:600;width:30%}
+.cmp-table td:nth-child(2){font-weight:700;color:var(--ink);width:35%}
+.cmp-table td:nth-child(3){color:var(--ink2);width:35%}
+.cmp-go{display:inline-block;margin-top:6px;font-size:11.5px;font-weight:700;color:var(--tq2);text-decoration:underline;background:none;border:0;cursor:pointer}
+
+/* Benefícios + Ficha completa */
+.why-list{list-style:none;display:grid;gap:8px;margin-top:8px}
+.why-list li{display:flex;gap:9px;font-size:13.5px;color:var(--ink2)}
+.why-list li:before{content:"✓";flex:none;width:19px;height:19px;border-radius:50%;background:var(--ink);color:#fff;font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.spec-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:10px}
+@media(min-width:680px){.spec-grid{grid-template-columns:repeat(3,1fr)}}
+.spec-item{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px}
+.spec-item small{display:block;font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+.spec-item strong{display:block;font-size:13.5px;margin-top:2px}
+
+/* Prova social + vídeo real */
+.proof3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+.proof3 div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center;font-size:11.5px;color:var(--mut)}
+.proof3 b{display:block;font:800 20px "Noto Sans Display",sans-serif;color:var(--ink)}
+.vid-box{width:100%;border-radius:14px;background:#000;max-height:480px;display:block}
+
+/* Acordeões de dúvidas */
+details.faq{border-top:1px solid var(--line);padding:12px 0}
+details.faq:first-of-type{border-top:0;padding-top:4px}
+details.faq summary{font-size:13.5px;font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary:after{content:"+";font-size:18px;font-weight:600;color:var(--mut)}
+details.faq[open] summary:after{content:"–"}
+details.faq p{font-size:13px;color:var(--mut);margin-top:7px;line-height:1.5}
+
+/* Bloco WhatsApp integrado (sem sobrepor texto) */
+.wa-card{margin-top:18px;background:#eefaf2;border:1px solid #bfe6cb;border-radius:16px;padding:14px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.wa-card b{display:block;font-size:14px;color:#0c4d26}
+.wa-card span{font-size:12.5px;color:#245c3b}
+.wa-cta{background:#128c7e;color:#fff;text-decoration:none;font-size:12.5px;font-weight:700;padding:10px 14px;border-radius:10px;white-space:nowrap}
+
+/* Rodapé */
+footer{background:var(--ink);color:#fff;margin-top:28px;padding:28px 14px 96px;text-align:center}
+footer img{height:30px;filter:invert(1)}
+footer p{font-size:12px;color:#b4b9c0;margin-top:8px}
+.pv-note{margin-top:12px;font-size:11px;color:#8a9099;border-top:1px solid #26292e;padding-top:10px}
+
+/* Barra fixa inferior limpa — só aparece após o botão principal sair da tela; WhatsApp fica ACIMA dela sem sobrepor! */
+.sticky-buy{position:fixed;left:0;right:0;bottom:0;z-index:35;background:rgba(255,255,255,.98);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:12px;transform:translateY(110%);transition:transform .22s ease;box-shadow:0 -8px 24px rgba(0,0,0,.08)}
+.sticky-buy.show{transform:translateY(0)}
+.sticky-buy .sb-price{line-height:1.15}
+.sticky-buy .sb-price b{display:block;font:800 17px "Noto Sans Display",sans-serif;color:var(--ok)}
+.sticky-buy .sb-price small{font-size:11px;color:var(--mut)}
+.sticky-buy button{flex:1;max-width:230px;border:0;background:var(--ok);color:#fff;font-size:12.5px;font-weight:800;text-transform:uppercase;letter-spacing:.03em;padding:12px 14px;border-radius:10px;cursor:pointer}
+
+.wa-float{position:fixed;right:14px;bottom:16px;z-index:36;width:50px;height:50px;border-radius:50%;background:var(--wa);color:#fff;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 8px 20px rgba(0,0,0,.22);transition:bottom .22s ease}
+.wa-float.lifted{bottom:76px}
+
+/* Menu lateral mobile (agora com atalho do Consultor e sem ícone cobrindo redes) */
+.drawer-bg{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.5);display:none}
+.drawer-bg.open{display:block}
+.drawer{position:fixed;top:0;left:0;bottom:0;width:300px;max-width:84vw;background:#fff;z-index:61;padding:16px;display:flex;flex-direction:column;justify-content:space-between;transform:translateX(-105%);transition:transform .22s ease}
+.drawer.open{transform:translateX(0)}
+.drawer-nav{display:grid;gap:4px;margin-top:16px}
+.drawer-nav a,.drawer-nav button{display:flex;align-items:center;justify-content:space-between;padding:12px 10px;border-radius:10px;font-size:14px;font-weight:700;text-decoration:none;background:none;border:0;text-align:left;cursor:pointer;color:var(--ink)}
+.drawer-nav a:hover,.drawer-nav button:hover{background:#f3f5f7}
+.drawer-nav .hl{background:#eef9fa;color:var(--tq2);border:1px solid #ccebed}
+
+/* Modal do Consultor em MODO VSL LIMPO (sem header de 139px cortando Voltar, sem rodapé, foco total!) */
+.vsl-modal{position:fixed;inset:0;z-index:70;background:#0d0d0d;color:#fff;display:none;flex-direction:column}
+.vsl-modal.open{display:flex}
+.vsl-head{padding:12px 14px;background:#121212;border-bottom:1px solid #242629;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.vsl-head-l{display:flex;align-items:center;gap:10px}
+.vsl-back{background:#222428;border:0;color:#fff;width:34px;height:34px;border-radius:50%;font-size:18px;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.vsl-logo{height:24px;filter:invert(1)}
+.vsl-step{font-size:12px;font-weight:700;background:#222428;color:#d6dbdf;padding:5px 10px;border-radius:999px;white-space:nowrap}
+.vsl-close{background:none;border:1px solid #353940;color:#d6dbdf;font-size:12px;font-weight:600;padding:6px 10px;border-radius:8px;cursor:pointer}
+.vsl-bar{height:4px;background:#23262a}
+.vsl-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--tq),#7be0e5);transition:width .35s ease;width:20%}
+.vsl-body{flex:1;overflow-y:auto;max-width:540px;width:100%;margin:0 auto;padding:22px 16px 32px;display:flex;flex-direction:column;gap:14px}
+.vsl-q{font-size:21px;line-height:1.25;font-weight:800}
+.vsl-sub{font-size:13.5px;color:#a5acb5}
+.vsl-opts{display:grid;gap:10px;margin-top:4px}
+.vsl-opt{text-align:left;background:#1a1c20;border:1.5px solid #2f333a;color:#fff;font-size:14.5px;font-weight:600;padding:15px 16px;border-radius:14px;cursor:pointer;transition:.15s}
+.vsl-opt:hover,.vsl-opt:active{border-color:var(--tq);background:#20262b}
+.vsl-res{background:#fff;color:var(--ink);border-radius:18px;overflow:hidden}
+.vsl-res-top{padding:14px 16px 6px}
+.vsl-tag{display:inline-block;background:var(--ink);color:#fff;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;padding:5px 10px;border-radius:999px}
+.vsl-res img{height:180px;max-width:100%;object-fit:contain;display:block;margin:8px auto}
+.vsl-res-bd{padding:10px 16px 18px;display:grid;gap:10px}
+.vsl-res-cta{display:block;text-align:center;text-decoration:none;background:var(--ok);color:#fff;font-size:13.5px;font-weight:800;text-transform:uppercase;padding:14px;border-radius:12px}
+.vsl-res-sec{width:100%;border:1.5px solid var(--ink);background:#fff;color:var(--ink);font-size:13px;font-weight:700;padding:12px;border-radius:12px;cursor:pointer}
+
+/* Mini carrinho lateral */
+.toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;font-size:13px;font-weight:600;padding:11px 16px;border-radius:999px;opacity:0;pointer-events:none;transition:.25s;z-index:80;white-space:nowrap;box-shadow:0 10px 26px rgba(0,0,0,.3)}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+</style>
+</head>
+<body>
+
+<div class="ann">FRETE GRÁTIS BRASIL · <b>5% OFF NO PIX</b> · 1 ANO DE GARANTIA</div>
+
+<header class="hd">
+  <div class="hd-in">
+    <div class="hd-left">
+      <button type="button" class="icon-btn" id="btn-menu" aria-label="Abrir menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <a href="#topo" class="logo" aria-label="Total Beach Tennis">
+        <img src="https://totalbeachtennis.com.br/cdn/shop/files/Logo_TBT_Hor_Preto.webp?v=1776906267&width=300" alt="Total Beach Tennis">
+      </a>
+    </div>
+    <div class="hd-right">
+      <button type="button" class="pill-consultor" id="btn-open-vsl">Qual raquete?</button>
+      <button type="button" class="icon-btn" id="btn-search" aria-label="Buscar raquetes">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      </button>
+      <button type="button" class="icon-btn" id="btn-cart" aria-label="Carrinho">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.4 11.2a1 1 0 0 0 1 .8h9.8a1 1 0 0 0 1-.8L21 7H6"/></svg>
+        <span class="cart-badge" id="cart-count">0</span>
+      </button>
+    </div>
+  </div>
+  <div class="search-bar" id="search-bar">
+    <div class="search-box">
+      <input type="search" id="search-input" placeholder="Buscar por modelo (Match, Titanium, Evolution, Fun)…">
+      <button type="button" id="search-close">Fechar</button>
+    </div>
+    <div class="search-res" id="search-res"></div>
+  </div>
+</header>
+
+<!-- Seletor de modelos reais para testar na prévia -->
+<div class="model-strip" id="topo">
+  <div class="model-strip-in" id="model-tabs">
+    <span class="model-strip-label">Modelos:</span>
+  </div>
+</div>
+
+<main class="wrap">
+  <!-- PÁGINA DE PRODUTO (1ª DOBRA OTIMIZADA) -->
+  <section class="pdp">
+    <div class="media-card">
+      <div class="media-top">
+        <span class="badge-carbon" id="p-carbon">Carbono 3K</span>
+        <span class="badge-rating" id="p-rating">★ 4,9 (23)</span>
+      </div>
+      <div class="stage" id="p-stage">
+        <img id="p-img" src="" alt="Raquete Total Beach Tennis">
+        <video id="p-vid" controls playsinline preload="none"></video>
+        <button type="button" class="play-btn" id="btn-play">▶ Ver vídeo da raquete</button>
+      </div>
+      <div class="specs-bar" id="p-specs-bar"></div>
+    </div>
+
+    <div class="buy-box">
+      <div>
+        <h1 class="p-title" id="p-title"></h1>
+        <p class="p-sub" id="p-sub"></p>
+      </div>
+
+      <div class="price-card">
+        <div>
+          <div class="price-pix-row">
+            <span class="price-pix" id="p-pix"></span>
+            <span class="pix-tag">-5% no Pix</span>
+          </div>
+          <div class="price-card-line" id="p-parcelas"></div>
+        </div>
+        <div class="frete-pill">Frete Grátis<br>todo Brasil</div>
+      </div>
+
+      <div class="cta-stack" id="main-cta-block">
+        <button type="button" class="btn-buy" id="btn-buy-main">Adicionar ao carrinho</button>
+        <button type="button" class="btn-consult" id="btn-consult-pdp">
+          <span>Não sabe se é a ideal? Faça o Consultor (1 min)</span>
+        </button>
+      </div>
+
+      <div class="trust-mini">
+        <div><b>Capa + Tratada</b>já pronta p/ jogo</div>
+        <div><b>1 ano</b>garantia de fábrica</div>
+        <div><b>SP mesmo dia</b>pedido até 16h*</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPARADOR LADO A LADO COM FOTOS REAIS (logo abaixo da dobra!) -->
+  <section class="sec" id="comparador">
+    <div class="sec-h">
+      <div>
+        <h2>Compare antes de escolher</h2>
+        <p class="sec-sub">Veja lado a lado as diferenças reais do catálogo.</p>
+      </div>
+      <select class="cmp-select" id="cmp-select" aria-label="Escolher modelo para comparar"></select>
+    </div>
+
+    <div class="cmp-heads" id="cmp-heads"></div>
+    <table class="cmp-table" id="cmp-table"></table>
+  </section>
+
+  <!-- POR QUE ESTA RAQUETE + FICHA TÉCNICA COMPLETA -->
+  <section class="sec" id="detalhes">
+    <h2>Por que escolher a <span id="d-nome"></span></h2>
+    <ul class="why-list" id="d-why"></ul>
+    <div class="spec-grid" id="d-specs"></div>
+  </section>
+
+  <!-- PROVA SOCIAL + VÍDEO REAL -->
+  <section class="sec" id="avaliacoes">
+    <h2>Quem usa em quadra, aprova</h2>
+    <p class="sec-sub" style="margin-bottom:12px">Notas e totais acumulados exibidos na loja oficial.</p>
+    <div class="proof3">
+      <div><b>4,7 a 5,0</b>nota das raquetes</div>
+      <div><b>98%</b>avaliações positivas</div>
+      <div><b>650+</b>avaliações 5 estrelas</div>
+    </div>
+    <video class="vid-box" controls playsinline preload="none" poster="https://totalbeachtennis.com.br/cdn/shop/files/Capa_Video_Site.png?v=1784311301&width=900" src="https://totalbeachtennis.com.br/cdn/shop/videos/c/vp/6180ad4cfae84526b213d372772079a0/6180ad4cfae84526b213d372772079a0.HD-1080p-7.2Mbps-89222748.mp4?v=0"></video>
+  </section>
+
+  <!-- 3K vs 18K + DÚVIDAS FREQUENTES -->
+  <section class="sec" id="duvidas">
+    <h2>Dúvidas antes de comprar</h2>
+    <details class="faq" open>
+      <summary>Qual a diferença entre Carbono 3K e 18K?</summary>
+      <p>O número indica a quantidade de filamentos na trama do carbono. Os modelos 3K têm toque mais macio e confortável no braço. Os modelos 18K têm resposta mais firme e pedem mais técnica. Número maior não significa melhor — depende do seu estilo de jogo.</p>
+    </details>
+    <details class="faq">
+      <summary>A raquete já vem tratada e com capa?</summary>
+      <p>Sim. Todas as raquetes saem com tratamento de fábrica e acompanham capa de brinde.</p>
+    </details>
+    <details class="faq">
+      <summary>Qual é o peso e o balanço?</summary>
+      <p>As raquetes da linha em estoque têm cerca de 320 g, balanço equilibrado, 22 mm de espessura e EVA PRO. Se quiser confirmar o peso exato da unidade disponível antes do envio, chame nossa equipe no WhatsApp.</p>
+    </details>
+    <details class="faq">
+      <summary>Garantia, frete e entrega em São Paulo</summary>
+      <p>1 ano de garantia de fábrica contra defeito de fabricação e frete grátis para todo o Brasil. Em São Paulo capital, pedidos feitos até 16h podem chegar no mesmo dia (sujeito à disponibilidade no checkout).</p>
+    </details>
+  </section>
+
+  <!-- WHATSAPP INTEGRADO -->
+  <div class="wa-card">
+    <div>
+      <b>Ficou em dúvida sobre peso ou conforto no ombro?</b>
+      <span>Nossa equipe ajuda a escolher pelo WhatsApp (11) 99642-8800.</span>
+    </div>
+    <a class="wa-cta" target="_blank" rel="noopener" href="https://wa.me/5511996428800?text=Ol%C3%A1!%20Quero%20ajuda%20para%20escolher%20minha%20raquete%20Total%20Beach%20Tennis.">Falar no WhatsApp</a>
+  </div>
+</main>
+
+<footer>
+  <img src="https://totalbeachtennis.com.br/cdn/shop/t/46/assets/footer-logo.png" alt="Total Beach Tennis">
+  <p><a href="https://totalbeachtennis.com.br" target="_blank" rel="noopener">totalbeachtennis.com.br</a> · <a href="https://www.instagram.com/totalbeachtennis" target="_blank" rel="noopener">@totalbeachtennis</a> · WhatsApp (11) 99642-8800</p>
+  <div class="pv-note">Prévia interativa mobile para aprovação · Fotos, vídeos, preços e especificações oficiais do catálogo Total Beach Tennis.</div>
+</footer>
+
+<!-- Barra fixa inferior (só aparece quando o botão principal sai da tela) -->
+<div class="sticky-buy" id="sticky-buy">
+  <div class="sb-price">
+    <b id="sb-pix"></b>
+    <small id="sb-card"></small>
+  </div>
+  <button type="button" id="btn-buy-sticky">Adicionar ao carrinho</button>
+</div>
+
+<!-- WhatsApp flutuante que SOBE quando a barra fixa aparece (nunca sobrepõe o botão Comprar!) -->
+<a class="wa-float" id="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp Total Beach Tennis" href="https://wa.me/5511996428800?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20uma%20raquete.">
+  <svg width="25" height="25" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.7 6.5L3 29l6.7-1.7c1.9 1 4 1.6 6.3 1.6 7.2 0 13-5.8 13-13S23.2 3 16 3zm7.5 18.4c-.3.9-1.8 1.7-2.5 1.8-.7.1-1.5.2-2.5-.1-.6-.2-1.3-.4-2.3-.9-4-1.7-6.6-5.7-6.8-6-.2-.3-1.6-2.1-1.6-4.1s1-2.9 1.4-3.3c.4-.4.8-.5 1.1-.5h.8c.3 0 .6-.1.9.7.3.8 1.1 2.7 1.2 2.9.1.2.2.4 0 .7-.1.3-.2.4-.4.7-.2.2-.4.5-.6.7-.2.2-.4.4-.2.8.2.4 1 1.6 2.1 2.6 1.5 1.3 2.7 1.7 3.1 1.9.4.2.6.2.8-.1.2-.3 1-1.1 1.2-1.5.3-.4.5-.3.9-.2.4.1 2.4 1.1 2.8 1.3.4.2.7.3.8.5.1.2.1 1-.2 1.9z"/></svg>
+</a>
+
+<!-- Menu lateral mobile -->
+<div class="drawer-bg" id="drawer-bg"></div>
+<aside class="drawer" id="drawer" aria-label="Menu principal">
+  <div>
+    <div style="display:flex;align-items:center;justify-content:space-between;padding-bottom:12px;border-bottom:1px solid var(--line)">
+      <img src="https://totalbeachtennis.com.br/cdn/shop/files/Logo_TBT_Hor_Preto.webp?v=1776906267&width=300" alt="Total Beach Tennis" style="height:24px">
+      <button type="button" class="icon-btn" id="drawer-close" aria-label="Fechar menu">✕</button>
+    </div>
+    <nav class="drawer-nav">
+      <button type="button" class="hl" id="drawer-vsl"><span>🎯 Qual raquete escolher?</span><span>→</span></button>
+      <a href="#comparador" class="drawer-link"><span>Comparar modelos</span><span>→</span></a>
+      <a href="https://totalbeachtennis.com.br/collections/raquetes" target="_blank" rel="noopener"><span>Todas as raquetes</span><span>↗</span></a>
+      <a href="https://totalbeachtennis.com.br/collections/kits-especiais" target="_blank" rel="noopener"><span>Kits especiais</span><span>↗</span></a>
+      <a href="https://totalbeachtennis.com.br/collections/acessorios" target="_blank" rel="noopener"><span>Acessórios</span><span>↗</span></a>
+      <a href="#duvidas" class="drawer-link"><span>Garantia e dúvidas</span><span>→</span></a>
+    </nav>
+  </div>
+  <div style="padding-top:12px;border-top:1px solid var(--line);font-size:12px;color:var(--mut);display:flex;justify-content:space-between;align-items:center">
+    <span>@totalbeachtennis</span>
+    <a href="https://wa.me/5511996428800" target="_blank" rel="noopener" style="font-weight:700;color:var(--ok);text-decoration:none">WhatsApp</a>
+  </div>
+</aside>
+
+<!-- MODAL CONSULTOR EM MODO VSL LIMPO (sem header cortando Voltar, sem rodapé) -->
+<div class="vsl-modal" id="vsl-modal" role="dialog" aria-modal="true" aria-label="Consultor Total Beach Tennis">
+  <div class="vsl-head">
+    <div class="vsl-head-l">
+      <button type="button" class="vsl-back" id="vsl-back" aria-label="Voltar">←</button>
+      <img class="vsl-logo" src="https://totalbeachtennis.com.br/cdn/shop/t/46/assets/footer-logo.png" alt="Total Beach Tennis">
+      <span class="vsl-step" id="vsl-step">1 de 5</span>
+    </div>
+    <button type="button" class="vsl-close" id="vsl-close">Fechar</button>
+  </div>
+  <div class="vsl-bar"><i id="vsl-progress"></i></div>
+  <div class="vsl-body" id="vsl-body"></div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const B = 'https://totalbeachtennis.com.br';
+const FI = B + '/cdn/shop/files/';
+const V = B + '/cdn/shop/videos/c/vp/';
+
+// Catálogo 100% real extraído dos ativos oficiais da Total Beach Tennis
+const P = {
+  mat: {
+    k:'mat', curto:'Match 3K', n:'Raquete Beach Tennis Carbono 3K Total Match + Capa',
+    carbono:'Carbono 3K', fu:'48 furos', nivel:'Iniciante / Intermediário', toque:'Macio e equilibrado',
+    r:'4,9', rn:23, pr:989, px:939.55,
+    i:'Raquete-Beach-Tennis-Carbono-3k-Total-Match-Capa-Total-Beach-Tennis-34053729681557.jpg?v=1772382777',
+    v:'bd05c6236d3e41f3847c4ba11dc724ba/bd05c6236d3e41f3847c4ba11dc724ba.HD-1080p-7.2Mbps-63332931.mp4',
+    u:'/products/raquete-beach-tennis-carbono-3k-total-match',
+    sub:'Carbono 3K de uso geral. Escolha equilibrada para evoluir com conforto.',
+    why:[
+      'Carbono 3K com toque mais macio e versátil para quem busca evolução consistente',
+      '48 furos que ajudam na movimentação rápida e no controle na rede',
+      '320 g, balanço equilibrado, 22 mm de espessura e EVA PRO',
+      'Sai com tratamento de fábrica e acompanha capa de brinde'
+    ]
+  },
+  tit: {
+    k:'tit', curto:'Titanium 3K', n:'Raquete Beach Tennis Total Titanium Carbono 3K + Capa',
+    carbono:'Carbono 3K + Titânio', fu:'48 furos', nivel:'Todos os níveis', toque:'Confortável · menos vibração',
+    r:'4,7', rn:18, pr:979, px:930.05,
+    i:'Raquete-Beach-Tennis-Total-Titanium-Carbono-3k-Capa-Total-Beach-Tennis-34049191772309.jpg?v=1772382761',
+    v:'2fe99e884e444e27bddea8bf1ae52543/2fe99e884e444e27bddea8bf1ae52543.HD-1080p-7.2Mbps-63733022.mp4',
+    u:'/products/raquete-beach-tennis-total-titanium',
+    sub:'Leve, com estrutura reforçada em titânio e redução de vibração.',
+    why:[
+      'Reforço de titânio pensado para estabilidade e menor vibração no braço',
+      'Serve a todos os níveis — do iniciante ao jogador experiente',
+      '320 g, balanço equilibrado, 22 mm de espessura, 48 furos e EVA PRO',
+      'Sai com tratamento de fábrica e acompanha capa de brinde'
+    ]
+  },
+  gol: {
+    k:'gol', curto:'Evolution 18K Golden', n:'Raquete Total Evolution Carbono 18K Golden + Capa',
+    carbono:'Carbono 18K', fu:'28 furos', nivel:'Intermediário / Avançado', toque:'Firme · foco em controle',
+    r:'4,7', rn:33, pr:1039, px:987.05,
+    i:'Raquete-Beach-Tennis-Carbono-18k-Total-Evolution-Golden-Capa-Total-Beach-Tennis-34054264586389.jpg?v=1772382792',
+    v:'348133f5f1b54340a7262c70ac8e5675/348133f5f1b54340a7262c70ac8e5675.HD-1080p-7.2Mbps-63333310.mp4',
+    u:'/products/raquete-total-evolution-carbono-18k-golden',
+    sub:'Linha Evolution 18K, topo da loja. Pensada para precisão e controle na batida.',
+    why:[
+      'Linha Evolution 18K com acabamento dourado holográfico e resposta firme',
+      '28 furos desenhados para quem prioriza controle e firmeza na batida',
+      '320 g, balanço equilibrado, 22 mm de espessura e EVA PRO',
+      'Sai com tratamento de fábrica e acompanha capa de brinde'
+    ]
+  },
+  vio: {
+    k:'vio', curto:'Evolution 18K Violeta', n:'Raquete Beach Tennis Carbono 18K Total Evolution Violeta + Capa',
+    carbono:'Carbono 18K', fu:'48 furos', nivel:'Intermediário / Avançado', toque:'Firme · potência e controle',
+    r:'5,0', rn:15, pr:1029, px:977.55,
+    i:'Evolution_Roxa_2500x2500_01_editada_jpg.jpg?v=1785930815',
+    v:'d745abc70e4b4ffaaf96ceb55333687e/d745abc70e4b4ffaaf96ceb55333687e.HD-1080p-7.2Mbps-63333222.mp4',
+    u:'/products/raquete-beach-tennis-carbono-18k-total-evolution',
+    sub:'Linha Evolution 18K com nota máxima 5,0. Potência e controle no mesmo conjunto.',
+    why:[
+      'Nota 5,0 nas avaliações do site com acabamento violeta holográfico',
+      'Carbono 18K + 48 furos unindo potência nas batidas e agilidade',
+      '320 g, balanço equilibrado, 22 mm de espessura e EVA PRO',
+      'Sai com tratamento de fábrica e acompanha capa de brinde'
+    ]
+  },
+  fun: {
+    k:'fun', curto:'Total Fun', n:'Raquete de Beach Tennis Carbono Total Fun + Capa',
+    carbono:'Carbono', fu:'28 furos', nivel:'Iniciante / Intermediário', toque:'Leve e fácil de adaptar',
+    r:'4,8', rn:81, pr:689, px:654.55,
+    i:'Raquete-de-Beach-Tennis-Carbono-Total-Fun-Capa-Total-Beach-Tennis-34053442863253.jpg?v=1772382761',
+    v:'69930f115c664a9aaaa143a9bd8ec478/69930f115c664a9aaaa143a9bd8ec478.HD-1080p-7.2Mbps-63333185.mp4',
+    u:'/products/raquete-de-beach-tennis-carbono-total-fun',
+    sub:'A porta de entrada da linha Total. 81 avaliações (4,8 ★) para começar bem.',
+    why:[
+      'Indicada pela loja para iniciantes e intermediários que querem segurança',
+      'Modelo mais avaliado da loja: 4,8 ★ em 81 avaliações reais',
+      '320 g, balanço equilibrado, 22 mm de espessura, 28 furos e EVA PRO',
+      'Sai com tratamento de fábrica e acompanha capa de brinde'
+    ]
+  }
+};
+
+const ORDER = ['mat','tit','gol','vio','fun'];
+let currentKey = 'mat';
+let compareKey = 'tit';
+let cartCount = 0;
+
+const brl = v => 'R$ ' + v.toFixed(2).replace('.',',').replace(/\B(?=(\d{3})+(?!\d))/g,'.');
+const $ = s => document.querySelector(s);
+
+function showToast(msg){
+  const t = $('#toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(window.__tt);
+  window.__tt = setTimeout(() => t.classList.remove('show'), 2200);
+}
+
+function renderTabs(){
+  const box = $('#model-tabs');
+  box.innerHTML = '<span class="model-strip-label">Modelos:</span>' + ORDER.map(k =>
+    `<button type="button" class="m-btn ${k===currentKey?'on':''}" data-m="${k}">${P[k].curto}</button>`
+  ).join('');
+  box.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => selectProduct(b.dataset.m)));
+}
+
+function renderCompare(){
+  const cur = P[currentKey];
+  const others = ORDER.filter(k => k !== currentKey);
+  if (!others.includes(compareKey)) compareKey = others[0];
+  const cmp = P[compareKey];
+
+  const sel = $('#cmp-select');
+  sel.innerHTML = others.map(k => `<option value="${k}" ${k===compareKey?'selected':''}>vs. ${P[k].curto}</option>`).join('');
+
+  $('#cmp-heads').innerHTML = `
+    <div class="cmp-card current">
+      <img src="${FI + cur.i}&width=400" alt="${cur.curto}">
+      <div class="cn">${cur.curto}</div>
+      <div class="cp">${brl(cur.px)} no Pix</div>
+      <div class="cr">★ ${cur.r} (${cur.rn} aval.)</div>
+    </div>
+    <div class="cmp-card">
+      <img src="${FI + cmp.i}&width=400" alt="${cmp.curto}">
+      <div class="cn">${cmp.curto}</div>
+      <div class="cp">${brl(cmp.px)} no Pix</div>
+      <div class="cr">★ ${cmp.r} (${cmp.rn} aval.)</div>
+      <button type="button" class="cmp-go" id="cmp-switch">Ver página desta →</button>
+    </div>
+  `;
+  $('#cmp-switch').addEventListener('click', () => { selectProduct(compareKey); window.scrollTo({top:0,behavior:'smooth'}); });
+
+  $('#cmp-table').innerHTML = `
+    <tr><td>Material</td><td>${cur.carbono}</td><td>${cmp.carbono}</td></tr>
+    <tr><td>Furação</td><td>${cur.fu}</td><td>${cmp.fu}</td></tr>
+    <tr><td>Toque</td><td>${cur.toque}</td><td>${cmp.toque}</td></tr>
+    <tr><td>Indicação</td><td>${cur.nivel}</td><td>${cmp.nivel}</td></tr>
+    <tr><td>Peso / Perfil</td><td>320 g · 22 mm · Equil.</td><td>320 g · 22 mm · Equil.</td></tr>
+    <tr><td>Cartão (12x)</td><td>${brl(cur.pr)} (12x ${brl(cur.pr/12)})</td><td>${brl(cmp.pr)} (12x ${brl(cmp.pr/12)})</td></tr>
+  `;
+}
+
+function selectProduct(k){
+  currentKey = k;
+  const p = P[k];
+  const stage = $('#p-stage');
+  const vid = $('#p-vid');
+  stage.classList.remove('playing');
+  try { vid.pause(); } catch {}
+
+  $('#p-carbon').textContent = p.carbono;
+  $('#p-rating').textContent = `★ ${p.r} (${p.rn})`;
+  $('#p-img').src = FI + p.i + '&width=800';
+  $('#p-img').alt = p.n;
+  vid.src = V + p.v;
+
+  $('#p-specs-bar').innerHTML = [
+    '320 g', 'Balanço equilibrado', '22 mm', p.fu, 'EVA PRO'
+  ].map(s => `<span class="spec-chip">${s}</span>`).join('');
+
+  $('#p-title').textContent = p.n;
+  $('#p-sub').textContent = p.sub;
+  $('#p-pix').textContent = brl(p.px);
+  $('#p-parcelas').innerHTML = `ou <strong>${brl(p.pr)}</strong> em até <strong>12x de ${brl(p.pr/12)}</strong> sem juros`;
+  $('#sb-pix').textContent = brl(p.px) + ' no Pix';
+  $('#sb-card').textContent = `ou 12x de ${brl(p.pr/12)} · Frete grátis`;
+
+  $('#d-nome').textContent = p.curto;
+  $('#d-why').innerHTML = p.why.map(x => `<li>${x}</li>`).join('');
+  $('#d-specs').innerHTML = [
+    ['Material', p.carbono],
+    ['Furação', p.fu],
+    ['Peso', '~320 g'],
+    ['Balanço', 'Equilibrado'],
+    ['Espessura / Núcleo', '22 mm · EVA PRO'],
+    ['Incluso', 'Capa + Tratamento']
+  ].map(([a,b]) => `<div class="spec-item"><small>${a}</small><strong>${b}</strong></div>`).join('');
+
+  renderTabs();
+  renderCompare();
+}
+
+// Reproduzir vídeo oficial da raquete
+$('#btn-play').addEventListener('click', e => {
+  e.stopPropagation();
+  const stage = $('#p-stage');
+  stage.classList.add('playing');
+  $('#p-vid').play().catch(() => {});
+});
+$('#p-stage').addEventListener('click', () => {
+  const stage = $('#p-stage');
+  if (!stage.classList.contains('playing')) {
+    stage.classList.add('playing');
+    $('#p-vid').play().catch(() => {});
+  }
+});
+
+$('#cmp-select').addEventListener('change', e => { compareKey = e.target.value; renderCompare(); });
+
+// Adicionar ao carrinho (simulação + link oficial disponível)
+function addCart(){
+  cartCount++;
+  $('#cart-count').textContent = String(cartCount);
+  showToast(`✓ ${P[currentKey].curto} adicionada ao carrinho (${cartCount})`);
+}
+$('#btn-buy-main').addEventListener('click', addCart);
+$('#btn-buy-sticky').addEventListener('click', addCart);
+$('#btn-cart').addEventListener('click', () => {
+  if (!cartCount) showToast('Seu carrinho está vazio.');
+  else showToast(`${cartCount} raquete(s) no carrinho · Prévia visual`);
+});
+
+// Barra fixa inferior sem sobreposição com WhatsApp
+const sticky = $('#sticky-buy');
+const waFloat = $('#wa-float');
+const obs = new IntersectionObserver(entries => {
+  const hiddenMain = !entries[0].isIntersecting;
+  sticky.classList.toggle('show', hiddenMain);
+  waFloat.classList.toggle('lifted', hiddenMain);
+}, { threshold: 0.1 });
+obs.observe($('#main-cta-block'));
+
+// Busca sob demanda
+const searchBar = $('#search-bar'), searchInput = $('#search-input'), searchRes = $('#search-res');
+$('#btn-search').addEventListener('click', () => {
+  searchBar.classList.toggle('open');
+  if (searchBar.classList.contains('open')) searchInput.focus();
+});
+$('#search-close').addEventListener('click', () => { searchBar.classList.remove('open'); searchRes.innerHTML = ''; });
+searchInput.addEventListener('input', () => {
+  const q = searchInput.value.trim().toLowerCase();
+  if (!q) { searchRes.innerHTML = ''; return; }
+  const hits = ORDER.map(k => P[k]).filter(p => (p.n + ' ' + p.carbono + ' ' + p.nivel).toLowerCase().includes(q));
+  searchRes.innerHTML = hits.length
+    ? hits.map(p => `<button type="button" class="search-item" data-pick="${p.k}"><img src="${FI+p.i}&width=160" alt=""><div><div style="font-weight:700;font-size:13px">${p.curto}</div><div style="font-size:11.5px;color:var(--ok)">${brl(p.px)} no Pix</div></div></button>`).join('')
+    : '<div style="font-size:12.5px;color:var(--mut);padding:6px">Nenhum modelo encontrado.</div>';
+  searchRes.querySelectorAll('[data-pick]').forEach(b => b.addEventListener('click', () => {
+    selectProduct(b.dataset.pick);
+    searchBar.classList.remove('open');
+    searchRes.innerHTML = '';
+    searchInput.value = '';
+  }));
+});
+
+// Menu mobile
+const drawer = $('#drawer'), dbg = $('#drawer-bg');
+function closeDrawer(){ drawer.classList.remove('open'); dbg.classList.remove('open'); }
+$('#btn-menu').addEventListener('click', () => { drawer.classList.add('open'); dbg.classList.add('open'); });
+$('#drawer-close').addEventListener('click', closeDrawer);
+dbg.addEventListener('click', closeDrawer);
+document.querySelectorAll('.drawer-link').forEach(a => a.addEventListener('click', closeDrawer));
+
+// Consultor em Modo VSL limpo (mesma lógica oficial do catálogo!)
+const Q = [
+  {k:'nivel', q:'Qual é o seu nível de jogo hoje?', sub:'Sem cadastro. Leva menos de 1 minuto.', o:['Estou começando','Já jogo e quero evoluir','Tenho bastante experiência','Jogo campeonatos']},
+  {k:'raq', q:'Como está a sua raquete hoje?', sub:'Isso ajuda a evitar um salto brusco de trama.', o:['Ainda não tenho','Jogo com raquete emprestada','Tenho uma e quero evoluir','Tenho uma, mas não me adaptei']},
+  {k:'sensacao', q:'O que você mais procura em quadra?', sub:'Escolha o principal ponto para o seu jogo.', o:['Leveza e facilidade de movimentação','Conforto e toque mais macio','Mais controle e precisão','Mais potência nas batidas','Equilíbrio entre controle e potência']},
+  {k:'toque', q:'Qual sensação prefere no braço e na batida?', sub:'Se sente desconforto no ombro, priorize toque macio.', o:['Toque mais macio e confortável','Fácil de movimentar','Batida mais firme','Sem preferência']},
+  {k:'tipo', q:'Qual linha de raquete você prefere ver?', sub:'Todas acompanham capa, tratamento de fábrica e 1 ano de garantia.', o:['Acessível','Intermediária','Topo de linha','Sem preferência']}
+];
+let qi = 0, S = {};
+const vslModal = $('#vsl-modal'), vslBody = $('#vsl-body'), vslStep = $('#vsl-step'), vslBar = $('#vsl-progress'), vslBack = $('#vsl-back');
+
+function calcRec(){
+  const cf = S.toque === 'Toque mais macio e confortável' || S.sensacao === 'Conforto e toque mais macio';
+  const t = S.tipo, n = S.nivel;
+  const s = /controle/.test(S.sensacao||'') ? 'Mais controle' : /pot[êe]ncia/.test(S.sensacao||'') ? 'Mais potência' : 'Equilíbrio';
+  let a, b;
+  if (t === 'Sem preferência') {
+    if (n === 'Estou começando') { a='fun'; b='tit'; }
+    else if (n === 'Já jogo e quero evoluir') { a='mat'; b='tit'; }
+    else { a = s==='Mais controle'?'gol':s==='Mais potência'?'vio':'mat'; b = a==='mat'?'vio':'mat'; }
+  } else if (t === 'Acessível') { a='fun'; b='tit'; }
+  else if (t === 'Intermediária') { a = s==='Mais controle'?'tit':'mat'; b = a==='tit'?'mat':'tit'; }
+  else { a = s==='Mais controle'?'gol':s==='Mais potência'?'vio':'vio'; b = a==='gol'?'mat':'gol'; }
+  if (n==='Estou começando' && t==='Topo de linha') b='tit';
+  if ((n==='Estou começando'||cf) && (a==='vio'||a==='gol')) { a='mat'; b='tit'; }
+  if ((n==='Estou começando'||cf) && (b==='vio'||b==='gol')) b='tit';
+  if (a===b) b = a==='mat'?'tit':'mat';
+  return { a, b, cf };
+}
+
+function renderVsl(){
+  if (qi < Q.length) {
+    const q = Q[qi];
+    vslStep.textContent = `${qi + 1} de ${Q.length}`;
+    vslBar.style.width = `${Math.round(((qi + 1) / Q.length) * 100)}%`;
+    vslBack.style.visibility = qi > 0 ? 'visible' : 'hidden';
+    vslBody.innerHTML = `
+      <div class="vsl-q">${q.q}</div>
+      <div class="vsl-sub">${q.sub}</div>
+      <div class="vsl-opts">${q.o.map(opt => `<button type="button" class="vsl-opt">${opt}</button>`).join('')}</div>
+    `;
+    vslBody.querySelectorAll('.vsl-opt').forEach(btn => btn.addEventListener('click', () => {
+      S[q.k] = btn.textContent;
+      qi++;
+      renderVsl();
+    }));
+  } else {
+    const { a, b, cf } = calcRec();
+    const p = P[a], alt = P[b];
+    vslStep.textContent = 'Pronto';
+    vslBar.style.width = '100%';
+    vslBack.style.visibility = 'visible';
+    vslBody.innerHTML = `
+      <div class="vsl-res">
+        <div class="vsl-res-top">
+          <span class="vsl-tag">Recomendação para o seu jogo</span>
+          <h3 style="font-size:21px;margin-top:8px">${p.curto} · ${p.carbono}</h3>
+          <div style="font-size:12.5px;color:#7a4f01;margin-top:3px">★★★★★ <b>${p.r}</b> (${p.rn} avaliações)</div>
+        </div>
+        <img src="${FI+p.i}&width=700" alt="${p.curto}">
+        <div class="vsl-res-bd">
+          <p style="font-size:13.5px;color:var(--ink2)">${p.sub}</p>
+          ${cf ? '<p style="font-size:12.5px;color:var(--mut)">Priorizamos toque mais macio e deixamos as 18K de fora. Se sentir dor ao jogar, converse também com um profissional de saúde.</p>' : ''}
+          <div style="display:flex;align-items:baseline;gap:8px">
+            <strong style="font:800 24px Noto Sans Display,sans-serif;color:var(--ok)">${brl(p.px)}</strong>
+            <span style="font-size:12px;color:var(--mut)">no Pix ou 12x de ${brl(p.pr/12)}</span>
+          </div>
+          <a class="vsl-res-cta" href="${B+p.u}" target="_blank" rel="noopener">Ver na loja oficial</a>
+          <button type="button" class="vsl-res-sec" id="vsl-see-pdp">Abrir ${p.curto} nesta prévia (comparar com ${alt.curto})</button>
+        </div>
+      </div>
+    `;
+    $('#vsl-see-pdp').addEventListener('click', () => {
+      compareKey = alt.k;
+      selectProduct(p.k);
+      vslModal.classList.remove('open');
+      window.scrollTo({top:0,behavior:'smooth'});
+    });
+  }
+}
+
+function openVsl(){
+  closeDrawer();
+  qi = 0; S = {};
+  vslModal.classList.add('open');
+  renderVsl();
+}
+$('#btn-open-vsl').addEventListener('click', openVsl);
+$('#btn-consult-pdp').addEventListener('click', openVsl);
+$('#drawer-vsl').addEventListener('click', openVsl);
+$('#vsl-close').addEventListener('click', () => vslModal.classList.remove('open'));
+$('#vsl-back').addEventListener('click', () => { if (qi > 0) { qi--; renderVsl(); } });
+
+// Inicializar com Total Match 3K (página auditada)
+selectProduct('mat');
+</script>
+</body>
+</html>
