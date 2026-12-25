@@ -64,7 +64,7 @@
     if (rota === 'pedido') return casca(-1, 'Pedido simulado', '<div class="lj-ok">✓</div><p style="text-align:center">Assim o cliente verá a confirmação.<br><b>Nada foi comprado nem cobrado.</b></p>');
     if (!carrinho.length) return casca(0, 'Seu carrinho', '<p>Seu carrinho está vazio.</p>', 'Ver as raquetes', '#raquetes');
     if (rota === 'entrega') return casca(1, 'Entrega', `<div class="lj-caixa"><strong>Cliente de exemplo</strong><p>Endereço de exemplo. Na loja final, o cliente preenche aqui.</p></div><h2>Como receber</h2>${opcoes('e', [['Entrega padrão', 'Prazo a definir'], ['Entrega rápida', 'Prazo a definir']], entrega)}`, 'Ir para pagamento', '#/pagamento');
-    if (rota === 'pagamento') return casca(2, 'Pagamento', `${opcoes('g', [['Pix', 'Condição a definir'], ['Cartão', 'Parcelas a definir']], pagamento)}<p style="font-size:13px;color:#595d66">Simulação: nenhum dado de pagamento é pedido.</p>`, 'Revisar pedido', '#/revisao');
+    if (rota === 'pagamento') return casca(2, 'Pagamento', `${opcoes('g', [['Pix', 'Condição a definir'], ['Cartão', 'Parcelas a definir']], pagamento)}<div class="lj-pag">${pagamento === 'Pix' ? '<div class="lj-qr" aria-hidden="true"></div>QR Code ilustrativo do Pix. Não paga nada.' : 'Na loja final, o cliente preenche o cartão aqui e escolhe as parcelas.'}</div>`, 'Revisar pedido', '#/revisao');
     if (rota === 'revisao') return casca(3, 'Revisão', `${itens(false)}<div class="lj-linha"><span>Entrega</span><b>${entrega}</b></div><div class="lj-linha"><span>Pagamento</span><b>${pagamento}</b></div>${resumo}`, 'Concluir simulação', '#/pedido');
     return casca(0, 'Seu carrinho', itens(true) + resumo, 'Continuar para entrega', '#/entrega');
   }
@@ -88,5 +88,7 @@
     if (d.g) { pagamento = d.g; pintar(); }
   });
   window.addEventListener('hashchange', () => { if (location.hash === '#/pedido') { pintar(true); carrinho = []; salvar(); return; } pintar(true); });
+  const jogo = document.getElementById('jogar'), vip = document.getElementById('lista');
+  if (jogo && vip) vip.after(jogo);
   salvar(); pintar(true);
 })();

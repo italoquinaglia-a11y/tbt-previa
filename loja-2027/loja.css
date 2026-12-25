@@ -48,3 +48,7 @@ body.na-loja #loja{display:block}
  .lj-pdp{grid-template-columns:1fr;gap:18px}.lj-grade{grid-template-columns:1fr}
  .lj-fixo{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid #e2e4e9;z-index:60}
 }
+/* Uma ação principal por raquete na vitrine */
+#studioPanels [data-vip-id], #studioPanels .panel-anatomy-pill{display:none!important}
+.lj-pag{border:1px dashed #c3c7cf;border-radius:14px;padding:18px;text-align:center;font-size:13px;color:#595d66;margin-top:6px}
+.lj-qr{width:128px;height:128px;margin:0 auto 10px;border-radius:8px;background:repeating-conic-gradient(#0a0a0c 0 25%,#fff 0 50%) 0 0/24px 24px}
