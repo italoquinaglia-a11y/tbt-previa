@@ -39,7 +39,7 @@
       <div><div class="lj-foto" id="ljFoto"><img src="${fotos[0]}" alt="${m.name}"></div>
         <div class="lj-minis">${fotos.map((f, i) => `<button data-f="${f}" aria-pressed="${!i}" aria-label="Foto ${i + 1}"><img src="${f}" alt=""></button>`).join('')}</div></div>
       <div><span class="lj-kicker">Coleção 2027 · ${m.carbon}</span><h1>${m.name}</h1>
-        <span class="lj-selo">LANÇAMENTO EM BREVE</span><div class="lj-preco">Preço a divulgar</div>
+        <span class="lj-selo">LANÇAMENTO EM JANEIRO DE 2027</span><div class="lj-preco">Preço a divulgar</div>
         <p>${m.desc}</p>
         <h2 style="margin-top:22px">Faixa de peso</h2>
         <div class="lj-pesos">${['318–322 g', '323–327 g', '328–332 g'].map((p) => `<button class="lj-op" data-p="${p}" aria-pressed="${p === peso}">${p}</button>`).join('')}</div>
@@ -49,7 +49,7 @@
     <h2>Ficha</h2><table>${m.specs.map((s) => `<tr><td>${s}</td></tr>`).join('')}</table>
     <h2>Compare</h2><table><tr><th></th><th>${m.short}</th><th>${m.compareWith}</th></tr>${m.compareRows.map((r) => `<tr><td>${r[0]}</td><th>${r[1]}</th><td>${r[2]}</td></tr>`).join('')}</table>
     <h2>Dúvidas</h2>
-    <details><summary>Quando chega?</summary><p>A data será divulgada no lançamento.</p></details>
+    <details><summary>Quando chega?</summary><p>1º lote previsto para janeiro de 2027.</p></details>
     <details><summary>Quanto vai custar?</summary><p>O preço será divulgado no lançamento.</p></details>
     <details><summary>Posso comprar agora?</summary><p>Ainda não. Esta é uma prévia da loja.</p></details>
     <h2>Outras raquetes</h2><div class="lj-outras">${outras}</div></div>
