@@ -1,0 +1,28 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Lista de espera · Total Beach Tennis</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#090909;color:#f5f5f5;font:16px/1.5 system-ui,sans-serif}
+.aviso{background:#222;color:#ccc;font-size:12px;text-align:center;padding:6px}
+main{display:grid;min-height:calc(100vh - 30px)}
+.foto{min-height:34vh;background:linear-gradient(#0000 60%,#090909),url(fundo.jpg) center/cover}
+.txt{padding:24px 20px 40px;max-width:520px;width:100%;margin:auto}
+img.logo{height:30px;filter:invert(1)}h1{font-size:34px;line-height:1.08;margin:20px 0 10px}p{color:#bbb;margin:0 0 18px}
+label{display:block;font-size:13px;color:#bbb;margin:14px 0 4px}
+input,select{width:100%;padding:14px;border-radius:10px;border:1px solid #262626;background:#161616;color:#f5f5f5;font:inherit}
+.ok{display:flex;gap:10px;font-size:13px}.ok input{width:auto;margin-top:3px}
+button{width:100%;margin-top:18px;padding:16px;border:0;border-radius:10px;background:#f5f5f5;color:#090909;font:700 16px system-ui;cursor:pointer}
+#fim{display:none}
+@media(min-width:900px){main{grid-template-columns:1fr 1fr}.foto{min-height:100%;background:url(fundo.jpg) center/cover}}
+</style></head><body>
+<div class="aviso">Prévia para aprovação. O cadastro ainda não é salvo.</div>
+<main><div class="foto"></div><div class="txt">
+<img class="logo" src="https://totalbeachtennis.com.br/cdn/shop/files/Logo_TBT_Hor_Preto.webp" alt="Total Beach Tennis">
+<form id="f"><h1>Vem aí a nova coleção.</h1><p>Entre na lista e saiba antes de abrir para todo mundo.</p>
+<label for="n">Nome</label><input id="n" required autocomplete="name">
+<label for="w">WhatsApp com DDD</label><input id="w" required inputmode="tel" pattern="[\d\s()+\-]{10,}" autocomplete="tel">
+<label for="v">Seu nível (opcional)</label><select id="v"><option value="">Escolher</option><option>Começando</option><option>Intermediário</option><option>Avançado</option><option>Dou aula</option></select>
+<label for="p">No seu jogo, você quer mais (opcional)</label><select id="p"><option value="">Escolher</option><option>Potência</option><option>Controle</option><option>Os dois</option></select>
+<label class="ok"><input type="checkbox" required><span>Aceito receber avisos da Total Beach Tennis no WhatsApp. Posso sair quando quiser.</span></label>
+<button>Quero saber antes</button></form>
+<div id="fim"><h1>Pronto, é assim que vai ficar.</h1><p>Na versão final, a pessoa entra na lista e recebe a confirmação no WhatsApp.</p></div>
+</div></main>
+<script>f.onsubmit=e=>{e.preventDefault();f.style.display='none';fim.style.display='block'}</script></body></html>
