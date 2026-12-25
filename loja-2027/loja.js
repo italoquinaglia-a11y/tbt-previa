@@ -39,17 +39,22 @@
       <div><div class="lj-foto" id="ljFoto"><img src="${fotos[0]}" alt="${m.name}"></div>
         <div class="lj-minis">${fotos.map((f, i) => `<button data-f="${f}" aria-pressed="${!i}" aria-label="Foto ${i + 1}"><img src="${f}" alt=""></button>`).join('')}</div></div>
       <div><span class="lj-kicker">Coleção 2027 · ${m.carbon}</span><h1>${m.name}</h1>
-        <span class="lj-selo">LANÇAMENTO EM JANEIRO DE 2027</span><div class="lj-preco">Preço a divulgar</div>
+        <span class="lj-selo">LANÇAMENTO 2027</span><div class="lj-preco">Preço a divulgar</div>
         <p>${m.desc}</p>
-        <h2 style="margin-top:22px">Faixa de peso</h2>
+        <h2 style="margin-top:22px">Faixa de peso (a confirmar)</h2>
         <div class="lj-pesos">${['318–322 g', '323–327 g', '328–332 g'].map((p) => `<button class="lj-op" data-p="${p}" aria-pressed="${p === peso}">${p}</button>`).join('')}</div>
         <button class="lj-btn" data-add="${slug(m.id)}">Adicionar ao carrinho</button>
+        <ul class="lj-confianca"><li>Frete grátis para todo o Brasil</li><li>Até 12x sem juros</li><li>5% de desconto no Pix</li><li>12 meses de garantia</li></ul>
+        <p class="lj-nota">Condições atuais da loja.</p>
+        <form class="lj-cep"><input inputmode="numeric" maxlength="9" placeholder="Seu CEP" aria-label="CEP"><button class="lj-op" type="submit">Calcular</button></form>
+        <p class="lj-nota" aria-live="polite" id="ljCep"></p>
+        <a class="lj-zap" href="https://wa.me/5511996428800" target="_blank" rel="noopener">Tirar dúvida no WhatsApp</a>
       </div></div>
     <h2>Por dentro</h2><div class="lj-grade">${m.callouts.map((c) => `<div class="lj-caixa"><strong>${c.title}</strong><p>${c.desc}</p></div>`).join('')}</div>
     <h2>Ficha</h2><table>${m.specs.map((s) => `<tr><td>${s}</td></tr>`).join('')}</table>
     <h2>Compare</h2><table><tr><th></th><th>${m.short}</th><th>${m.compareWith}</th></tr>${m.compareRows.map((r) => `<tr><td>${r[0]}</td><th>${r[1]}</th><td>${r[2]}</td></tr>`).join('')}</table>
     <h2>Dúvidas</h2>
-    <details><summary>Quando chega?</summary><p>1º lote previsto para janeiro de 2027.</p></details>
+    <details><summary>Quando chega?</summary><p>A data do lançamento será divulgada.</p></details>
     <details><summary>Quanto vai custar?</summary><p>O preço será divulgado no lançamento.</p></details>
     <details><summary>Posso comprar agora?</summary><p>Ainda não. Esta é uma prévia da loja.</p></details>
     <h2>Outras raquetes</h2><div class="lj-outras">${outras}</div></div>
@@ -78,6 +83,11 @@
     if (dentro && subir) window.scrollTo({ top: 0, behavior: 'instant' });
     if (!dentro && estava && h) requestAnimationFrame(() => document.querySelector(h)?.scrollIntoView());
   }
+  loja.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const ok = e.target.querySelector('input').value.replace(/\D/g, '').length === 8;
+    document.getElementById('ljCep').textContent = ok ? 'Frete grátis. O prazo aparece na loja final.' : 'Digite os 8 números do CEP.';
+  });
   loja.addEventListener('click', (e) => {
     const t = e.target.closest('button, #ljFoto, a'); if (!t) return;
     const d = t.dataset;

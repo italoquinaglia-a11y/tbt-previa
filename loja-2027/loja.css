@@ -1,4 +1,4 @@
-.demo-bar{background:#c8f135;color:#08090a;font:700 11px/1.3 var(--font-sans);text-align:center;padding:5px 10px;position:relative;z-index:5}
+.demo-bar{background:#161616;color:#f5f5f5;font:700 11px/1.3 var(--font-sans);text-align:center;padding:5px 10px;position:relative;z-index:5}
 body.na-loja main, body.na-loja main ~ section{display:none!important}
 #loja{display:none;background:#fff;color:#0a0a0c;min-height:80vh;font-family:var(--font-sans)}
 body.na-loja #loja{display:block}
@@ -42,10 +42,10 @@ body.na-loja #loja{display:block}
 .lj-qtd button{width:30px;height:30px;border:1px solid #d5d8de;background:#fff;color:#0a0a0c;border-radius:8px;cursor:pointer}
 .lj-linha{display:flex;justify-content:space-between;padding:10px 0;font-size:14px;gap:16px}
 .lj-op.larga{display:block;width:100%;margin-bottom:10px}
-.lj-ok{width:84px;height:84px;border-radius:50%;background:#c8f135;display:flex;align-items:center;justify-content:center;font-size:42px;margin:20px auto;animation:ljpop .6s cubic-bezier(.2,1.6,.4,1)}
+.lj-ok{width:84px;height:84px;border-radius:50%;background:#0a0a0c;color:#fff;display:flex;align-items:center;justify-content:center;font-size:42px;margin:20px auto;animation:ljpop .6s cubic-bezier(.2,1.6,.4,1)}
 @keyframes ljpop{from{transform:scale(0)}}
 @media(max-width:760px){
- .lj-pdp{grid-template-columns:1fr;gap:18px}.lj-grade{grid-template-columns:1fr}
+ .lj-pdp{grid-template-columns:minmax(0,1fr);gap:18px}.lj-grade{grid-template-columns:minmax(0,1fr)}
  .lj-fixo{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid #e2e4e9;z-index:60}
 }
 /* Uma ação principal por raquete na vitrine */
@@ -54,3 +54,16 @@ body.na-loja #loja{display:block}
 .lj-qr{width:128px;height:128px;margin:0 auto 10px;border-radius:8px;background:repeating-conic-gradient(#0a0a0c 0 25%,#fff 0 50%) 0 0/24px 24px}
 .lj-fixo{transition:transform .25s}
 .lj-fixo.some{transform:translateY(110%)}
+
+.lj-confianca{list-style:none;padding:0;margin:16px 0;display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:13px;font-weight:700}
+.lj-confianca li{background:#f4f5f7;border-radius:10px;padding:10px}
+.lj-cep{display:flex;gap:8px;margin:14px 0 6px}
+.lj-cep input{flex:1;min-width:0;border:1.5px solid #d5d8de;border-radius:10px;padding:12px;font:600 16px var(--font-sans)}
+.lj-nota{font-size:12px;color:#595d66;margin:6px 0}
+.lj-zap{display:block;text-align:center;border:1.5px solid #0a0a0c;border-radius:12px;padding:14px;font-weight:800;text-decoration:none;margin-top:12px}
+.rodape-links{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;padding:14px 18px}
+.rodape-links a{color:inherit;font-size:13px}
+.rodape-nota{text-align:center;font-size:11px;opacity:.7;padding:0 18px 8px}
+body.na-loja .site-footer{display:block!important}
+.lj-pdp>div{min-width:0}#loja .lj{min-width:0;width:100%;box-sizing:border-box}
+@media(max-width:360px){.site-header{padding-left:10px!important;padding-right:10px!important}.header-brand img{max-width:104px}.header-right{gap:8px!important}.cart-trigger span:first-child{font-size:11px}.menu-btn{padding-left:8px!important;padding-right:8px!important}}

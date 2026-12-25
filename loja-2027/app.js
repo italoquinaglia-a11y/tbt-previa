@@ -15,8 +15,8 @@
       carbon: 'Carbono Premium',
       carbonShort: 'CARBONO · EVA SOFT',
       desc: 'Acabamento preto fosco com filetes dourados metálicos e núcleo EVA Soft. Equilíbrio cirúrgico entre explosão no smash e controle fino junto à rede.',
-      priceLabel: '1º Lote · Janeiro 2027',
-      priceSub: 'Acesso VIP 48h antes + escolha de peso na balança',
+      priceLabel: 'Lançamento 2027',
+      priceSub: 'Preço e data serão divulgados',
       priceNum: 0,
       color: '#e2b95a',
       glow: 'rgba(226, 185, 90, 0.24)',
@@ -35,7 +35,7 @@
         ['Carbono', 'Carbono Premium', 'Carbono 18K'],
         ['Núcleo', 'EVA Soft', 'EVA Soft'],
         ['Perfil de jogo', 'Equilíbrio ofensivo', 'Máxima potência'],
-        ['Lançamento', '1º Lote Jan/27', '1º Lote Jan/27']
+        ['Lançamento', '2027', '2027']
       ]
     },
     {
@@ -48,8 +48,8 @@
       carbon: 'Carbono 18K',
       carbonShort: 'CARBONO 18K · EVA SOFT',
       desc: 'Trama Carbono 18K em azul metálico profundo com EVA Soft. A raquete mais agressiva da Coleção 2027 — feita para acelerar cada ponto.',
-      priceLabel: '1º Lote · Janeiro 2027',
-      priceSub: 'Acesso VIP 48h antes + escolha de peso na balança',
+      priceLabel: 'Lançamento 2027',
+      priceSub: 'Preço e data serão divulgados',
       priceNum: 0,
       color: '#22b8ff',
       glow: 'rgba(34, 184, 255, 0.24)',
@@ -68,7 +68,7 @@
         ['Carbono', 'Carbono 18K', 'Carbono 12K'],
         ['Núcleo', 'EVA Soft', 'EVA Soft'],
         ['Perfil de jogo', 'Potência máxima', 'Potência + controle'],
-        ['Lançamento', '1º Lote Jan/27', '1º Lote Jan/27']
+        ['Lançamento', '2027', '2027']
       ]
     },
     {
@@ -81,8 +81,8 @@
       carbon: 'Carbono 12K',
       carbonShort: 'CARBONO 12K · EVA SOFT',
       desc: 'Carbono 12K preto fosco com assinatura magenta metálica. Saída de bola viva com estabilidade nas devoluções rápidas de fundo e rede.',
-      priceLabel: '1º Lote · Janeiro 2027',
-      priceSub: 'Acesso VIP 48h antes + escolha de peso na balança',
+      priceLabel: 'Lançamento 2027',
+      priceSub: 'Preço e data serão divulgados',
       priceNum: 0,
       color: '#ff3d8b',
       glow: 'rgba(255, 61, 139, 0.24)',
@@ -114,8 +114,8 @@
       carbon: 'Carbono 3K',
       carbonShort: '3K · VIBRA SHIELD SYSTEM',
       desc: 'Nosso ícone totalmente renovado: Carbono 3K, Vibra Shield System para reduzir vibrações no braço, Balance Even e EVA Pro Soft com pintura iridescente.',
-      priceLabel: '1º Lote · Janeiro 2027',
-      priceSub: 'Acesso VIP 48h antes + escolha de peso na balança',
+      priceLabel: 'Lançamento 2027',
+      priceSub: 'Preço e data serão divulgados',
       priceNum: 0,
       color: '#00d4c8',
       glow: 'rgba(0, 212, 200, 0.24)',
@@ -146,9 +146,9 @@
       short: 'VOLT',
       carbon: 'Carbono 3K',
       carbonShort: '3K · VIBRA SHIELD SYSTEM',
-      desc: 'Branco e turquesa holográfico com Carbono 3K, Balance Even e EVA Pro Soft. Rápida na rede, macia no braço e acompanhada de raqueteira exclusiva.',
-      priceLabel: '1º Lote · Janeiro 2027',
-      priceSub: 'Acesso VIP 48h antes + escolha de peso na balança',
+      desc: 'Branco e turquesa holográfico com Carbono 3K, Balance Even e EVA Pro Soft. Rápida na rede, macia no braço.',
+      priceLabel: 'Lançamento 2027',
+      priceSub: 'Preço e data serão divulgados',
       priceNum: 0,
       color: '#38e8e1',
       glow: 'rgba(56, 232, 225, 0.24)',
@@ -180,8 +180,8 @@
       carbon: 'Carbono 3K',
       carbonShort: '3K · TOTAL CONTROL',
       desc: 'Preto com detalhes coral e engenharia Total Control em Carbono 3K + EVA Pro Soft. Segurança total para evoluir do recreativo ao intermediário firme.',
-      priceLabel: '1º Lote · Janeiro 2027',
-      priceSub: 'Acesso VIP 48h antes + escolha de peso na balança',
+      priceLabel: 'Lançamento 2027',
+      priceSub: 'Preço e data serão divulgados',
       priceNum: 0,
       color: '#ff5a4e',
       glow: 'rgba(255, 90, 78, 0.24)',
@@ -213,8 +213,8 @@
       carbon: 'Carbono',
       carbonShort: 'CARBONO · AMPLO SWEET SPOT',
       desc: 'Leve, vibrante e intuitiva: feita para quem está entrando de vez no Beach Tennis com conforto imediato, amplo ponto doce e identidade marcante.',
-      priceLabel: '1º Lote · Janeiro 2027',
-      priceSub: 'Acesso VIP 48h antes + escolha de peso na balança',
+      priceLabel: 'Lançamento 2027',
+      priceSub: 'Preço e data serão divulgados',
       priceNum: 0,
       color: '#ff9e2c',
       glow: 'rgba(255, 158, 44, 0.24)',
@@ -391,17 +391,7 @@
     });
   });
 
-  const countdownEl = document.getElementById('countdownText');
-  const launchTs = new Date('2027-01-10T10:00:00-03:00').getTime();
-  function updateCountdown() {
-    const diff = launchTs - Date.now();
-    if (diff <= 0) { countdownEl.textContent = '1º Lote Aberto'; return; }
-    const d = Math.floor(diff / 86400000);
-    const h = Math.floor((diff % 86400000) / 3600000);
-    countdownEl.textContent = `10/01/2027 (${d}d ${String(h).padStart(2, '0')}h)`;
-  }
-  updateCountdown();
-  setInterval(updateCountdown, 60000);
+
 
   /* ========================================================================
      3. ACT I — GLIDING STUDIO RACKETS RUNWAY
@@ -465,7 +455,7 @@
             </div>
             <div class="panel-actions">
               <button type="button" class="btn-skew btn-white" data-open-id="${m.id}"><span>Ver por dentro</span></button>
-              <button type="button" class="text-link-u" style="background:none;border:none;cursor:pointer;" data-vip-id="${m.id}">Reservar no 1º lote VIP</button>
+              <button type="button" class="text-link-u" style="background:none;border:none;cursor:pointer;" data-vip-id="${m.id}">Entrar na lista</button>
             </div>
           </div>
 
@@ -636,13 +626,13 @@
   const MANIFESTO_STAGES = [
     {
       verb: 'QUADRA.',
-      color: '#c8f135',
+      color: '#ffffff',
       copy: 'Duplas fechadas, ponto decidido no detalhe e a sensação limpa do carbono na mão. Cinco anos jogando junto com quem treina toda semana.'
     },
     {
       verb: 'RESENHA.',
       color: '#00d4c8',
-      copy: 'O jogo não termina no match point. Continua no pós-jogo, nas avaliações 4.9 estrelas no Brasil inteiro e na revanche já marcada para amanhã.'
+      copy: 'O jogo não termina no match point. Continua no pós-jogo, nas quadras do Brasil inteiro e na revanche já marcada para amanhã.'
     },
     {
       verb: 'BEACH.',
@@ -772,7 +762,7 @@
     avBag.disabled = !item.bag;
 
     document.getElementById('sheetPrimaryLabel').textContent =
-      item.kind === '2027' ? 'Reservar no 1º Lote VIP →' : 'Adicionar ao carrinho →';
+      item.kind === '2027' ? 'Entrar na lista →' : 'Adicionar ao carrinho →';
 
     updateSheetView();
     anatomyModal.classList.add('open');
@@ -837,7 +827,7 @@
           <div class="cart-item-info">
             <strong>${entry.name}</strong>
             <small>${entry.kind === '2027' ? 'Reserva 1º Lote VIP' : 'Pronta Entrega'} · Peso: ${entry.weight}</small>
-            <small>${entry.priceNum > 0 ? `R$ ${(entry.priceNum * entry.qty).toFixed(2).replace('.', ',')} (Pix)` : 'Prioridade 48h antes · Jan/2027'}</small>
+            <small>${entry.priceNum > 0 ? `R$ ${(entry.priceNum * entry.qty).toFixed(2).replace('.', ',')} (Pix)` : 'Aviso antecipado · 2027'}</small>
             <div class="cart-item-controls">
               <span style="font-family:var(--font-mono); font-size:11px;">Qtd: ${entry.qty}</span>
               <button type="button" class="cart-rm" data-rm="${idx}">Remover</button>
@@ -891,7 +881,7 @@
     if (state.cart.length === 0) return;
     const lines = state.cart.map((c) => `- ${c.qty}x ${c.name} (${c.weight}${c.kind === '2027' ? ' · 1º Lote VIP 2027' : ' · Pronta Entrega'})`);
     const text = encodeURIComponent(`Olá! Montei minha seleção na experiência Total Beach Tennis:\n${lines.join('\n')}`);
-    window.open(`https://wa.me/5511996428800?text=${text}`, '_blank', 'noopener');
+    location.hash = '#/carrinho';
   });
 
   /* ========================================================================
@@ -997,7 +987,7 @@
     if (game.score >= 5 || state.vipUnlocked) {
       state.vipUnlocked = true;
       overlayTitle.textContent = `Passe VIP Desbloqueado! (${game.score} trocas)`;
-      overlayDesc.textContent = 'Prioridade 48h antes + escolha de peso na balança garantidas no seu Passe VIP.';
+      overlayDesc.textContent = 'Na loja final, você entra na lista para saber antes.';
       btnStartGame.querySelector('span').textContent = 'Jogar de novo ▶';
       btnClaimVip.style.display = 'inline-flex';
       document.getElementById('gameRewardNote').innerHTML = `<strong>PASSE VIP DESBLOQUEADO!</strong> Recorde: ${state.bestRally} trocas com a ${game.racketKey}.`;
@@ -1038,7 +1028,7 @@
 
     const netY = h * 0.48;
     ctx.fillStyle = 'rgba(0,0,0,0.18)'; ctx.fillRect(w * 0.06, netY + 6, w * 0.88, 11);
-    ctx.fillStyle = '#c8f135'; ctx.fillRect(w * 0.06, netY - 7, w * 0.88, 5);
+    ctx.fillStyle = '#ffffff'; ctx.fillRect(w * 0.06, netY - 7, w * 0.88, 5);
 
     drawRacket(game.aiX, h * 0.12, '#111', '#fff', 0.82);
     drawRacket(game.playerX, game.playerY, th.face, th.rim, 1);
@@ -1075,7 +1065,7 @@
       ctx.font = 'italic 900 22px Archivo, sans-serif';
       ctx.textAlign = 'center';
       ctx.fillStyle = '#000'; ctx.fillText(game.flashText, w * 0.5 + 1.5, h * 0.41 + 1.5);
-      ctx.fillStyle = '#c8f135'; ctx.fillText(game.flashText, w * 0.5, h * 0.41);
+      ctx.fillStyle = '#ffffff'; ctx.fillText(game.flashText, w * 0.5, h * 0.41);
       ctx.restore();
       game.flashAlpha *= 0.94;
     }
@@ -1255,12 +1245,8 @@
     const modelo = fModel.value;
     const peso = fWeight.value;
     const score = state.bestRally > 0 ? ` | Desafio Rally: ${state.bestRally} trocas` : '';
-    const waUrl = `https://wa.me/5511996428800?text=${encodeURIComponent(
-      `Olá! Quero meu Passe VIP do 1º lote da Coleção 2027 Total Beach Tennis.\nNome: ${nome}\nModelo: Total ${modelo}\nPeso na balança: ${peso}\nWhatsApp: ${whats}${score}`
-    )}`;
-    vipMsg.innerHTML = `Passe VIP confirmado para <strong>${nome}</strong> (Total ${modelo} · ${peso}). <a href="${waUrl}" target="_blank" rel="noopener" style="text-decoration:underline;color:#c8f135;font-weight:700;">Abrir WhatsApp oficial →</a>`;
+    vipMsg.textContent = `Prévia: cadastro simulado. Nada foi enviado, ${nome}.`;
     vipMsg.classList.add('show');
-    window.open(waUrl, '_blank', 'noopener');
   });
 
   // Boot all modules
