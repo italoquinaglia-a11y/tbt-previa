@@ -52,3 +52,5 @@ body.na-loja #loja{display:block}
 #studioPanels [data-vip-id], #studioPanels .panel-anatomy-pill{display:none!important}
 .lj-pag{border:1px dashed #c3c7cf;border-radius:14px;padding:18px;text-align:center;font-size:13px;color:#595d66;margin-top:6px}
 .lj-qr{width:128px;height:128px;margin:0 auto 10px;border-radius:8px;background:repeating-conic-gradient(#0a0a0c 0 25%,#fff 0 50%) 0 0/24px 24px}
+.lj-fixo{transition:transform .25s}
+.lj-fixo.some{transform:translateY(110%)}

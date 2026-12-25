@@ -73,6 +73,8 @@
     const estava = document.body.classList.contains('na-loja');
     document.body.classList.toggle('na-loja', dentro);
     loja.innerHTML = dentro ? tela(h.slice(2)) : '';
+    const botao = loja.querySelector('.lj-pdp .lj-btn'), fixo = loja.querySelector('.lj-fixo');
+    if (botao && fixo) new IntersectionObserver(([v]) => fixo.classList.toggle('some', v.isIntersecting || v.boundingClientRect.top > 0)).observe(botao);
     if (dentro && subir) window.scrollTo({ top: 0, behavior: 'instant' });
     if (!dentro && estava && h) requestAnimationFrame(() => document.querySelector(h)?.scrollIntoView());
   }
