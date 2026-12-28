@@ -255,7 +255,7 @@
       macro: null,
       bag: null,
       callouts: [
-        { title: 'Carbono 3K · 320 g', desc: 'Conforto no braço com excelente controle na rede.' },
+        { title: 'Carbono 3K', desc: 'Conforto no braço com excelente controle na rede.' },
         { title: 'Pronta Entrega Hoje', desc: 'Despacho imediato com capa protetora inclusa.' },
         { title: '12 Meses de Garantia', desc: 'Troca rápida por foto + 30 dias para testar.' }
       ],
@@ -360,7 +360,7 @@
     filter: 'all',
     activeItem: MODELS_2027[0],
     sheetView: 'anatomy',
-    sheetWeight: '323–327 g',
+    sheetWeight: 'Equilibrada',
     sheetQty: 1,
     cart: [],
     bestRally: 0,

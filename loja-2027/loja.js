@@ -5,7 +5,7 @@
   document.querySelector('main').before(loja);
   const slug = (id) => id.toLowerCase().replace(/\s+/g, '-');
   const achar = (s) => novos.find((m) => slug(m.id) === s);
-  let carrinho = [], peso = '323–327 g', pagamento = 'Pix', entrega = 'Entrega padrão';
+  let carrinho = [], peso = 'Equilibrada', pagamento = 'Pix', entrega = 'Entrega padrão';
   try { carrinho = JSON.parse(sessionStorage.getItem('tbt-carrinho')) || []; } catch (e) {}
   const salvar = () => {
     try { sessionStorage.setItem('tbt-carrinho', JSON.stringify(carrinho)); } catch (e) {}
@@ -42,7 +42,7 @@
         <span class="lj-selo">LANÇAMENTO 2027</span><div class="lj-preco">Preço a divulgar</div>
         <p>${m.desc}</p>
         <h2 style="margin-top:22px">Faixa de peso (a confirmar)</h2>
-        <div class="lj-pesos">${['318–322 g', '323–327 g', '328–332 g'].map((p) => `<button class="lj-op" data-p="${p}" aria-pressed="${p === peso}">${p}</button>`).join('')}</div>
+        <div class="lj-pesos">${['Leve', 'Equilibrada', 'Mais firme'].map((p) => `<button class="lj-op" data-p="${p}" aria-pressed="${p === peso}">${p}</button>`).join('')}</div>
         <button class="lj-btn" data-add="${slug(m.id)}">Adicionar ao carrinho</button>
         <ul class="lj-confianca"><li>Frete grátis para todo o Brasil</li><li>Até 12x sem juros</li><li>5% de desconto no Pix</li><li>12 meses de garantia</li></ul>
         <p class="lj-nota">Condições atuais da loja.</p>
